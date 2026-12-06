@@ -634,15 +634,14 @@
           "text": "10/1924"
         }
       ],
-      "a": "A",
+      "a": "C",
       "x": {
-        "e": "Sau thời gian hoạt động ở Liên Xô, cuối năm 1924 Nguyễn Ái Quốc về Quảng Châu (Trung Quốc) để trực tiếp chuẩn bị về tư tưởng, chính trị, tổ chức cho việc thành lập chính đảng vô sản ở Việt Nam. Theo đáp án của đề là tháng 12-1924; tuy nhiên các tài liệu chính thống ghi Người đến Quảng Châu ngày 11-11-1924.",
+        "e": "Theo xác nhận từ nhiều nguồn chính thống (báo Nhân Dân, Tạp chí Lịch sử Đảng, nhân kỷ niệm 100 năm sự kiện), Nguyễn Ái Quốc đến Quảng Châu ngày 11-11-1924.",
         "w": {
           "B": "Tháng 12-1925 Người đã ở Quảng Châu được hơn một năm và đã lập Hội Việt Nam Cách mạng Thanh niên (6-1925).",
-          "C": "Theo đề, 11-1924 không phải đáp án, dù đây là mốc được nhiều tài liệu chính thống ghi nhận.",
-          "D": "Tháng 10-1924 Người vẫn đang trên đường rời Liên Xô, chưa đến Quảng Châu."
-        },
-        "d": "Cần giáo viên xác minh lại: Câu hỏi tự mâu thuẫn: đáp án đánh dấu đúng là A (12/1924) nhưng field 'd' trong chính dữ liệu đã ghi nhận 'Đáp án đúng có lẽ là C (11/1924)', và phần giải thích sai cho C cũng thừa nhận '11-1924 ... đây là mốc được nhiều tài liệu chính thống ghi nhận'. Giáo trình (tr.20-22) không nêu ngày cụ thể NAQ đến Quảng Châu. Căn cứ: Giáo trình chỉ nêu Người tích cực khảo sát, hoàn thiện nhận thức rồi '...tháng 6-1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng thanh niên tại Quảng Châu' (tr. 21-22); không có ngày/tháng cụ thể Người đến Quảng Châu."
+          "D": "Tháng 10-1924 Người vẫn đang trên đường rời Liên Xô, chưa đến Quảng Châu.",
+          "A": "Đề cũ đánh dấu đáp án này đúng, nhưng các nguồn chính thống đều xác nhận mốc là 11/1924 (đáp án C), không phải 12/1924."
+        }
       },
       "orig_n": 20
     },
