@@ -2407,39 +2407,6 @@
     },
     {
       "n": 76,
-      "q": "Hội nghị nào của BCH TƯ Đảng Khóa XI, đưa ra kết luận tiếp tục tăng cường sự lãnh đạo của Đảng đối với công tác phòng, chống tham nhũng, lãng phí?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Nghị quyết số 12-NQ/TW, ngày 16/01/2012, Hội nghị Trung ương 4 (khóa XI)"
-        },
-        {
-          "key": "B",
-          "text": "Nghị quyết số 20-NQ/TW BCH (10-2012), Hội nghị Trung ương 6 (khóa XI)"
-        },
-        {
-          "key": "C",
-          "text": "Nghị quyết số 29-NQ/TW, ngày 4/11/2013, Hội nghị Trung ương 8 (khóa XI)"
-        },
-        {
-          "key": "D",
-          "text": "Nghị quyết số 25-NQ/TW, ngày 03/6/2013, Hội nghị Trung ương 7 (khóa XI)"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "Nghị quyết 12-NQ/TW (16/1/2012) của Hội nghị Trung ương 4 khóa XI bàn về \"Một số vấn đề cấp bách về xây dựng Đảng hiện nay\". Một trọng tâm của Nghị quyết là ngăn chặn suy thoái tư tưởng chính trị, đạo đức, lối sống và đẩy mạnh phòng, chống tham nhũng, lãng phí. Đây là phương án phù hợp nhất trong các lựa chọn. (Kết luận chuyên đề về tiếp tục phòng, chống tham nhũng, lãng phí được ban hành sau đó tại Hội nghị Trung ương 5 khóa XI, không có trong các phương án.)",
-        "w": {
-          "B": "Nghị quyết 20 (Trung ương 6 khóa XI) bàn về phát triển khoa học và công nghệ.",
-          "C": "Nghị quyết 29 (Trung ương 8 khóa XI) bàn về đổi mới căn bản, toàn diện giáo dục và đào tạo.",
-          "D": "Nghị quyết 25 (Trung ương 7 khóa XI) bàn về công tác dân vận."
-        },
-        "d": "Cần giáo viên xác minh lại: Bản thân giải thích (x.e) tự nhận đáp án A chỉ là \"phương án phù hợp nhất\" trong 4 lựa chọn, không phải văn kiện đúng nội dung câu hỏi: x.e viết rõ \"Kết luận chuyên đề về tiếp tục phòng, chống tham nhũng, lãng phí được ban hành sau đó tại Hội nghị Trung ương 5 khóa XI, không có trong các phương án\". Như vậy không có đáp án nào trong 4 lựa chọn thực sự là văn kiện được hỏi (\"kết luận tiếp tục tăng cường... phòng, chống tham nhũng, lãng phí\"). Căn cứ: Giáo trình (chương 3) chỉ đề cập Nghị quyết số 12-NQ/TW (16/1/2012, Hội nghị Trung ương 4 khóa XI) \"Về một số vấn đề cấp bách xây dựng Đảng hiện nay\", trong đó có nội dung đấu tranh ngăn chặn suy thoái và tệ nạn tham nhũng, tiêu cực (tr. ~147-148) — không phải một văn kiện có tên gọi riêng về \"tiếp tục phòng, chống tham nhũng, lãng phí\". Giáo trình không đề cập Kết luận chuyên đề của Hội nghị Trung ương 5 khóa XI mà bản giải thích câu hỏi nhắc tới, nên không đủ cơ sở xác nhận đáp án đúng trong 4 lựa chọn đã cho."
-      },
-      "orig_n": 76
-    },
-    {
-      "n": 77,
       "q": "Nhận định nào sau đây phản ánh đầy đủ ý nghĩa quan trọng của cách mạng Tháng Tám năm 1945 đối với cách mạng thế giới?",
       "o": [
         {
@@ -2471,7 +2438,7 @@
       "orig_n": 77
     },
     {
-      "n": 78,
+      "n": 77,
       "q": "Tháng 1-1961 và tháng 2-1962, các Hội nghị của Bộ Chính trị đã xác định phương châm tiến công nào sau đây khi đối phó với “chiến lược chiến tranh đặc biệt” của Mỹ?",
       "o": [
         {
@@ -2503,7 +2470,7 @@
       "orig_n": 78
     },
     {
-      "n": 79,
+      "n": 78,
       "q": "Sau Cách mạng tháng Tám năm 1945, để giải quyết nạn đói trước mắt, Chủ tịch Hồ Chí Minh và Đảng, Chính phủ đã có biện pháp gì?",
       "o": [
         {
@@ -2535,7 +2502,7 @@
       "orig_n": 79
     },
     {
-      "n": 80,
+      "n": 79,
       "q": "Đại hội nào của Đảng khởi xướng công cuộc đổi mới toàn diện đất nước?",
       "o": [
         {
@@ -2567,7 +2534,7 @@
       "orig_n": 80
     },
     {
-      "n": 81,
+      "n": 80,
       "q": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng đưa ra mục tiêu đối ngoại: “Việt Nam là bạn, đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế…”?",
       "o": [
         {
@@ -2599,7 +2566,7 @@
       "orig_n": 82
     },
     {
-      "n": 82,
+      "n": 81,
       "q": "Các tổ chức nào dưới đây đã tham dự Hội nghị hợp nhất các tổ chức cộng sản do Nguyễn Ái Quốc chủ trì năm 1930?",
       "o": [
         {
@@ -2631,7 +2598,7 @@
       "orig_n": 83
     },
     {
-      "n": 83,
+      "n": 82,
       "q": "Để giữ vững thành quả cách mạng 1945, Đảng xác định thực hiện hai nhiệm vụ chiến lược gì?",
       "o": [
         {
@@ -2663,7 +2630,7 @@
       "orig_n": 84
     },
     {
-      "n": 84,
+      "n": 83,
       "q": "Cao trào đánh Mỹ, diệt Ngụy ở miền Nam đã phát triển mạnh mẽ sau chiến thắng quân sự nào?",
       "o": [
         {
@@ -2695,7 +2662,7 @@
       "orig_n": 85
     },
     {
-      "n": 85,
+      "n": 84,
       "q": "Tại Đại hội lần thứ XIII (2021), Đảng xác định mục tiêu phấn đấu của Việt Nam, đến năm 2045, kỷ niệm 100 năm thành lập nước Việt Nam Dân chủ Cộng hòa, nay là nước Cộng hòa xã hội chủ nghĩa Việt Nam là gì?",
       "o": [
         {
@@ -2727,7 +2694,7 @@
       "orig_n": 86
     },
     {
-      "n": 86,
+      "n": 85,
       "q": "Đảng chủ trương bắt đầu tiến hành công nghiệp hóa, hiện đại hóa đất nước trong nhiệm kỳ Đại hội nào?",
       "o": [
         {
@@ -2759,7 +2726,7 @@
       "orig_n": 87
     },
     {
-      "n": 87,
+      "n": 86,
       "q": "20h 03 phút ngày 19/12/1946, những loạt đại bác đầu tiên bắn vào thành Hà Nội, báo hiệu cuộc kháng chiến toàn quốc bắt đầu. Đó là địa điểm nào?",
       "o": [
         {
@@ -2791,7 +2758,7 @@
       "orig_n": 88
     },
     {
-      "n": 88,
+      "n": 87,
       "q": "Hình thức đấu tranh chủ yếu trong phong trào vận động dân chủ giai đoạn 1936-1939 là gì?",
       "o": [
         {
@@ -2823,7 +2790,7 @@
       "orig_n": 89
     },
     {
-      "n": 89,
+      "n": 88,
       "q": "Tổ chức nào dưới đây được xem là tiền thân của Đảng cộng sản Việt Nam?",
       "o": [
         {
@@ -2855,7 +2822,7 @@
       "orig_n": 90
     },
     {
-      "n": 90,
+      "n": 89,
       "q": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng xác định vai trò của kinh tế tư nhân “là một trong những động lực của nền kinh tế”?",
       "o": [
         {
@@ -2887,7 +2854,7 @@
       "orig_n": 91
     },
     {
-      "n": 91,
+      "n": 90,
       "q": "Giai đoạn 1961-1965, Đảng đã lãnh đạo nhân dân đánh bại chiến lược chiến tranh nào của đế quốc Mỹ?",
       "o": [
         {
@@ -2919,7 +2886,7 @@
       "orig_n": 92
     },
     {
-      "n": 92,
+      "n": 91,
       "q": "Tìm đáp án đúng nhất về một trong tám đặc trưng của CNXH được thể hiện trong Cương lĩnh năm 2011 của Đảng?",
       "o": [
         {
@@ -2951,7 +2918,7 @@
       "orig_n": 93
     },
     {
-      "n": 93,
+      "n": 92,
       "q": "Văn kiện nào của Đảng nhấn mạnh “Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền”?",
       "o": [
         {
@@ -2983,7 +2950,7 @@
       "orig_n": 94
     },
     {
-      "n": 94,
+      "n": 93,
       "q": "Giai đoạn 1965-1968, Đảng đã lãnh đạo nhân dân đánh bại chiến lược chiến tranh nào của đế quốc Mỹ?",
       "o": [
         {
