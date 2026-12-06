@@ -1063,134 +1063,6 @@
     },
     {
       "n": 34,
-      "q": "Hội nghị nào của BCH Trung ương Đảng đề ra chủ trương hoàn thành thống nhất nước nhà về mặt nhà nước, đưa cả nước tiến lên chủ nghĩa xã hội?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Hội nghị TW 24 Khoá III - 9-1975"
-        },
-        {
-          "key": "B",
-          "text": "Hội nghị TƯ 24 Khoá III - 11-1975"
-        },
-        {
-          "key": "C",
-          "text": "Hội nghị TƯ 24 Khoá III - 4-1976"
-        },
-        {
-          "key": "D",
-          "text": "Hội nghị TƯ 24 Khoá III - 5-1976"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "Theo Cổng thông tin văn kiện Đảng (tulieuvankien.dangcongsan.vn), Nghị quyết số 247-NQ/TW của Hội nghị lần thứ 24 BCH Trung ương Đảng khóa III ký ngày 29-9-1975, đề ra nhiệm vụ hoàn thành thống nhất nước nhà, đưa cả nước tiến lên CNXH. Đáp án đúng là A (9-1975).",
-        "w": {
-          "B": "Tháng 11/1975 là thời điểm Hội nghị Hiệp thương chính trị ở Sài Gòn, không phải Hội nghị Trung ương 24.",
-          "C": "Tháng 4/1976 là thời điểm Tổng tuyển cử bầu Quốc hội chung cả nước.",
-          "D": "Tháng 5/1976 không phải thời điểm diễn ra Hội nghị Trung ương 24 khóa III."
-        }
-      },
-      "orig_n": 35
-    },
-    {
-      "n": 35,
-      "q": "Nội dung trọng tâm của đường lối đổi mới ở Việt Nam (từ tháng 12/1986) phù hợp với xu thế phát triển của thế giới là",
-      "o": [
-        {
-          "key": "A",
-          "text": "mở rộng hợp tác, đối thoại, thỏa hiệp."
-        },
-        {
-          "key": "B",
-          "text": "thiết lập quan hệ đồng minh với các nước lớn."
-        },
-        {
-          "key": "C",
-          "text": "lấy phát triển kinh tế làm trọng điểm."
-        },
-        {
-          "key": "D",
-          "text": "tham gia mọi tổ chức khu vực và quốc tế."
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "Đường lối đổi mới từ Đại hội VI (12/1986) lấy đổi mới kinh tế, phát triển kinh tế làm trọng tâm. Điều này phù hợp xu thế thế giới sau Chiến tranh lạnh, khi các quốc gia đều tập trung phát triển kinh tế.",
-        "w": {
-          "A": "Hợp tác, đối thoại là xu thế quan hệ quốc tế, không phải nội dung trọng tâm của đường lối đổi mới.",
-          "B": "Việt Nam chủ trương độc lập, tự chủ, không liên minh với nước lớn.",
-          "D": "Tham gia mọi tổ chức không phải nội dung trọng tâm; hội nhập được tiến hành có chọn lọc, từng bước."
-        }
-      },
-      "orig_n": 36
-    },
-    {
-      "n": 36,
-      "q": "Bộ Chính trị đã ra chỉ thị về việc lãnh đạo tổng tuyển cử trong cả nước vào ngày nào?",
-      "o": [
-        {
-          "key": "A",
-          "text": "30/12/1975"
-        },
-        {
-          "key": "B",
-          "text": "2/1/1976"
-        },
-        {
-          "key": "C",
-          "text": "3/1/1976"
-        },
-        {
-          "key": "D",
-          "text": "30/1/1976"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "Ngày 3/1/1976, Bộ Chính trị ra chỉ thị về lãnh đạo Tổng tuyển cử trong cả nước. Cuộc Tổng tuyển cử bầu Quốc hội chung diễn ra ngày 25/4/1976, hoàn thành thống nhất đất nước về mặt nhà nước.",
-        "w": {
-          "A": "Ngày 30/12/1975 không phải ngày ban hành chỉ thị này.",
-          "B": "Ngày 2/1/1976 lệch một ngày so với ngày ban hành chỉ thị.",
-          "D": "Ngày 30/1/1976 không phải ngày ban hành chỉ thị này."
-        }
-      },
-      "orig_n": 37
-    },
-    {
-      "n": 37,
-      "q": "Hội nghị hiệp thương chính trị giữa đoàn đại biểu miền Bắc và đoàn đại biểu miền Nam đã họp ở đâu?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Hà Nội"
-        },
-        {
-          "key": "B",
-          "text": "Sài Gòn"
-        },
-        {
-          "key": "C",
-          "text": "Huế"
-        },
-        {
-          "key": "D",
-          "text": "Đà Nẵng"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "Hội nghị Hiệp thương chính trị thống nhất đất nước giữa đoàn đại biểu miền Bắc và miền Nam họp tại Sài Gòn từ ngày 15 đến 21/11/1975. Hội nghị nhất trí chủ trương tổ chức Tổng tuyển cử bầu Quốc hội chung cả nước.",
-        "w": {
-          "A": "Hà Nội là nơi họp Kỳ họp thứ nhất Quốc hội khóa VI (1976), không phải Hội nghị Hiệp thương.",
-          "C": "Huế không phải địa điểm tổ chức Hội nghị Hiệp thương.",
-          "D": "Đà Nẵng không phải địa điểm tổ chức Hội nghị Hiệp thương."
-        }
-      },
-      "orig_n": 38
-    },
-    {
-      "n": 38,
       "q": "Trong đường lối đổi mới (1986), Đảng ta chủ trương lấy đổi mới kinh tế là trọng tâm vì…",
       "o": [
         {
@@ -1222,7 +1094,7 @@
       "orig_n": 39
     },
     {
-      "n": 39,
+      "n": 35,
       "q": "Kỳ họp thứ nhất của Quốc hội nước Việt Nam thống nhất (Quốc hội khoá VI) được tổ chức trong thời gian nào?",
       "o": [
         {
@@ -1254,39 +1126,7 @@
       "orig_n": 40
     },
     {
-      "n": 40,
-      "q": "Nhân tố hàng đầu đảm bảo thắng lợi của cách mạng Việt Nam từ năm 1930 đến nay là",
-      "o": [
-        {
-          "key": "A",
-          "text": "sự lãnh đạo của Đảng Cộng sản Việt Nam."
-        },
-        {
-          "key": "B",
-          "text": "kết hợp sức mạnh dân tộc và sức mạnh thời đại."
-        },
-        {
-          "key": "C",
-          "text": "nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội."
-        },
-        {
-          "key": "D",
-          "text": "không ngừng củng cố tăng cường khối đại đoàn kết dân tộc"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "Sự lãnh đạo đúng đắn của Đảng Cộng sản Việt Nam là nhân tố hàng đầu quyết định mọi thắng lợi của cách mạng Việt Nam từ năm 1930. Các yếu tố khác đều được phát huy dưới sự lãnh đạo của Đảng.",
-        "w": {
-          "B": "Kết hợp sức mạnh dân tộc với sức mạnh thời đại là một bài học lớn, không phải nhân tố hàng đầu.",
-          "C": "Nắm vững ngọn cờ độc lập dân tộc và CNXH là bài học xuyên suốt, nhưng do Đảng đề ra và lãnh đạo thực hiện.",
-          "D": "Đại đoàn kết dân tộc là bài học chiến lược, nhưng chỉ phát huy hiệu quả dưới sự lãnh đạo của Đảng."
-        }
-      },
-      "orig_n": 41
-    },
-    {
-      "n": 41,
+      "n": 36,
       "q": "Kế hoạch 5 năm lần thứ II (1976 - 1980) do đại hội IV thông qua đã đề ra bao nhiêu mục tiêu được xem là cơ bản, vừa là cấp bách?",
       "o": [
         {
@@ -1318,7 +1158,7 @@
       "orig_n": 42
     },
     {
-      "n": 42,
+      "n": 37,
       "q": "Nguyên nhân khách quan nào sau đây thúc đẩy Đảng và Nhà Việt Nam phải tiến hành đổi mới?",
       "o": [
         {
@@ -1350,7 +1190,7 @@
       "orig_n": 43
     },
     {
-      "n": 43,
+      "n": 38,
       "q": "Đại hội IV của Đảng đã rút ra bao nhiêu bài học kinh nghiệm?",
       "o": [
         {
@@ -1382,39 +1222,7 @@
       "orig_n": 44
     },
     {
-      "n": 44,
-      "q": "Một trong những mục tiêu của đường lối đổi mới ở Việt Nam được đề ra từ tháng 12/1986 là…",
-      "o": [
-        {
-          "key": "A",
-          "text": "bước đầu khắc phục hậu quả chiến tranh."
-        },
-        {
-          "key": "B",
-          "text": "hoàn thiện cơ chế quản lý đất nước."
-        },
-        {
-          "key": "C",
-          "text": "đưa đất nước ra khỏi tình trạng khủng hoảng."
-        },
-        {
-          "key": "D",
-          "text": "hoàn thành công cuộc cải cách ruộng đất."
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "Một mục tiêu trước mắt của đường lối đổi mới do Đại hội VI (12/1986) đề ra là ổn định tình hình, đưa đất nước ra khỏi khủng hoảng kinh tế – xã hội. Mục tiêu này được Đại hội VIII (1996) đánh giá là cơ bản đạt được.",
-        "w": {
-          "A": "Khắc phục hậu quả chiến tranh là nhiệm vụ những năm đầu sau 1975.",
-          "B": "Hoàn thiện cơ chế quản lý là quá trình lâu dài, không phải mục tiêu nêu ra năm 1986.",
-          "D": "Cải cách ruộng đất đã hoàn thành ở miền Bắc từ năm 1956."
-        }
-      },
-      "orig_n": 45
-    },
-    {
-      "n": 45,
+      "n": 39,
       "q": "Ngày 14/7/1986, tại Hội nghị Ban chấp hành TW đặc biệt ai được bầu làm Tổng Bí thư?",
       "o": [
         {
@@ -1446,7 +1254,7 @@
       "orig_n": 46
     },
     {
-      "n": 46,
+      "n": 40,
       "q": "Chủ trương đổi mới công tác kế hoạch hoá và cải tiến một cách cơ bản chính sách kinh tế để làm cho sản xuất \"bung ra\" được nêu lên ở Hội nghị nào của Trung ương Đảng, khoá IV?",
       "o": [
         {
@@ -1478,7 +1286,7 @@
       "orig_n": 48
     },
     {
-      "n": 47,
+      "n": 41,
       "q": "Quan điểm đổi mới đất nước của Đảng Cộng sản Việt Nam (từ tháng 12/1986) không có nội dung nào dưới đây?",
       "o": [
         {
@@ -1510,7 +1318,7 @@
       "orig_n": 49
     },
     {
-      "n": 48,
+      "n": 42,
       "q": "Chỉ thị 100 CT/TW của ban Bí thư Trung ương Đảng về khoán sản phẩm đến nhóm và người lao động trong hợp tác xã được ban hành năm nào?",
       "o": [
         {
@@ -1542,7 +1350,7 @@
       "orig_n": 50
     },
     {
-      "n": 49,
+      "n": 43,
       "q": "Những thành tựu Việt Nam đạt được trong việc thực hiện kế hoạch 5 năm 1986 - 1990 chứng tỏ điều gì?",
       "o": [
         {
@@ -1574,7 +1382,7 @@
       "orig_n": 51
     },
     {
-      "n": 50,
+      "n": 44,
       "q": "Chỉ thị 100 CT/TW của ban Bí thư Trung ương Đảng (1-1981) đưa ra chủ trương nào sau đây:",
       "o": [
         {
@@ -1606,7 +1414,7 @@
       "orig_n": 52
     },
     {
-      "n": 51,
+      "n": 45,
       "q": "Tình hình thế giới và trong nước những năm 80 của thế kỉ XX đặt ra yêu cầu cấp bách nào đối với Việt Nam?",
       "o": [
         {
@@ -1638,7 +1446,7 @@
       "orig_n": 53
     },
     {
-      "n": 52,
+      "n": 46,
       "q": "Đại hội nào của Đảng đã chủ trương coi nông nghiệp là mặt trận hàng đầu?",
       "o": [
         {
@@ -1670,7 +1478,7 @@
       "orig_n": 54
     },
     {
-      "n": 53,
+      "n": 47,
       "q": "Nội dung nào không thuộc đường lối đổi mới kinh tế của Đảng Cộng sản Việt Nam đề ra trong Đại hội Đảng toàn quốc lần thứ VI (1986)?",
       "o": [
         {
@@ -1702,7 +1510,7 @@
       "orig_n": 55
     },
     {
-      "n": 54,
+      "n": 48,
       "q": "Hội nghị nào của Ban Chấp hành Trung ương Đảng khoá V đã quyết định phải dứt khoát xoá bỏ cơ chế tập trung quan liêu bao cấp, thực hiện hạch toán kinh doanh xã hội chủ nghĩa?",
       "o": [
         {
@@ -1734,7 +1542,7 @@
       "orig_n": 56
     },
     {
-      "n": 55,
+      "n": 49,
       "q": "Nội dung nào không phản ánh đúng những mục tiêu Đảng Cộng sản Việt Nam đề ra trong Kế hoạch 5 năm (1996 - 2000)?",
       "o": [
         {
@@ -1766,39 +1574,7 @@
       "orig_n": 57
     },
     {
-      "n": 56,
-      "q": "Đại hội nào của Đảng được gọi là Đại hội \"Trí tuệ, đổi mới, dân chủ, kỷ cương và đoàn kết\"?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Đại hội lần thứ V"
-        },
-        {
-          "key": "B",
-          "text": "Đại hội lần thứ VI"
-        },
-        {
-          "key": "C",
-          "text": "Đại hội lần thứ VII"
-        },
-        {
-          "key": "D",
-          "text": "Đại hội lần thứ VIII"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "Đại hội VII (6/1991) được gọi là Đại hội “Trí tuệ – Đổi mới – Dân chủ – Kỷ cương – Đoàn kết”. Đại hội thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH và Chiến lược ổn định, phát triển kinh tế – xã hội đến năm 2000.",
-        "w": {
-          "A": "Đại hội V (1982) không mang tên gọi này.",
-          "B": "Đại hội VI (1986) được gọi là Đại hội đổi mới.",
-          "D": "Đại hội VIII (1996) mở đầu thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa."
-        }
-      },
-      "orig_n": 58
-    },
-    {
-      "n": 57,
+      "n": 50,
       "q": "Nền kinh tế hàng hóa nhiều thành phần, vận hành theo cơ chế thị trường có sự quản lí của nhà nước bước đầu hình thành sau khi thực hiện…",
       "o": [
         {
@@ -1830,39 +1606,7 @@
       "orig_n": 59
     },
     {
-      "n": 58,
-      "q": "\"Nước ta đã ra khỏi khủng hoảng kinh tế - xã hội, nhưng một số mặt còn chưa vững chắc\" là đánh giá tổng quát của Đại hội nào?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Đại hội VI"
-        },
-        {
-          "key": "B",
-          "text": "Đại hội VII"
-        },
-        {
-          "key": "C",
-          "text": "Đại hội VIII"
-        },
-        {
-          "key": "D",
-          "text": "Đại hội IX"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "Đại hội VIII (6/1996) đánh giá: nước ta đã ra khỏi khủng hoảng kinh tế – xã hội nhưng một số mặt còn chưa vững chắc, và chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa.",
-        "w": {
-          "A": "Đại hội VI (1986) diễn ra khi đất nước đang khủng hoảng trầm trọng.",
-          "B": "Đại hội VII (1991) xác định đất nước chưa ra khỏi khủng hoảng.",
-          "D": "Đại hội IX (2001) tổng kết 15 năm đổi mới, đánh giá này đã được nêu từ Đại hội VIII."
-        }
-      },
-      "orig_n": 60
-    },
-    {
-      "n": 59,
+      "n": 51,
       "q": "Nội dung đổi mới về kinh tế ở Việt Nam (từ tháng 12/1986) và Chính sách kinh tế mới (NEP, 1921) ở nước Nga có điểm tương đồng là",
       "o": [
         {
@@ -1894,7 +1638,7 @@
       "orig_n": 61
     },
     {
-      "n": 60,
+      "n": 52,
       "q": "Trong các nguồn lực để công nghiệp hóa, hiện đại hóa ở nước ta đến năm 2020, Đại hội VIII của Đảng đã xác định nguồn lực nào là yếu tố cơ bản cho sự phát triển nhanh và bền vững?",
       "o": [
         {
@@ -1926,7 +1670,7 @@
       "orig_n": 62
     },
     {
-      "n": 61,
+      "n": 53,
       "q": "Thực tiễn lịch sử nào là yếu tố quyết định Việt Nam phải tiến hành sự nghiệp đổi mới đất nước (từ năm 1986)?",
       "o": [
         {
@@ -1958,7 +1702,7 @@
       "orig_n": 63
     },
     {
-      "n": 62,
+      "n": 54,
       "q": "Đại hội nào của Đảng khẳng định: Tư tưởng Hồ Chí Minh không chỉ là kết quả của sự vận dụng sáng tạo mà còn phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta?",
       "o": [
         {
@@ -1990,7 +1734,7 @@
       "orig_n": 64
     },
     {
-      "n": 63,
+      "n": 55,
       "q": "Đại hội nào của Đảng có chủ trương: “tạo nền tảng để đến năm 2020 Việt Nam cơ bản trở thành một nước công nghiệp hiện đại”?",
       "o": [
         {
@@ -2022,7 +1766,7 @@
       "orig_n": 65
     },
     {
-      "n": 64,
+      "n": 56,
       "q": "Từ khi ra đời đến nay Đảng ta có bao nhiêu cương lĩnh?",
       "o": [
         {
@@ -2054,7 +1798,7 @@
       "orig_n": 66
     },
     {
-      "n": 65,
+      "n": 57,
       "q": "Việt Nam có thể rút ra kinh nghiệm gì từ sự phát triển kinh tế của các nước tư bản sau Chiến tranh thế giới thứ hai để đẩy mạnh sự nghiệp công nghiệp hóa, hiện đại hóa đất nước?",
       "o": [
         {
@@ -2086,7 +1830,7 @@
       "orig_n": 67
     },
     {
-      "n": 66,
+      "n": 58,
       "q": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được thông qua trong Đại hội nào của Đảng?",
       "o": [
         {
@@ -2118,7 +1862,7 @@
       "orig_n": 68
     },
     {
-      "n": 67,
+      "n": 59,
       "q": "Điểm tương đồng trong công cuộc cải cách - mở cửa ở Trung Quốc (từ 1978) với công cuộc cải tổ của Liên Xô (1985 - 1991) và đổi mới đất nước ở Việt Nam (từ 1986) là gì?",
       "o": [
         {
@@ -2150,7 +1894,7 @@
       "orig_n": 69
     },
     {
-      "n": 68,
+      "n": 60,
       "q": "Vấn đề đổi mới đất nước đi lên chủ nghĩa xã hội đã được Đảng Cộng sản Việt Nam nhận thức như thế nào?",
       "o": [
         {
@@ -2182,7 +1926,7 @@
       "orig_n": 70
     },
     {
-      "n": 69,
+      "n": 61,
       "q": "Tại Đại hội nào của Đảng Cộng sản Việt Nam coi: \"Giáo dục là quốc sách hàng đầu\" ?",
       "o": [
         {
@@ -2214,39 +1958,7 @@
       "orig_n": 71
     },
     {
-      "n": 70,
-      "q": "Đường lối đổi mới của Đảng và Nhà nước Việt Nam được thông qua tại…",
-      "o": [
-        {
-          "key": "A",
-          "text": "Đại hội lần thứ VI (12-1986)."
-        },
-        {
-          "key": "B",
-          "text": "Đại hội lần thứ VII (6-1991)."
-        },
-        {
-          "key": "C",
-          "text": "Đại hội lần thứ VIII (6-1996)."
-        },
-        {
-          "key": "D",
-          "text": "Đại hội lần thứ IX (4 - 2001)."
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (15 đến 18-12-1986) đã đề ra đường lối đổi mới toàn diện đất nước. Đây là bước ngoặt đưa Việt Nam thoát dần khỏi khủng hoảng kinh tế – xã hội.",
-        "w": {
-          "B": "Đại hội VII (6-1991) thông qua Cương lĩnh 1991, tiếp tục và phát triển đường lối đổi mới chứ không khởi xướng.",
-          "C": "Đại hội VIII (6-1996) đưa đất nước sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa.",
-          "D": "Đại hội IX (4-2001) xác định mô hình kinh tế thị trường định hướng XHCN, khi đổi mới đã diễn ra 15 năm."
-        }
-      },
-      "orig_n": 72
-    },
-    {
-      "n": 71,
+      "n": 62,
       "q": "Nội dung trọng tâm đường lối đổi mới của Đảng và Nhà nước được nêu ra tại Đại hội lần thứ VI là đổi mới về…",
       "o": [
         {
@@ -2278,7 +1990,7 @@
       "orig_n": 73
     },
     {
-      "n": 72,
+      "n": 63,
       "q": "Nhiệm vụ chiến lược của Đảng, Nhà nước và nhân dân Việt Nam từ sau năm 1986 đến nay là gì?",
       "o": [
         {
@@ -2310,7 +2022,7 @@
       "orig_n": 74
     },
     {
-      "n": 73,
+      "n": 64,
       "q": "Đại hội đại biểu toàn quốc lần thứ VI (1986) của Đảng đã bầu ai làm Tổng Bí thư?",
       "o": [
         {
@@ -2342,39 +2054,7 @@
       "orig_n": 75
     },
     {
-      "n": 74,
-      "q": "Điểm giống nhau cơ bản giữa công cuộc cải tổ của Liên Xô (từ năm 1983) với cải cách mở cửa của Trung Quốc (từ năm 1978) và đổi mới ở Việt Nam (từ năm 1986)?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Hoàn cảnh lịch sử và yêu cầu cải cách"
-        },
-        {
-          "key": "B",
-          "text": "Trọng tâm cải cách"
-        },
-        {
-          "key": "C",
-          "text": "Vai trò của Đảng cộng sản"
-        },
-        {
-          "key": "D",
-          "text": "Kết quả cải cách"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "Cả Liên Xô, Trung Quốc và Việt Nam đều tiến hành cải cách xuất phát từ hoàn cảnh tương tự: mô hình kế hoạch hóa tập trung bộc lộ khuyết tật, kinh tế trì trệ hoặc khủng hoảng, đòi hỏi phải cải cách để phát triển. Điểm giống nhau cơ bản vì vậy là hoàn cảnh và yêu cầu cải cách.",
-        "w": {
-          "B": "Trọng tâm khác nhau: Trung Quốc và Việt Nam lấy kinh tế làm trọng tâm, còn cải tổ ở Liên Xô lại đẩy mạnh cải tổ chính trị.",
-          "C": "Vai trò của Đảng khác nhau: Đảng ở Trung Quốc và Việt Nam giữ vững quyền lãnh đạo, còn ở Liên Xô Đảng mất dần vai trò lãnh đạo.",
-          "D": "Kết quả trái ngược: Trung Quốc và Việt Nam thành công, còn Liên Xô sụp đổ năm 1991."
-        }
-      },
-      "orig_n": 76
-    },
-    {
-      "n": 75,
+      "n": 65,
       "q": "Đại hội đại biểu toàn quốc lần thứ VI (1986) của Đảng đã xác định nhiệm vụ, mục tiêu trước mắt của kế hoạch 5 năm 1986 - 1990 là thực hiện:",
       "o": [
         {
@@ -2406,7 +2086,7 @@
       "orig_n": 77
     },
     {
-      "n": 76,
+      "n": 66,
       "q": "Thuận lợi cơ bản Việt Nam sẽ nhận được khi mở cửa, hội nhập với thế giới là gì?",
       "o": [
         {
@@ -2438,7 +2118,7 @@
       "orig_n": 78
     },
     {
-      "n": 77,
+      "n": 67,
       "q": "Thách thức lớn nhất mà Việt Nam sẽ gặp phải khi mở cửa, hội nhập với thế giới?",
       "o": [
         {
@@ -2470,7 +2150,7 @@
       "orig_n": 79
     },
     {
-      "n": 78,
+      "n": 68,
       "q": "Đại hội Đảng lần thứ VI (12/1986) là đại hội…",
       "o": [
         {
@@ -2502,7 +2182,7 @@
       "orig_n": 80
     },
     {
-      "n": 79,
+      "n": 69,
       "q": "Chủ trương xây dựng Nhà nước pháp quyền xã hội chủ nghĩa, Nhà nước của dân, do dân và vì dân là nội dung trong đường lối đổi mới của Đảng Cộng sản Việt Nam (từ tháng 12/1986) về…",
       "o": [
         {
@@ -2534,7 +2214,7 @@
       "orig_n": 81
     },
     {
-      "n": 80,
+      "n": 70,
       "q": "Bài học kinh nghiệm cơ bản nào được rút ra cho Đảng Cộng sản Việt Nam trong quá trình tổ chức và lãnh đạo cách mạng từ công cuộc đổi mới đất nước (từ tháng 12-1986)?",
       "o": [
         {
@@ -2566,7 +2246,7 @@
       "orig_n": 82
     },
     {
-      "n": 81,
+      "n": 71,
       "q": "Từ năm 1996 - 2000, ba mặt hàng xuất khẩu chủ lực của Việt Nam là…",
       "o": [
         {
@@ -2598,7 +2278,7 @@
       "orig_n": 83
     },
     {
-      "n": 82,
+      "n": 72,
       "q": "Mục tiêu của đường lối đổi mới ở Việt Nam được đề ra từ đại hội đảng VI (12-1986) là…",
       "o": [
         {
@@ -2630,7 +2310,7 @@
       "orig_n": 84
     },
     {
-      "n": 83,
+      "n": 73,
       "q": "Ngày 20-9-1977, Việt Nam là thành viên thứ mấy của Liên hợp quốc?",
       "o": [
         {
@@ -2662,7 +2342,7 @@
       "orig_n": 85
     },
     {
-      "n": 84,
+      "n": 74,
       "q": "Tên nước Cộng hòa xã hội chủ nghĩa Việt Nam được Quốc hội thông qua vào thời gian nào?",
       "o": [
         {
@@ -2694,39 +2374,7 @@
       "orig_n": 86
     },
     {
-      "n": 85,
-      "q": "Đảng Lao động Việt Nam đã đề ra nhiệm vụ hoàn thành thống nhất đất nước về mặt Nhà nước tại Hội nghị lần thứ bao nhiêu?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Hội nghị lần thứ 19."
-        },
-        {
-          "key": "B",
-          "text": "Hội nghị lần thứ 20."
-        },
-        {
-          "key": "C",
-          "text": "Hội nghị lần thứ 22."
-        },
-        {
-          "key": "D",
-          "text": "Hội nghị lần thứ 24."
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Hội nghị lần thứ 24 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (khóa III, 8-1975) đề ra nhiệm vụ hoàn thành thống nhất đất nước về mặt nhà nước. Sau đó là Hội nghị Hiệp thương (11-1975) và Tổng tuyển cử (4-1976).",
-        "w": {
-          "A": "Hội nghị Trung ương 19 (1971) bàn về nhiệm vụ trong kháng chiến chống Mỹ.",
-          "B": "Hội nghị Trung ương 20 diễn ra trong thời kỳ kháng chiến, chưa đặt vấn đề thống nhất về mặt nhà nước.",
-          "C": "Hội nghị Trung ương 22 bàn về nhiệm vụ trong kháng chiến và kinh tế miền Bắc, không phải hội nghị bàn thống nhất nhà nước."
-        }
-      },
-      "orig_n": 87
-    },
-    {
-      "n": 86,
+      "n": 75,
       "q": "Ngày 25-4-1976 Tổng tuyển cử bầu Quốc Hội chung trong cả nước có bao nhiêu cử tri tham gia?",
       "o": [
         {
@@ -2758,7 +2406,7 @@
       "orig_n": 88
     },
     {
-      "n": 87,
+      "n": 76,
       "q": "Hội nghị Hiệp thương chính trị thống nhất đất nước giữa hai miền Nam - Bắc Việt Nam (tháng 11/1975), đã thông qua vấn đề gì?",
       "o": [
         {
@@ -2790,7 +2438,7 @@
       "orig_n": 89
     },
     {
-      "n": 88,
+      "n": 77,
       "q": "Biện pháp cải cách hành chính là nhằm xây dựng thành tố nào trong hệ thống chính trị Việt Nam?",
       "o": [
         {
@@ -2822,7 +2470,7 @@
       "orig_n": 90
     },
     {
-      "n": 89,
+      "n": 78,
       "q": "Biện pháp tiếp tục đổi mới tổ chức và hoạt động của Quốc hội là nhằm xây dựng thành tố nào trong hệ thống chính trị Việt Nam?",
       "o": [
         {
@@ -2854,7 +2502,7 @@
       "orig_n": 91
     },
     {
-      "n": 90,
+      "n": 79,
       "q": "Trong những đặc điểm chủ yếu sau đây của kinh tế thị trường, đặc điểm nào trái với chủ trương “Nhà nước quản lý nền kinh tế chủ yếu bằng mệnh lệnh hành chính dựa trên hệ thống chỉ tiêu pháp lệnh áp đặt từ trên xuống”?",
       "o": [
         {
@@ -2886,7 +2534,7 @@
       "orig_n": 92
     },
     {
-      "n": 91,
+      "n": 80,
       "q": "Việt Nam gia nhập ASEAN vào năm nào?",
       "o": [
         {
@@ -2918,7 +2566,7 @@
       "orig_n": 93
     },
     {
-      "n": 92,
+      "n": 81,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Đa dạng hóa các loại hình cứu trợ xã hội, tạo nhiều việc làm ở trong nước và đẩy mạnh xuất khẩu lao động” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -2950,7 +2598,7 @@
       "orig_n": 94
     },
     {
-      "n": 93,
+      "n": 82,
       "q": "Trong các thành tố của hệ thống chính trị ở Việt Nam hiện nay, vai trò giám sát và phản biện xã hội là thuộc thành tố nào trong hệ thống chính trị Việt Nam?",
       "o": [
         {
@@ -2982,7 +2630,7 @@
       "orig_n": 95
     },
     {
-      "n": 94,
+      "n": 83,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Xây dựng chiến lược quốc gia về nâng cao sức khỏe và cải thiện giống nòi” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3014,7 +2662,7 @@
       "orig_n": 96
     },
     {
-      "n": 95,
+      "n": 84,
       "q": "Việt Nam bắt đầu thực hiện các cam kết khi gia nhập Khu vực Mậu dịch tự do ASEAN (AFTA) vào năm nào?",
       "o": [
         {
@@ -3046,7 +2694,7 @@
       "orig_n": 97
     },
     {
-      "n": 96,
+      "n": 85,
       "q": "Văn kiện Đại hội nào của Đảng bắt đầu sử dụng khái niệm kinh tế thị trường định hướng xã hội chủ nghĩa?",
       "o": [
         {
@@ -3078,7 +2726,7 @@
       "orig_n": 98
     },
     {
-      "n": 97,
+      "n": 86,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Đẩy mạnh công tác bảo vệ giống nòi, kiên trì phòng chống HIV/AIDS và các tệ nạn xã hội” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3110,7 +2758,7 @@
       "orig_n": 99
     },
     {
-      "n": 98,
+      "n": 87,
       "q": "Đại hội IX của Đảng đã xác định nền kinh tế nước ta có mấy thành phần?",
       "o": [
         {
@@ -3142,7 +2790,7 @@
       "orig_n": 100
     },
     {
-      "n": 99,
+      "n": 88,
       "q": "Đại hội X của Đảng đã xác định nền kinh tế nước ta có mấy thành phần?",
       "o": [
         {
@@ -3174,7 +2822,7 @@
       "orig_n": 101
     },
     {
-      "n": 100,
+      "n": 89,
       "q": "Việt Nam bình thường hoá quan hệ với Hoa Kỳ vào năm nào?",
       "o": [
         {
@@ -3206,7 +2854,7 @@
       "orig_n": 102
     },
     {
-      "n": 101,
+      "n": 90,
       "q": "Yếu tố nào trong các yếu tố sau đây không thuộc thể chế kinh tế thị trường?",
       "o": [
         {
@@ -3238,7 +2886,7 @@
       "orig_n": 103
     },
     {
-      "n": 102,
+      "n": 91,
       "q": "Việt Nam gia nhập tổ chức Diễn đàn Hợp tác kinh tế châu Á - Thái Bình Dương (APEC) vào năm nào?",
       "o": [
         {
@@ -3270,7 +2918,7 @@
       "orig_n": 104
     },
     {
-      "n": 103,
+      "n": 92,
       "q": "Biện pháp “Xử lý triệt để những điểm ô nhiễm môi trường nghiêm trọng và ngăn chặn để không phát sinh thêm” phù hợp với chủ trương nào dưới đây?",
       "o": [
         {
@@ -3302,7 +2950,7 @@
       "orig_n": 105
     },
     {
-      "n": 104,
+      "n": 93,
       "q": "Biện pháp “Đổi mới cơ chế quản lý khoa học và công nghệ” phù hợp với chủ trương nào dưới đây?",
       "o": [
         {
@@ -3334,7 +2982,7 @@
       "orig_n": 106
     },
     {
-      "n": 105,
+      "n": 94,
       "q": "Biện pháp “Phát triển đa dạng các hình thức hoạt động nhân đạo không vì mục tiêu lợi nhuận” phù hợp với chủ trương nào dưới đây?",
       "o": [
         {
@@ -3366,7 +3014,7 @@
       "orig_n": 107
     },
     {
-      "n": 106,
+      "n": 95,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Xây dựng gia đình no ấm, tiến bộ, hạnh phúc; bảo đảm bình đẳng giới; chống nạn bạo hành trong quan hệ gia đình là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3398,7 +3046,7 @@
       "orig_n": 108
     },
     {
-      "n": 107,
+      "n": 96,
       "q": "Vai trò tập hợp, đoàn kết rộng rãi các tầng lớp nhân dân là thuộc thành tố nào trong hệ thống chính trị Việt Nam?",
       "o": [
         {
@@ -3430,7 +3078,7 @@
       "orig_n": 109
     },
     {
-      "n": 108,
+      "n": 97,
       "q": "Đại hội nào của Đảng ta đã xác định: Đảng Cộng sản Việt Nam là đội tiên phong của giai cấp công nhân, đồng thời là đội tiên phong của nhân dân lao động và của dân tộc Việt Nam; đại biểu trung thành lợi ích của giai cấp công nhân, nhân dân lao động và của dân tộc?",
       "o": [
         {
@@ -3462,39 +3110,7 @@
       "orig_n": 110
     },
     {
-      "n": 109,
-      "q": "Bắt đầu từ Đại hội nào Đảng ta khẳng định: “Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hoà bình, độc lập và phát triển”?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Đại hội VI"
-        },
-        {
-          "key": "B",
-          "text": "Đại hội VII"
-        },
-        {
-          "key": "C",
-          "text": "Đại hội VIII"
-        },
-        {
-          "key": "D",
-          "text": "Đại hội IX"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Đại hội IX (2001) phát triển phương châm đối ngoại thành: Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế. Điểm mới so với trước là bổ sung cụm từ đối tác tin cậy.",
-        "w": {
-          "A": "Đại hội VI (1986) mới chủ trương mở rộng quan hệ đối ngoại, chưa có phương châm này.",
-          "B": "Đại hội VII (1991) dùng câu Việt Nam muốn là bạn với tất cả các nước, chưa có cụm từ đối tác tin cậy.",
-          "C": "Đại hội VIII (1996) tiếp tục phương châm muốn là bạn của Đại hội VII."
-        }
-      },
-      "orig_n": 112
-    },
-    {
-      "n": 110,
+      "n": 98,
       "q": "Bắt đầu từ Đại hội nào Đảng ta khẳng định: “Việt Nam là bạn, đối tác tin cậy của các nước trong cộng đồng quốc tế, tham gia tích cực vào tiến trình hợp tác quốc tế và khu vực”?",
       "o": [
         {
@@ -3526,7 +3142,7 @@
       "orig_n": 113
     },
     {
-      "n": 111,
+      "n": 99,
       "q": "Nhận thức về kinh tế thị trường thời kỳ đổi mới có sự thay đổi căn bản và sâu sắc khi cho rằng kinh tế thị trường không phải là cái riêng có của chủ nghĩa tư bản, mà nó còn tồn tại trong thời kỳ quá độ lên chủ nghĩa xã hội. Lập luận nào dưới đây là minh chứng chắc chắn nhất cho nhận thức trên.",
       "o": [
         {
@@ -3558,7 +3174,7 @@
       "orig_n": 114
     },
     {
-      "n": 112,
+      "n": 100,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Phát triển hài hòa, không chạy theo số lượng, tăng trưởng bằng mọi giá” phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3590,7 +3206,7 @@
       "orig_n": 115
     },
     {
-      "n": 113,
+      "n": 101,
       "q": "Trong những đặc điểm chủ yếu sau đây của kinh tế thị trường, đặc điểm nào trái với chủ trương “Giá sản phẩm của doanh nghiệp phải trình Chính phủ phê duyệt”.",
       "o": [
         {
@@ -3622,7 +3238,7 @@
       "orig_n": 117
     },
     {
-      "n": 114,
+      "n": 102,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Xây dựng và thực hiện có kết quả cao chương trình xóa đói, giảm nghèo; đề phòng tái đói, tái nghèo” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3654,7 +3270,7 @@
       "orig_n": 118
     },
     {
-      "n": 115,
+      "n": 103,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Bảo đảm cung ứng dịch vụ công thiết yếu, bình đẳng cho mọi người dân, tạo việc làm và thu nhập, chăm sóc sức khỏe cộng đồng” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3686,7 +3302,7 @@
       "orig_n": 119
     },
     {
-      "n": 116,
+      "n": 104,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: \"Xây dựng hệ thống an sinh xã hội đa dạng; phát triển mạnh hệ thống bảo hiểm” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3718,7 +3334,7 @@
       "orig_n": 120
     },
     {
-      "n": 117,
+      "n": 105,
       "q": "Trong những đặc điểm chủ yếu sau đây của kinh tế thị trường, đặc điểm nào trái với chủ trương “Sản phẩm nghiên cứu khoa học của cơ quan và cá nhân do Nhà nước đặt hàng và Nhà nước nghiệm thu”?",
       "o": [
         {
@@ -3750,7 +3366,7 @@
       "orig_n": 121
     },
     {
-      "n": 118,
+      "n": 106,
       "q": "Trong các thành tố của hệ thống chính trị ở Việt Nam hiện nay, thành tố nào sau đây vừa lãnh đạo hệ thống chính trị, vừa là bộ phận của hệ thống đó?",
       "o": [
         {
@@ -3782,7 +3398,7 @@
       "orig_n": 122
     },
     {
-      "n": 119,
+      "n": 107,
       "q": "Cơ chế quản lý tập trung quan liêu, bao cấp thực hiện trong giai đoạn trước đổi mới đã gây ra những tác hại sau đây. Tác hại nào làm cho đất nước nghèo đi, kinh tế khủng hoảng?",
       "o": [
         {
@@ -3814,7 +3430,7 @@
       "orig_n": 123
     },
     {
-      "n": 120,
+      "n": 108,
       "q": "Nhận thức về kinh tế thị trường thời kỳ đổi mới có sự thay đổi căn bản và sâu sắc khi cho rằng kinh tế thị trường không phải là cái riêng có của chủ nghĩa tư bản, mà nó còn tồn tại trong thời kỳ quá độ lên chủ nghĩa xã hội. Lập luận nào dưới đây đã khiến cho không ít người nghĩ rằng kinh tế thị trường là sản phẩm riêng của chủ nghĩa tư bản?",
       "o": [
         {
@@ -3846,39 +3462,7 @@
       "orig_n": 124
     },
     {
-      "n": 121,
-      "q": "Đại hội VI của Đảng đã đưa ra nhận thức mới về mối quan hệ giữa chính sách xã hội với phát triển kinh tế. Hỏi “Một số doanh nghiệp ở các khu công nghiệp đã quan tâm xây nhà ở cho công nhân từ địa phương khác đến làm việc cho doanh nghiệp khiến cho họ yên tâm sản xuất, phấn khởi làm tốt công việc” là minh chứng cho điểm nào dưới đây?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Trình độ phát triển kinh tế là điều kiện vật chất để thực hiện chính sách xã hội nhưng những mục tiêu xã hội lại là mục đích của các hoạt dộng kinh tế"
-        },
-        {
-          "key": "B",
-          "text": "Ngay trong khuôn khổ của hoạt động kinh tế, chính sách xã hội có ảnh hưởng trực tiếp đến năng suất lao động, chất lượng sản phẩm, khả năng thu hút và giữ chân người lao động"
-        },
-        {
-          "key": "C",
-          "text": "Mục tiêu của chính sách xã hội thống nhất với mục tiêu phát triển kinh tế ở chỗ đều nhằm phát huy sức mạnh của nhân tố con người"
-        },
-        {
-          "key": "D",
-          "text": "Phát triển kinh tế là cơ sở và tiền đề để thực hiện các chính sách xã hội, dồng thời thực hiện tốt các chính sách xã hội là động lực thúc đẩy phát triển kinh tế"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "Việc doanh nghiệp xây nhà ở cho công nhân là một chính sách xã hội ngay trong hoạt động kinh tế. Nó giúp người lao động yên tâm, gắn bó, làm việc hiệu quả, minh chứng rằng chính sách xã hội ảnh hưởng trực tiếp đến năng suất và khả năng thu hút, giữ chân người lao động.",
-        "w": {
-          "A": "Điểm này nói về quan hệ tổng quát: kinh tế là điều kiện vật chất, mục tiêu xã hội là mục đích, không sát với ví dụ ở cấp doanh nghiệp.",
-          "C": "Điểm này nói về sự thống nhất mục tiêu ở tầm khái quát (phát huy nhân tố con người), không cụ thể bằng B.",
-          "D": "Điểm này nêu quan hệ biện chứng chung ở tầm vĩ mô, không trực tiếp chỉ tác động trong khuôn khổ doanh nghiệp."
-        }
-      },
-      "orig_n": 125
-    },
-    {
-      "n": 122,
+      "n": 109,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Mục tiêu phát triển kinh tế phải tính đến các tác động và hậu quả xã hội có thể xảy ra để chủ động xử lý\" phù hợp với quan điểm nào?",
       "o": [
         {
@@ -3910,7 +3494,7 @@
       "orig_n": 126
     },
     {
-      "n": 123,
+      "n": 110,
       "q": "Bắt đầu từ Đại hội nào Đảng ta khẳng định: “Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hoà bình, độc lập và phát triển”?",
       "o": [
         {
@@ -3942,7 +3526,7 @@
       "orig_n": 127
     },
     {
-      "n": 124,
+      "n": 111,
       "q": "Nhận thức về kinh tế thị trường thời kỳ đổi mới có sự thay đổi căn bản và sâu sắc khi cho rằng kinh tế thị trường không phải là cái riêng có của chủ nghĩa tư bản, mà nó còn tồn tại trong thời kỳ quá độ lên chủ nghĩa xã hội. Lập luận nào dưới đây cho đến nay mới chỉ được lịch sử xác nhận một nửa?",
       "o": [
         {
@@ -3974,7 +3558,7 @@
       "orig_n": 128
     },
     {
-      "n": 125,
+      "n": 112,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Xóa bỏ quan điểm bao cấp, cào bằng; chấm dứt cơ chế xin - cho trong chính sách xã hội” phù hợp với quan điểm nào?",
       "o": [
         {
@@ -4004,38 +3588,6 @@
         }
       },
       "orig_n": 129
-    },
-    {
-      "n": 126,
-      "q": "Trong các cơ sở hình thành hệ thống chuyên chính vô sản ở nước ta, “Việc Đại hội IV của Đảng nhận định rằng, muốn đưa sự nghiệp cách mạng đến toàn thắng thì điều kiện quyết định trước tiên là phải thiết lập chuyên chính vô sản” đã tạo ra cơ sở nào cho hệ thống chuyên chính vô sản ở nước ta?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Cơ sở lý luận Mác - Lênin"
-        },
-        {
-          "key": "B",
-          "text": "Đường lối chung của cách mạng Việt Nam"
-        },
-        {
-          "key": "C",
-          "text": "Cơ sở kinh tế"
-        },
-        {
-          "key": "D",
-          "text": "Cơ sở xã hội"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "Đại hội IV (12-1976) xác định đường lối chung của cách mạng XHCN, trong đó nêu rõ điều kiện quyết định trước tiên là phải thiết lập và không ngừng tăng cường chuyên chính vô sản. Nhận định này chính là cơ sở về đường lối chung (cơ sở chính trị) cho việc xây dựng hệ thống chuyên chính vô sản.",
-        "w": {
-          "A": "Cơ sở lý luận là học thuyết Mác – Lênin về chuyên chính vô sản, không phải nhận định của một kỳ đại hội.",
-          "C": "Cơ sở kinh tế là chế độ công hữu và nền kinh tế kế hoạch hóa tập trung.",
-          "D": "Cơ sở xã hội là liên minh công nhân – nông dân – trí thức, do giai cấp công nhân lãnh đạo."
-        }
-      },
-      "orig_n": 140
     }
   ]
 }

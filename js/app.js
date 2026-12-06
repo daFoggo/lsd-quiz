@@ -161,7 +161,7 @@
   }
   function globalStats() {
     let total = 0, answered = 0;
-    CHAPTERS.forEach((c) => {
+    CHAPTERS.filter((c) => c.id !== 'rv').forEach((c) => {
       const s = chapterStats(c);
       total += s.total;
       answered += s.answered;
