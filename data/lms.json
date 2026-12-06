@@ -1,0 +1,3018 @@
+{
+  "id": "lms",
+  "label": "Tổng hợp",
+  "title": "Đề thi LMS tổng hợp",
+  "description": "Bộ câu hỏi tổng hợp kiến thức xuyên suốt các chương, bám sát cấu trúc đề thi trên hệ thống LMS.",
+  "source": "https://azota.vn/de-thi/3xqyfb",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Hội nghị nào của BCH Trung ương Đảng đã xác định đường lối đấu tranh chống chiến lược chiến tranh cục bộ của Đế quốc Mỹ?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 11 (3-1965) và Hội nghị Ban chấp hành Trung ương lần thứ 12 (12/1965)"
+        },
+        {
+          "key": "B",
+          "text": "Hội nghị Bộ Chính trị tháng 1/1961 và tháng 2/1962"
+        },
+        {
+          "key": "C",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 15 - khóa II (1-1959)"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án còn lại đều sai"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Khi Mỹ ồ ạt đưa quân viễn chinh vào miền Nam, chuyển sang chiến lược \"chiến tranh cục bộ\" (1965), Hội nghị Trung ương 11 (3/1965) và Hội nghị Trung ương 12 (12/1965) khóa III đã đề ra đường lối kháng chiến chống Mỹ, cứu nước trên phạm vi cả nước. Hai hội nghị khẳng định quyết tâm đánh thắng giặc Mỹ xâm lược, nêu rõ mục tiêu, phương châm và nhiệm vụ của mỗi miền.",
+        "w": {
+          "B": "Các Hội nghị Bộ Chính trị 1/1961 và 2/1962 đề ra chủ trương đối phó với \"chiến tranh đặc biệt\", không phải \"chiến tranh cục bộ\".",
+          "C": "Hội nghị Trung ương 15 (1/1959) mở đường cho phong trào Đồng khởi, khi Mỹ chưa tiến hành chiến tranh cục bộ.",
+          "D": "Sai vì phương án A là đúng."
+        }
+      },
+      "orig_n": 1
+    },
+    {
+      "n": 2,
+      "q": "Hội nghị lần thứ 8 BCH TU (1941) Đảng đã xác định rõ hình thức đấu tranh là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Thực hiện phương pháp bạo lực cách mạng"
+        },
+        {
+          "key": "B",
+          "text": "Đấu tranh quân sự, chính trị, ngoại giao"
+        },
+        {
+          "key": "C",
+          "text": "Đấu tranh vũ trang kết hợp với đấu tranh chính trị"
+        },
+        {
+          "key": "D",
+          "text": "Khởi nghĩa vũ trang"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Hội nghị Trung ương 8 (5/1941) do Nguyễn Ái Quốc chủ trì xác định chuẩn bị khởi nghĩa vũ trang là nhiệm vụ trung tâm của Đảng và nhân dân. Hội nghị chỉ rõ con đường đi từ khởi nghĩa từng phần ở từng địa phương tiến lên tổng khởi nghĩa khi thời cơ đến.",
+        "w": {
+          "A": "Bạo lực cách mạng là phương pháp chung, quá khái quát, không phải hình thức đấu tranh được Hội nghị 8 nêu cụ thể.",
+          "B": "Kết hợp quân sự, chính trị, ngoại giao là phương châm của các cuộc kháng chiến về sau, không phải chủ trương năm 1941.",
+          "C": "Kết hợp đấu tranh vũ trang với chính trị là cách nói chung, chưa phản ánh đúng hình thức được xác định là khởi nghĩa vũ trang giành chính quyền."
+        }
+      },
+      "orig_n": 2
+    },
+    {
+      "n": 3,
+      "q": "Hội Việt Nam Cách mạng Thanh niên thực hiện chủ trương “Vô sản hóa” vào thời điểm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cuối năm 1927 đầu năm 1928"
+        },
+        {
+          "key": "B",
+          "text": "Cuối năm 1926 đầu năm 1927"
+        },
+        {
+          "key": "C",
+          "text": "Cuối năm 1929 đầu năm 1930"
+        },
+        {
+          "key": "D",
+          "text": "Cuối năm 1928 đầu năm 1929"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Từ cuối năm 1928 đến đầu năm 1929, Hội Việt Nam Cách mạng Thanh niên thực hiện chủ trương \"vô sản hóa\": hội viên vào nhà máy, hầm mỏ, đồn điền để cùng sống, cùng làm với công nhân. Phong trào giúp truyền bá chủ nghĩa Mác - Lênin vào giai cấp công nhân, chuẩn bị trực tiếp cho sự ra đời các tổ chức cộng sản năm 1929.",
+        "w": {
+          "A": "Cuối 1927 đầu 1928 Hội đang mở rộng cơ sở trong nước, chủ trương vô sản hóa chưa được triển khai rộng rãi.",
+          "B": "Cuối 1926 đầu 1927 Hội mới chủ yếu mở lớp huấn luyện cán bộ ở Quảng Châu.",
+          "C": "Cuối 1929 đầu 1930 là lúc ba tổ chức cộng sản đã ra đời và tiến tới hợp nhất thành Đảng."
+        }
+      },
+      "orig_n": 3
+    },
+    {
+      "n": 4,
+      "q": "Tại sao Đảng xác định tiến hành Công nghiệp hóa - hiện đại hóa đất nước bắt đầu từ năm 1996, tìm đáp án đúng nhất?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Do Việt Nam đã trải qua 10 năm đổi mới đất nước"
+        },
+        {
+          "key": "B",
+          "text": "Do Việt Nam đã thoát khỏi tình trạng khủng hoảng về kinh tế - xã hội"
+        },
+        {
+          "key": "C",
+          "text": "Do Việt Nam đã đạt nhiều thành tựu quan trọng quá trình công nghiệp hóa"
+        },
+        {
+          "key": "D",
+          "text": "Do kế hoạch đã đặt ra từ nhiệm kỳ Đại hội trước"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Đại hội VIII (6/1996) nhận định nước ta đã ra khỏi khủng hoảng kinh tế - xã hội, tuy một số mặt còn chưa vững chắc. Từ đó, Đảng xác định nhiệm vụ của chặng đường đầu tiên cơ bản hoàn thành, cho phép chuyển sang thời kỳ mới là đẩy mạnh công nghiệp hóa, hiện đại hóa.",
+        "w": {
+          "A": "Mười năm đổi mới là bối cảnh, nhưng lý do quyết định là đất nước đã thoát khỏi khủng hoảng.",
+          "C": "Lúc đó công nghiệp hóa mới bắt đầu được đẩy mạnh, chưa thể nói là đã đạt nhiều thành tựu.",
+          "D": "Quyết định này dựa trên đánh giá thực tiễn tại Đại hội VIII, không chỉ là thực hiện kế hoạch đặt ra từ trước."
+        }
+      },
+      "orig_n": 4
+    },
+    {
+      "n": 5,
+      "q": "Đại hội đại biểu toàn quốc lần thứ V của Đảng (1982) xác định chặng đường trước mắt là giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Chặng đường đó là khoảng thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Thời kỳ 5 năm 1981-1985"
+        },
+        {
+          "key": "B",
+          "text": "Thời kỳ 5 năm 1981-1985 và kéo dài đến những năm 1995"
+        },
+        {
+          "key": "C",
+          "text": "Thời kỳ 5 năm 1981-1985 và kéo dài đến những năm 1990"
+        },
+        {
+          "key": "D",
+          "text": "Trong 20 năm đầu xây dựng CNXH"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Đại hội V (3/1982) xác định chặng đường trước mắt gồm thời kỳ 5 năm 1981 - 1985 và kéo dài đến những năm 1990. Nhiệm vụ của chặng đường này là ổn định, tiến lên cải thiện một bước đời sống vật chất và văn hóa của nhân dân.",
+        "w": {
+          "A": "Chỉ nêu kế hoạch 5 năm 1981 - 1985 là thiếu, vì chặng đường trước mắt còn kéo dài đến những năm 1990.",
+          "B": "Đại hội V không đặt mốc kéo dài đến năm 1995.",
+          "D": "\"20 năm đầu xây dựng CNXH\" không phải là cách Đại hội V xác định chặng đường trước mắt."
+        }
+      },
+      "orig_n": 5
+    },
+    {
+      "n": 6,
+      "q": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) đã quyết định đưa Đảng ra hoạt động công khai và đổi tên là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đảng cộng sản Việt Nam"
+        },
+        {
+          "key": "B",
+          "text": "Đảng Dân chủ"
+        },
+        {
+          "key": "C",
+          "text": "Đảng Lao động Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "Đảng cộng sản Đông Dương"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Đại hội II (2/1951) họp tại Chiêm Hóa, Tuyên Quang, quyết định đưa Đảng ra hoạt động công khai và lấy tên là Đảng Lao động Việt Nam. Ở Lào và Campuchia, mỗi nước xây dựng một đảng cách mạng riêng, phù hợp với điều kiện cụ thể của từng nước.",
+        "w": {
+          "A": "Tên Đảng Cộng sản Việt Nam được đặt khi thành lập (2/1930) và được dùng lại từ Đại hội IV (1976).",
+          "B": "Đảng Dân chủ Việt Nam là một chính đảng khác, thành lập năm 1944, không phải tên của Đảng cộng sản.",
+          "D": "Tên Đảng Cộng sản Đông Dương có từ Hội nghị Trung ương tháng 10/1930 đến trước Đại hội II."
+        }
+      },
+      "orig_n": 6
+    },
+    {
+      "n": 7,
+      "q": "Đại hội lần thứ III (1960) của Đảng đã xác định thực hiện công nghiệp hóa bằng biện pháp nào sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Uu tiên phát triển công nghiệp nhẹ và nông nghiệp, chỉ tập trung một số ngành công nghiệp nặng"
+        },
+        {
+          "key": "B",
+          "text": "Tập trung sức phát triển Nông nghiệp, dịch vụ"
+        },
+        {
+          "key": "C",
+          "text": "Ưu tiên phát triển công nghiệp nặng một cách hợp lý, đồng thời ra sức phát triển nông nghiệp và công nghiệp nhẹ"
+        },
+        {
+          "key": "D",
+          "text": "Ưu tiên phát triển công nghiệp nặng một cách hợp lý, trên cơ sở ra sức phát triển nông nghiệp và công nghiệp nhẹ"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Đại hội III (9/1960) đề ra phương châm công nghiệp hóa xã hội chủ nghĩa ở miền Bắc: ưu tiên phát triển công nghiệp nặng một cách hợp lý, đồng thời ra sức phát triển nông nghiệp và công nghiệp nhẹ. Chữ \"đồng thời\" là điểm mấu chốt để phân biệt với cách nói của Đại hội IV.",
+        "w": {
+          "A": "Ưu tiên công nghiệp nhẹ và nông nghiệp là tư duy thời kỳ đổi mới, ngược với chủ trương của Đại hội III.",
+          "B": "Đại hội III không xác định tập trung vào nông nghiệp và dịch vụ.",
+          "D": "Cụm \"trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ\" là cách diễn đạt của Đại hội IV (1976)."
+        }
+      },
+      "orig_n": 7
+    },
+    {
+      "n": 8,
+      "q": "Sau Hiệp định Giơnevơ (1954), Việt Nam rơi vào hoàn cảnh đặc biệt nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Thực dân Pháp vẫn chưa chịu rút quân về nước"
+        },
+        {
+          "key": "B",
+          "text": "Đất nước tạm thời chia cắt thành 2 miền với 2 chế độ chính trị khác nhau"
+        },
+        {
+          "key": "C",
+          "text": "Tình hình chính trị, kinh tế không ổn định"
+        },
+        {
+          "key": "D",
+          "text": "Đế quốc Mỹ mang quân ra miền Bắc Việt Nam, thực hiện âm mưu xâm lược"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Hiệp định Giơnevơ (7/1954) lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời. Miền Bắc được giải phóng, đi lên chủ nghĩa xã hội, còn miền Nam bị Mỹ và chính quyền Sài Gòn chiếm giữ. Đất nước tạm thời bị chia cắt thành hai miền với hai chế độ chính trị khác nhau, và đó là hoàn cảnh chưa có tiền lệ.",
+        "w": {
+          "A": "Pháp đã rút quân theo Hiệp định: khỏi miền Bắc năm 1955 và khỏi miền Nam năm 1956.",
+          "C": "Khó khăn về kinh tế, chính trị có thật nhưng không phải là đặc điểm \"đặc biệt\" của tình hình.",
+          "D": "Mỹ can thiệp vào miền Nam chứ không đưa quân ra miền Bắc; với miền Bắc, Mỹ chủ yếu dùng không quân đánh phá."
+        }
+      },
+      "orig_n": 8
+    },
+    {
+      "n": 9,
+      "q": "Tác phẩm nào dưới đây của Nguyễn Ái Quốc đã vạch trần tội ác của thực dân Pháp trong quá trình chuẩn bị về tư tưởng, chính trị cho việc thành lập Đảng?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cương lĩnh đầu tiên của Đảng"
+        },
+        {
+          "key": "B",
+          "text": "“Bản án chế độ thực dân Pháp”"
+        },
+        {
+          "key": "C",
+          "text": "“Đường Kách mệnh”"
+        },
+        {
+          "key": "D",
+          "text": "“Yêu sách của nhân dân An Nam”"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Tác phẩm \"Bản án chế độ thực dân Pháp\" (xuất bản năm 1925 tại Pari) tố cáo mạnh mẽ tội ác của thực dân Pháp ở các thuộc địa. Tác phẩm thức tỉnh tinh thần dân tộc, góp phần chuẩn bị về tư tưởng, chính trị cho sự ra đời của Đảng.",
+        "w": {
+          "A": "Cương lĩnh chính trị đầu tiên (2/1930) là văn kiện thành lập Đảng, không phải tác phẩm tố cáo thực dân.",
+          "C": "\"Đường Kách mệnh\" (1927) chủ yếu trình bày lý luận và con đường cách mạng, không tập trung tố cáo tội ác thực dân.",
+          "D": "\"Yêu sách của nhân dân An Nam\" (1919) đòi các quyền tự do, dân chủ tại Hội nghị Vécxây, không phải tác phẩm vạch trần tội ác thực dân."
+        }
+      },
+      "orig_n": 9
+    },
+    {
+      "n": 10,
+      "q": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ X (2006) của Đảng là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "“Đại hội của trí tuệ - đổi mới, dân chủ - kỷ cương - đoàn kết”"
+        },
+        {
+          "key": "B",
+          "text": "\"Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển\""
+        },
+        {
+          "key": "C",
+          "text": "“Tiếp tục nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại”"
+        },
+        {
+          "key": "D",
+          "text": "“Tiếp tục sự nghiệp đổi mới, đẩy mạnh công nghiệp hóa, hiện đại hóa vì mục tiêu dân giàu, nước mạnh, xã hội công bằng, văn minh, vững bước đi lên chủ nghĩa xã hội”"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Đại hội X (4/2006) có chủ đề: \"Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển\". Có thể nhớ theo cụm \"sớm ra khỏi tình trạng kém phát triển\".",
+        "w": {
+          "A": "Đây là chủ đề, khẩu hiệu của Đại hội VII (1991).",
+          "C": "Đây là chủ đề Đại hội XI (2011), nhận ra qua chữ \"Tiếp tục\" và mốc \"năm 2020\".",
+          "D": "Đây là tinh thần chủ đề của Đại hội VIII (1996), gắn với việc chuyển sang đẩy mạnh CNH, HĐH."
+        }
+      },
+      "orig_n": 10
+    },
+    {
+      "n": 11,
+      "q": "Con đường vận tải trên bộ (đường mòn Hồ Chí Minh) còn có tên gọi là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đường 559"
+        },
+        {
+          "key": "B",
+          "text": "Đường 19"
+        },
+        {
+          "key": "C",
+          "text": "Đường 1"
+        },
+        {
+          "key": "D",
+          "text": "Đường 759"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Ngày 19/5/1959, Trung ương lập Đoàn 559 để mở đường vận tải chiến lược trên bộ, dọc dãy Trường Sơn, chi viện cho miền Nam. Vì vậy, tuyến đường mòn Hồ Chí Minh còn được gọi là đường 559.",
+        "w": {
+          "B": "Đường 19 là quốc lộ nối Tây Nguyên với duyên hải miền Trung.",
+          "C": "Đường 1 là quốc lộ xuyên Việt chạy dọc ven biển, không phải tuyến chi viện chiến lược.",
+          "D": "Đoàn 759 phụ trách tuyến vận tải trên biển (đường Hồ Chí Minh trên biển), không phải tuyến trên bộ."
+        }
+      },
+      "orig_n": 11
+    },
+    {
+      "n": 12,
+      "q": "Tên gọi của Đảng trong giai đoạn đấu tranh giành chính quyền cách mạng (1939-1945) là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đông Dương cộng sản Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Đảng cộng sản Đông Dương"
+        },
+        {
+          "key": "C",
+          "text": "Đảng cộng sản Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "Đảng Lao động Việt Nam"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Từ Hội nghị Trung ương lần thứ nhất (10/1930), Đảng đổi tên thành Đảng Cộng sản Đông Dương. Đảng mang tên này suốt thời kỳ 1939 - 1945 và lãnh đạo Cách mạng Tháng Tám thành công.",
+        "w": {
+          "A": "Đông Dương Cộng sản Đảng là tổ chức cộng sản ra đời ở Bắc Kỳ tháng 6/1929, trước khi hợp nhất thành Đảng.",
+          "C": "Tên Đảng Cộng sản Việt Nam được dùng khi thành lập (2/1930) và từ năm 1976 trở đi.",
+          "D": "Tên Đảng Lao động Việt Nam được dùng từ Đại hội II (1951) đến năm 1976."
+        }
+      },
+      "orig_n": 12
+    },
+    {
+      "n": 13,
+      "q": "Đảng nhận định Việt Nam đã thoát ra khỏi khủng hoảng kinh tế - xã hội tại Đại hội nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (1996)"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng (1991)"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (1986)"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng (2001)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Đại hội VIII (6/1996) đánh giá rằng sau 10 năm đổi mới, nước ta đã ra khỏi khủng hoảng kinh tế - xã hội, tuy một số mặt còn chưa vững chắc. Đây là cơ sở để Đảng chủ trương chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa.",
+        "w": {
+          "B": "Đại hội VII (1991) diễn ra khi đất nước còn khủng hoảng, Đại hội đặt mục tiêu sớm vượt qua khủng hoảng.",
+          "C": "Đại hội VI (1986) diễn ra khi khủng hoảng kinh tế - xã hội đang trầm trọng, Đại hội khởi xướng đổi mới để thoát khỏi khủng hoảng.",
+          "D": "Đến Đại hội IX (2001), việc thoát khỏi khủng hoảng đã được khẳng định từ trước tại Đại hội VIII."
+        }
+      },
+      "orig_n": 13
+    },
+    {
+      "n": 14,
+      "q": "Chiến lược cơ bản của cách mạng Việt Nam được Nguyễn Ái Quốc trình bày trong tài liệu nào dưới đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Tác phẩm “Đường cách mệnh”"
+        },
+        {
+          "key": "B",
+          "text": "Báo “Người cùng khổ”"
+        },
+        {
+          "key": "C",
+          "text": "Tác phẩm “Bản án chế độ thực dân Pháp”"
+        },
+        {
+          "key": "D",
+          "text": "Tạp chí thư tín quôc tế"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Tác phẩm \"Đường Kách mệnh\" (1927) tập hợp các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện ở Quảng Châu. Tác phẩm trình bày những vấn đề cơ bản về chiến lược, sách lược của cách mạng Việt Nam: tính chất, nhiệm vụ, lực lượng và vai trò của Đảng.",
+        "w": {
+          "B": "Báo \"Người cùng khổ\" (Le Paria, 1922) là cơ quan ngôn luận của Hội Liên hiệp thuộc địa, dùng để tuyên truyền, tố cáo chủ nghĩa thực dân.",
+          "C": "\"Bản án chế độ thực dân Pháp\" chủ yếu tố cáo tội ác thực dân, chưa trình bày chiến lược cách mạng.",
+          "D": "Tạp chí Thư tín quốc tế chỉ là nơi Người đăng bài, không phải văn kiện trình bày chiến lược cách mạng Việt Nam."
+        }
+      },
+      "orig_n": 14
+    },
+    {
+      "n": 15,
+      "q": "Nội dung nào dưới đây thể hiện đúng vai trò của phong trào “vô sản hóa”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Thúc đẩy công nhân trở thành giai cấp lãnh đạo"
+        },
+        {
+          "key": "B",
+          "text": "Truyền bá lý luận cách mạng, thúc đẩy phong trào công nhân phát triển"
+        },
+        {
+          "key": "C",
+          "text": "Đánh dấu sự trưởng thành lớn mạnh của giai cấp công nhân"
+        },
+        {
+          "key": "D",
+          "text": "Đưa phong trào công nhân từ tự phát chuyển sang tự giác"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Phong trào \"vô sản hóa\" (1928 - 1929) đưa hội viên Thanh niên vào sống, làm việc cùng công nhân. Nhờ vậy, chủ nghĩa Mác - Lênin được truyền bá vào giai cấp công nhân, phong trào công nhân phát triển mạnh và chuẩn bị cho sự ra đời các tổ chức cộng sản.",
+        "w": {
+          "A": "Công nhân trở thành giai cấp lãnh đạo khi có Đảng tiên phong, không phải nhờ riêng phong trào vô sản hóa.",
+          "C": "Phong trào góp phần làm giai cấp công nhân trưởng thành, nhưng vai trò trực tiếp của nó là truyền bá lý luận.",
+          "D": "Phong trào công nhân chuyển hẳn từ tự phát sang tự giác gắn với sự ra đời của Đảng năm 1930; vô sản hóa chỉ là bước thúc đẩy."
+        }
+      },
+      "orig_n": 15
+    },
+    {
+      "n": 16,
+      "q": "Đại hội lần thứ IX (2001) của Đảng đã có nhận thức như thế nào về thành phần kinh tế tư nhân?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Là một trong những động lực của nền kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Thực sự là một trong những động lực của nền kinh tế"
+        },
+        {
+          "key": "C",
+          "text": "Là một trong những động lực quan trọng của nền kinh tế"
+        },
+        {
+          "key": "D",
+          "text": "Coi kinh tế tư nhân là bộ phận cấu thành quan trọng của nền kinh tế quốc dân"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Trong nhiệm kỳ Đại hội IX (2001), nhất là Hội nghị Trung ương 5 khóa IX (2002), Đảng khẳng định kinh tế tư nhân là bộ phận cấu thành quan trọng của nền kinh tế quốc dân. Các đại hội sau tiếp tục nâng cao vị trí của thành phần kinh tế này.",
+        "w": {
+          "A": "\"Một trong những động lực của nền kinh tế\" là cách đánh giá của Đại hội X (2006).",
+          "B": "Đây là cách diễn đạt về sau, nhấn mạnh hơn mức của Đại hội IX.",
+          "C": "Coi kinh tế tư nhân là động lực quan trọng là nhận thức của các đại hội sau (Đại hội XII, Nghị quyết TW5 khóa XII)."
+        }
+      },
+      "orig_n": 16
+    },
+    {
+      "n": 17,
+      "q": "Chủ trương lấy “chủ nghĩa Mác Lênin và tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động…” được thông qua lần đầu tiên tại Đại hội Đảng lần thứ mấy?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng (2001)"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ XI của Đảng (2011)"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (1996)"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng (1991)"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Đại hội VII (6/1991) lần đầu tiên khẳng định Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động. Nội dung này được ghi trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (1991).",
+        "w": {
+          "A": "Đại hội IX (2001) chỉ tiếp tục khẳng định, không phải lần đầu.",
+          "B": "Đại hội XI (2011) bổ sung, phát triển Cương lĩnh, không phải lần đầu nêu nội dung này.",
+          "C": "Đại hội VIII (1996) kế thừa chủ trương đã có từ Đại hội VII."
+        }
+      },
+      "orig_n": 17
+    },
+    {
+      "n": 18,
+      "q": "Việt Nam đã trở thành thành viên của tổ chức WTO năm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Năm 2007"
+        },
+        {
+          "key": "B",
+          "text": "Năm 2009"
+        },
+        {
+          "key": "C",
+          "text": "Năm 2006"
+        },
+        {
+          "key": "D",
+          "text": "Năm 2008"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Ngày 7/11/2006, Đại hội đồng WTO thông qua việc kết nạp Việt Nam, nhưng Việt Nam chỉ chính thức trở thành thành viên thứ 150 của WTO từ ngày 11/1/2007 (sau khi hoàn tất các thủ tục phê chuẩn). Do câu hỏi dùng cụm \"đã trở thành thành viên\", đáp án sát nghĩa hơn là năm 2007 (A); năm 2006 (C) chỉ là năm WTO ra quyết định kết nạp.",
+        "w": {
+          "B": "Năm 2009 Việt Nam đã là thành viên WTO được hơn hai năm.",
+          "D": "Năm 2008 Việt Nam đã là thành viên WTO.",
+          "C": "Trước đây đề đánh dấu đây là đáp án đúng, nhưng đã xác minh lại theo giáo trình: đáp án này sai."
+        }
+      },
+      "orig_n": 18
+    },
+    {
+      "n": 19,
+      "q": "Trong chỉ thị \"Nhật-Pháp bắn nhau và hành động của chúng ta\", Trung ương Đảng xác định lực lượng nào là kẻ thù của nhân dân Đông Dương lúc đó?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Thực dân Pháp và phát xít Nhật"
+        },
+        {
+          "key": "B",
+          "text": "Phát xít Nhật"
+        },
+        {
+          "key": "C",
+          "text": "Thực dân Pháp"
+        },
+        {
+          "key": "D",
+          "text": "Các thế lực phong kiến tay sai"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Ngày 9/3/1945, Nhật đảo chính lật đổ Pháp. Ngày 12/3/1945, Ban Thường vụ Trung ương ra Chỉ thị \"Nhật - Pháp bắn nhau và hành động của chúng ta\", xác định kẻ thù chính, cụ thể, trước mắt của nhân dân Đông Dương là phát xít Nhật và nêu khẩu hiệu \"Đánh đuổi phát xít Nhật\".",
+        "w": {
+          "A": "Sau cuộc đảo chính, Pháp đã mất quyền thống trị nên không còn là kẻ thù chính cùng với Nhật.",
+          "C": "Thực dân Pháp đã bị Nhật lật đổ, không còn là kẻ thù chính lúc đó.",
+          "D": "Tay sai phong kiến là lực lượng phụ thuộc Nhật, không phải kẻ thù chính được Chỉ thị xác định."
+        }
+      },
+      "orig_n": 19
+    },
+    {
+      "n": 20,
+      "q": "Phong trào “Đồng Khởi” của nhân dân miền Nam (1960) lần đầu tiên diễn ra ở địa phương sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cà Mau"
+        },
+        {
+          "key": "B",
+          "text": "Cần Thơ"
+        },
+        {
+          "key": "C",
+          "text": "Tây Nguyên"
+        },
+        {
+          "key": "D",
+          "text": "Bến Tre"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Sau Nghị quyết 15, phong trào \"Đồng khởi\" bùng nổ ở Bến Tre, mở đầu từ huyện Mỏ Cày ngày 17/1/1960, rồi lan ra khắp Nam Bộ, Tây Nguyên và Trung Trung Bộ. Bến Tre được coi là quê hương Đồng khởi.",
+        "w": {
+          "A": "Cà Mau có tham gia phong trào nhưng không phải nơi mở đầu Đồng khởi.",
+          "B": "Cần Thơ không phải nơi khởi phát phong trào.",
+          "C": "Tây Nguyên hưởng ứng Đồng khởi sau, không phải nơi diễn ra đầu tiên."
+        }
+      },
+      "orig_n": 20
+    },
+    {
+      "n": 21,
+      "q": "Xây dựng nền dân chủ XHCN, đảm bảo quyền lực thuộc về nhân dân được thể hiện trong lĩnh vực nào của đường lối đổi mới?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Văn hóa"
+        },
+        {
+          "key": "B",
+          "text": "Kinh tế"
+        },
+        {
+          "key": "C",
+          "text": "Xã hội"
+        },
+        {
+          "key": "D",
+          "text": "Chính trị"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Trong đường lối đổi mới, xây dựng nền dân chủ XHCN, bảo đảm quyền lực thuộc về nhân dân thuộc lĩnh vực chính trị. Nội dung này gắn với xây dựng Nhà nước pháp quyền XHCN và phát huy quyền làm chủ của nhân dân.",
+        "w": {
+          "A": "Văn hóa liên quan đến xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc, không liên quan đến quyền lực nhà nước.",
+          "B": "Kinh tế liên quan đến kinh tế thị trường định hướng XHCN, CNH, HĐH.",
+          "C": "Xã hội liên quan đến an sinh, tiến bộ và công bằng xã hội, không phải thiết chế quyền lực."
+        }
+      },
+      "orig_n": 21
+    },
+    {
+      "n": 22,
+      "q": "Việt Nam thiết lập quan hệ ngoại giao với Hoa Kỳ năm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "1995"
+        },
+        {
+          "key": "B",
+          "text": "1994"
+        },
+        {
+          "key": "C",
+          "text": "1997"
+        },
+        {
+          "key": "D",
+          "text": "1996"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Tháng 2/1994, Mỹ tuyên bố bỏ cấm vận đối với Việt Nam. Đến tháng 7/1995, hai nước tuyên bố bình thường hóa và thiết lập quan hệ ngoại giao. Đây là thành tựu lớn của đường lối đối ngoại rộng mở, đa phương hóa, đa dạng hóa.",
+        "w": {
+          "B": "Năm 1994 Mỹ chỉ bỏ cấm vận, chưa thiết lập quan hệ ngoại giao.",
+          "C": "Năm 1997 hai nước đã có quan hệ ngoại giao và trao đổi đại sứ.",
+          "D": "Năm 1996 không phải mốc thiết lập quan hệ ngoại giao Việt - Mỹ."
+        }
+      },
+      "orig_n": 22
+    },
+    {
+      "n": 23,
+      "q": "Quá trình đàm phán kí kết hiệp định Pari về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam diễn ra trong thời gian nào sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Từ năm 1970 đến tháng 1/1971"
+        },
+        {
+          "key": "B",
+          "text": "Từ tháng 5/1968 đến tháng 1/1973"
+        },
+        {
+          "key": "C",
+          "text": "Từ tháng 4/1972 đến tháng 1/1973"
+        },
+        {
+          "key": "D",
+          "text": "Tháng 1/1973"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Hội nghị Pari bắt đầu ngày 13/5/1968 (lúc đầu là đàm phán hai bên Việt Nam Dân chủ Cộng hòa và Mỹ, từ năm 1969 là bốn bên). Sau gần 5 năm vừa đánh vừa đàm, Hiệp định được ký ngày 27/1/1973.",
+        "w": {
+          "A": "Mốc 1970 - 1/1971 không đúng, vì đàm phán bắt đầu từ năm 1968 và kết thúc năm 1973.",
+          "C": "Mốc 4/1972 chỉ là giai đoạn cuối gắn với cuộc tiến công chiến lược 1972, bỏ qua phần lớn tiến trình đàm phán.",
+          "D": "Tháng 1/1973 chỉ là thời điểm ký kết, không phải cả quá trình đàm phán."
+        }
+      },
+      "orig_n": 23
+    },
+    {
+      "n": 24,
+      "q": "Theo quan điểm của Đảng trong Đại hội ĐBTQ lần thứ X (2006), sức mạnh toàn dân tộc bao gồm những lực lượng nào sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Giai cấp công nhân, nông dân, trí thức, các doanh nhân và người lao động"
+        },
+        {
+          "key": "B",
+          "text": "Đồng bào các dân tộc, các tôn giáo, các tầng lớp nhân dân ở trong nước"
+        },
+        {
+          "key": "C",
+          "text": "Các giai cấp, tầng lớp, các tôn giáo, nhân dân ở trong nước và người Việt Nam đang sinh sống, học tập, lao động tại nước ngoài"
+        },
+        {
+          "key": "D",
+          "text": "Đồng bào các dân tộc, các tôn giáo, các tầng lớp nhân dân ở trong nước và người Việt Nam định cư ở nước ngoài"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Đại hội X (2006) quan niệm sức mạnh toàn dân tộc là sức mạnh của đồng bào các dân tộc, các tôn giáo, các tầng lớp nhân dân ở trong nước và người Việt Nam định cư ở nước ngoài. Đây là nội hàm của khối đại đoàn kết toàn dân tộc.",
+        "w": {
+          "A": "Phương án này chỉ liệt kê các giai cấp, tầng lớp, thiếu đồng bào dân tộc, tôn giáo và kiều bào.",
+          "B": "Phương án này thiếu bộ phận người Việt Nam định cư ở nước ngoài.",
+          "C": "Cụm \"đang sinh sống, học tập, lao động tại nước ngoài\" không phải thuật ngữ văn kiện dùng; văn kiện dùng \"người Việt Nam định cư ở nước ngoài\"."
+        }
+      },
+      "orig_n": 24
+    },
+    {
+      "n": 25,
+      "q": "Tháng 1-1961 và tháng 2-1962, các Hội nghị của Bộ Chính trị đã xác định phương hướng nào sau đây khi đối phó với “chiến lược chiến tranh đặc biệt” của Mỹ?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đẩy mạnh chiến tranh đến thắng lợi cuối cùng"
+        },
+        {
+          "key": "B",
+          "text": "Chuyển sang thế phòng ngự chờ cơ hội thuận lợi để tiến công"
+        },
+        {
+          "key": "C",
+          "text": "Giữ vững thế chiến lược tiến công của cách mạng miền Nam"
+        },
+        {
+          "key": "D",
+          "text": "Tạm thời thực hiện kế hoạch cầm cự, tiếp tục phát triển lực lượng"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Các Hội nghị Bộ Chính trị tháng 1/1961 và tháng 2/1962 chủ trương giữ vững và phát triển thế tiến công chiến lược mà cách mạng miền Nam giành được sau Đồng khởi. Phương châm là đưa cách mạng miền Nam từ khởi nghĩa từng phần phát triển thành chiến tranh cách mạng.",
+        "w": {
+          "A": "\"Đẩy mạnh chiến tranh đến thắng lợi cuối cùng\" là tinh thần những năm cuối kháng chiến, không phải năm 1961 - 1962.",
+          "B": "Chuyển sang phòng ngự trái với chủ trương giữ thế tiến công của Đảng.",
+          "D": "Cầm cự, chờ thời không phải phương hướng mà Bộ Chính trị đề ra."
+        }
+      },
+      "orig_n": 25
+    },
+    {
+      "n": 26,
+      "q": "Cuộc kháng chiến toàn quốc chống thực dân Pháp bùng nổ vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đêm ngày 19/12/1946"
+        },
+        {
+          "key": "B",
+          "text": "Sáng ngày 20/12/1946"
+        },
+        {
+          "key": "C",
+          "text": "Đêm ngày 20/12/1946"
+        },
+        {
+          "key": "D",
+          "text": "Đêm ngày 18/12/1946"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Ngày 18/12/1946, Pháp gửi tối hậu thư. Tối 19/12/1946 (khoảng 20 giờ), cuộc kháng chiến toàn quốc bùng nổ, mở đầu bằng tiếng súng ở Hà Nội. Ngay đêm đó, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến, được phát đi sáng 20/12.",
+        "w": {
+          "B": "Sáng 20/12/1946 là lúc Lời kêu gọi toàn quốc kháng chiến được phát đi rộng rãi, kháng chiến đã nổ ra từ tối hôm trước.",
+          "C": "Đêm 20/12/1946 không phải thời điểm nổ súng.",
+          "D": "Ngày 18/12/1946 là ngày Pháp gửi tối hậu thư và Ban Thường vụ Trung ương họp, chưa nổ súng."
+        }
+      },
+      "orig_n": 26
+    },
+    {
+      "n": 27,
+      "q": "Hội nghị Bộ Chính trị đợt 1 (1974) đề ra quyết tâm giải phóng miền Nam trong thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Trước mùa mưa năm 1975"
+        },
+        {
+          "key": "B",
+          "text": "Trong năm 1975"
+        },
+        {
+          "key": "C",
+          "text": "Kế hoạch hoàn thành trong năm 1976"
+        },
+        {
+          "key": "D",
+          "text": "Kế hoạch hai năm 1975-1976"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Hội nghị Bộ Chính trị đợt 1 (30/9 - 8/10/1974) đề ra kế hoạch giải phóng miền Nam trong hai năm 1975 - 1976. Đợt 2 (12/1974 - 1/1975) bổ sung: nếu thời cơ đến vào đầu hoặc cuối năm 1975 thì giải phóng ngay miền Nam trong năm 1975.",
+        "w": {
+          "A": "\"Trước mùa mưa năm 1975\" là chỉ đạo sau thắng lợi Tây Nguyên, khi Bộ Chính trị quyết định giải phóng Sài Gòn trước mùa mưa.",
+          "B": "Phương án giải phóng ngay trong năm 1975 do đợt 2 bổ sung, không phải nội dung của đợt 1.",
+          "C": "Không có kế hoạch chỉ gói gọn trong năm 1976."
+        }
+      },
+      "orig_n": 27
+    },
+    {
+      "n": 28,
+      "q": "Đại hội nào của Đảng đã đưa ra phương châm đối ngoại “Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hòa bình, độc lập, phát triển”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX (2001) của Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VIII (1996) của Đảng"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ X (2006) của Đảng"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VII (1991) của Đảng"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Đại hội IX (4/2001) nêu phương châm: \"Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hòa bình, độc lập và phát triển\". Phương châm này phát triển từ câu \"Việt Nam muốn là bạn\" của Đại hội VII.",
+        "w": {
+          "B": "Đại hội VIII (1996) tiếp tục tinh thần \"muốn là bạn\", chưa nêu \"đối tác tin cậy\".",
+          "C": "Đại hội X (2006) dùng cách nói \"Việt Nam là bạn, là đối tác tin cậy\", bỏ chữ \"sẵn sàng\".",
+          "D": "Đại hội VII (1991) nêu \"Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới\"."
+        }
+      },
+      "orig_n": 28
+    },
+    {
+      "n": 29,
+      "q": "Trong “Chính cương của Đảng Lao động Việt Nam” (2-1951), Đảng xác định động lực của cách mạng gồm những giai cấp nào sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Công nhân, nông dân, tiểu tư sản, thân sĩ yêu nước"
+        },
+        {
+          "key": "B",
+          "text": "Công nhân, nông dân, tiểu tư sản, trí thức"
+        },
+        {
+          "key": "C",
+          "text": "Công nhân, nông dân, tiểu tư sản, tư sản dân tộc"
+        },
+        {
+          "key": "D",
+          "text": "Công nhân, nông dân, tư sản dân tộc, địa chủ nhỏ"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Chính cương Đảng Lao động Việt Nam (2/1951) xác định động lực của cách mạng là công nhân, nông dân, tiểu tư sản (thành thị và trí thức) và tư sản dân tộc, ngoài ra còn có thân sĩ (địa chủ) yêu nước, tiến bộ. Nền tảng là công nhân, nông dân và lao động trí thức.",
+        "w": {
+          "A": "Thân sĩ yêu nước được nêu là lực lượng \"ngoài ra\", phương án này lại thiếu tư sản dân tộc, bộ phận chính trong động lực.",
+          "B": "Trí thức thuộc tầng lớp tiểu tư sản, phương án này thiếu tư sản dân tộc.",
+          "D": "Phương án này thiếu tiểu tư sản, và Chính cương dùng từ \"thân sĩ (địa chủ) yêu nước, tiến bộ\" chứ không phải \"địa chủ nhỏ\"."
+        }
+      },
+      "orig_n": 29
+    },
+    {
+      "n": 30,
+      "q": "Đại hội đại biểu toàn quốc lần thứ IV của Đảng (12/1976) xác định đẩy mạnh công nghiệp hóa bằng cách ưu tiên phát triển ngành kinh tế gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Công nghiệp nặng"
+        },
+        {
+          "key": "B",
+          "text": "Nông nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Dịch vụ"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Đại hội IV (12/1976) chủ trương đẩy mạnh công nghiệp hóa XHCN, ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ. Ngành được ưu tiên là công nghiệp nặng.",
+        "w": {
+          "B": "Nông nghiệp là cơ sở, không phải ngành được ưu tiên theo Đại hội IV; đến Đại hội VI mới coi nông nghiệp là mặt trận hàng đầu.",
+          "C": "Dịch vụ không được Đại hội IV xác định là ngành ưu tiên.",
+          "D": "Đại hội chỉ ưu tiên công nghiệp nặng, không phải cả ba ngành."
+        }
+      },
+      "orig_n": 30
+    },
+    {
+      "n": 31,
+      "q": "Hoạt động nào dưới đây của Nguyễn Ái Quốc có ý nghĩa là sự chuẩn bị về mặt tổ chức cho việc thành lập Đảng Cộng sản Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Thành lập “Hội Việt Nam cách mạng Thanh niên”"
+        },
+        {
+          "key": "B",
+          "text": "Thành lập “Hội Liên hiệp các dân tộc thuộc địa”"
+        },
+        {
+          "key": "C",
+          "text": "Chủ trì Hội nghị hợp nhất các tổ chức cộng sản"
+        },
+        {
+          "key": "D",
+          "text": "Tham gia sáng lập “Đảng Cộng sản Pháp”"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Tháng 6/1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên ở Quảng Châu. Hội huấn luyện cán bộ, xây dựng cơ sở trong nước và là tổ chức tiền thân của Đảng, tức là sự chuẩn bị về tổ chức cho việc thành lập Đảng.",
+        "w": {
+          "B": "Hội Liên hiệp thuộc địa (1921) là tổ chức của nhân dân các nước thuộc địa tại Pháp, không phải tổ chức tiền thân của Đảng.",
+          "C": "Hội nghị hợp nhất (2/1930) chính là việc thành lập Đảng, không còn là bước chuẩn bị.",
+          "D": "Tham gia sáng lập Đảng Cộng sản Pháp (1920) đánh dấu Người trở thành người cộng sản, không phải chuẩn bị tổ chức cho Đảng ở Việt Nam."
+        }
+      },
+      "orig_n": 31
+    },
+    {
+      "n": 32,
+      "q": "Nội dung nào sau đây không thuộc Chủ đề của Đại hội đại biểu toàn quốc lần thứ X (2006) của Đảng?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Đẩy mạnh toàn diện công cuộc đổi mới, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại"
+        },
+        {
+          "key": "C",
+          "text": "Phát huy sức mạnh toàn dân tộc"
+        },
+        {
+          "key": "D",
+          "text": "Đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Chủ đề Đại hội X gồm: nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển. Vế \"tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại\" thuộc chủ đề Đại hội XI (2011).",
+        "w": {
+          "A": "Đây là vế mở đầu của chủ đề Đại hội X.",
+          "C": "Đây là một vế trong chủ đề Đại hội X.",
+          "D": "Đây là vế kết của chủ đề Đại hội X."
+        }
+      },
+      "orig_n": 32
+    },
+    {
+      "n": 33,
+      "q": "Trong “Chính cương của Đảng Lao động Việt Nam”, Đảng có nhận thức mới về con đường cách mạng Việt Nam như thế nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cách mạng dân tộc dân chủ nhân dân tiến lên cách mạng XHCN"
+        },
+        {
+          "key": "B",
+          "text": "Cách mạng vô sản tiến lên cách mạng XHCN"
+        },
+        {
+          "key": "C",
+          "text": "Cách mạng dân tộc tiến lên xây dựng CNXH bỏ qua thời kỳ phát triển TBCN"
+        },
+        {
+          "key": "D",
+          "text": "Cách mạng giải phóng dân tộc, giải phóng giai cấp"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Chính cương Đảng Lao động Việt Nam (1951) xác định cách mạng Việt Nam là cách mạng dân tộc dân chủ nhân dân, tiến lên chủ nghĩa xã hội. Đây là bước phát triển về nhận thức con đường cách mạng: hoàn thành nhiệm vụ dân tộc, dân chủ để tiến lên CNXH.",
+        "w": {
+          "B": "Cách mạng Việt Nam lúc đó chưa phải cách mạng vô sản; Chính cương không dùng cách nói này.",
+          "C": "Phương án này bỏ qua giai đoạn dân chủ nhân dân, không phải cách nói của Chính cương.",
+          "D": "\"Giải phóng dân tộc, giải phóng giai cấp\" là cách nói chung về mục tiêu, không phải con đường cách mạng được Chính cương xác định."
+        }
+      },
+      "orig_n": 33
+    },
+    {
+      "n": 34,
+      "q": "Cuộc tổng tiến công và nổi dậy mùa Xuân năm 1975 bắt đầu bằng chiến dịch nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chiến dịch Huế - Đà Nẵng"
+        },
+        {
+          "key": "B",
+          "text": "Chiến dịch Tây Nguyên"
+        },
+        {
+          "key": "C",
+          "text": "Chiến dịch đường số 14"
+        },
+        {
+          "key": "D",
+          "text": "Chiến dịch đường 9 - Nam Lào"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Cuộc Tổng tiến công và nổi dậy Xuân 1975 mở đầu bằng chiến dịch Tây Nguyên (từ 4/3/1975), với trận then chốt đánh Buôn Ma Thuột ngày 10/3. Thắng lợi này làm sụp đổ thế phòng thủ của địch, mở ra thời cơ giải phóng miền Nam.",
+        "w": {
+          "A": "Chiến dịch Huế - Đà Nẵng là đòn tiến công thứ hai, sau Tây Nguyên.",
+          "C": "Chiến dịch Đường 14 - Phước Long diễn ra cuối 1974 đầu 1975, là trận trinh sát chiến lược trước cuộc tổng tiến công.",
+          "D": "Đường 9 - Nam Lào (1971) là chiến dịch đánh bại cuộc hành quân Lam Sơn 719 của địch."
+        }
+      },
+      "orig_n": 34
+    },
+    {
+      "n": 35,
+      "q": "“Hội Việt Nam cách mạng thanh niên” đã phân hóa thành những Đảng nào sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đảng cộng sản Đông dương và An Nam cộng sản Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Đông Dương cộng sản Đảng và An Nam cộng sản Đảng và Đông Dương cộng sản liên đoàn"
+        },
+        {
+          "key": "C",
+          "text": "Đông Dương cộng sản Đảng và An Nam cộng sản Đảng"
+        },
+        {
+          "key": "D",
+          "text": "Đông Dương cộng sản liên đoàn và An Nam cộng sản Đảng"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Năm 1929, Hội Việt Nam Cách mạng Thanh niên phân hóa thành hai tổ chức cộng sản: Đông Dương Cộng sản Đảng (6/1929, ở Bắc Kỳ) và An Nam Cộng sản Đảng (8/1929, từ bộ phận ở Trung Quốc và Nam Kỳ). Đông Dương Cộng sản Liên đoàn ra đời từ Tân Việt Cách mạng Đảng.",
+        "w": {
+          "A": "Tên \"Đảng Cộng sản Đông Dương\" chỉ có từ tháng 10/1930, không phải tổ chức tách từ Hội Thanh niên.",
+          "B": "Đông Dương Cộng sản Liên đoàn ra đời từ Tân Việt, không phải từ Hội Thanh niên.",
+          "D": "Phương án này nhầm Đông Dương Cộng sản Liên đoàn (gốc Tân Việt) và bỏ sót Đông Dương Cộng sản Đảng."
+        }
+      },
+      "orig_n": 35
+    },
+    {
+      "n": 36,
+      "q": "Hình thức đấu tranh chủ yếu của nhân dân miền Nam trong giai đoạn 1954-1958 là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cả đấu tranh vũ trang và đấu tranh chính trị"
+        },
+        {
+          "key": "B",
+          "text": "Đấu tranh chính trị"
+        },
+        {
+          "key": "C",
+          "text": "Đấu tranh vũ trang"
+        },
+        {
+          "key": "D",
+          "text": "Đấu tranh ngoại giao"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Giai đoạn 1954 - 1958, Đảng chủ trương cách mạng miền Nam chuyển từ đấu tranh vũ trang sang đấu tranh chính trị, đòi thi hành Hiệp định Giơnevơ, đòi hiệp thương tổng tuyển cử, chống khủng bố. Đấu tranh chính trị là hình thức chủ yếu, giữ gìn và tích lũy lực lượng.",
+        "w": {
+          "A": "Kết hợp vũ trang với chính trị là đặc điểm từ sau Nghị quyết 15 (1959), nhất là từ Đồng khởi.",
+          "C": "Đấu tranh vũ trang chỉ có tính chất tự vệ, hạn chế trong giai đoạn này.",
+          "D": "Đấu tranh ngoại giao không phải hình thức chủ yếu của nhân dân miền Nam lúc đó."
+        }
+      },
+      "orig_n": 36
+    },
+    {
+      "n": 37,
+      "q": "Nội dung cơ bản của bản Tạm ước Việt - Pháp (14-9-1946) là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Nhượng cho Pháp một số quyền lợi chính trị"
+        },
+        {
+          "key": "B",
+          "text": "Pháp công nhận Việt Nam có chính phủ tự trị nằm trong khối Liên Hiệp Pháp"
+        },
+        {
+          "key": "C",
+          "text": "Ta nhượng bộ thêm cho Pháp một số quyền lợi kinh tế - văn hoá ở Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "Hai bên ngừng bắn ngay ở Nam Bộ"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Tạm ước Việt - Pháp do Chủ tịch Hồ Chí Minh ký ngày 14/9/1946 tại Pháp, sau khi Hội nghị Phôngtennơblô thất bại. Trong Tạm ước, ta nhân nhượng thêm cho Pháp một số quyền lợi kinh tế - văn hóa ở Việt Nam, nhằm kéo dài thời gian hòa hoãn để chuẩn bị kháng chiến.",
+        "w": {
+          "A": "Ta không nhượng bộ về chính trị, chủ quyền; sự nhân nhượng chỉ trong lĩnh vực kinh tế - văn hóa.",
+          "B": "Hiệp định Sơ bộ 6/3/1946 quy định Pháp công nhận Việt Nam là quốc gia tự do (không phải tự trị) nằm trong khối Liên hiệp Pháp, không phải nội dung của Tạm ước.",
+          "D": "Việc đình chỉ xung đột ở Nam Bộ chỉ là điều khoản kèm theo, nội dung cốt lõi của Tạm ước là nhân nhượng kinh tế - văn hóa."
+        }
+      },
+      "orig_n": 37
+    },
+    {
+      "n": 38,
+      "q": "Khó khăn lớn nhất trong lĩnh vực đối ngoại của Nhà nước Việt Nam Dân chủ Cộng hoà, sau Cách mạng Tháng Tám năm 1945 là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chưa có quốc gia nào ủng hộ lập trường độc lập và công nhận địa vị pháp lý về mặt nhà nước của Việt Nam"
+        },
+        {
+          "key": "B",
+          "text": "Các nước tư bản bao vây, cấm vận nước ta"
+        },
+        {
+          "key": "C",
+          "text": "Quan hệ với các nước Trung Hoa Dân quốc và Liên Xô chưa được thúc đẩy"
+        },
+        {
+          "key": "D",
+          "text": "Mối quan hệ với các nước khu vực Đông Nam Á chưa được thuận lợi"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Sau Cách mạng Tháng Tám, nước Việt Nam Dân chủ Cộng hòa ở trong vòng vây của đế quốc, chưa có nước nào công nhận và đặt quan hệ ngoại giao. Đất nước bị bao vây, cô lập về mặt pháp lý quốc tế, đây là khó khăn lớn nhất về đối ngoại.",
+        "w": {
+          "B": "Bao vây, cấm vận là tình hình thời kỳ sau 1975, nhất là sau 1979, không phải năm 1945.",
+          "C": "Trung Hoa Dân quốc khi đó là thế lực đưa quân vào miền Bắc, còn Liên Xô chưa công nhận ta; vấn đề không phải \"chưa được thúc đẩy quan hệ\".",
+          "D": "Đông Nam Á khi đó phần lớn vẫn là thuộc địa, nên đây không phải khó khăn chủ yếu."
+        }
+      },
+      "orig_n": 38
+    },
+    {
+      "n": 39,
+      "q": "Thành phần tham gia chủ yếu của “Hội Việt Nam Cách mạng thanh niên” từ năm 1925-1927 là lực lượng nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Giai cấp công nhân, trí thức Việt Nam"
+        },
+        {
+          "key": "B",
+          "text": "Học sinh, sinh viên, trí thức Việt Nam yêu nước"
+        },
+        {
+          "key": "C",
+          "text": "Giai cấp công nhân, nông dân Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "Học sinh, sinh viên, viên chức, trí thức Việt Nam"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Giai đoạn 1925 - 1927, hội viên Hội Việt Nam Cách mạng Thanh niên chủ yếu là học sinh, sinh viên, trí thức yêu nước, những người được đưa sang Quảng Châu huấn luyện. Chính vì thành phần công nhân còn ít, từ năm 1928 Hội mới thực hiện chủ trương \"vô sản hóa\".",
+        "w": {
+          "A": "Công nhân chưa phải thành phần chủ yếu trong giai đoạn đầu của Hội.",
+          "C": "Công nhân, nông dân chỉ tham gia nhiều hơn từ phong trào vô sản hóa (1928 - 1929).",
+          "D": "Viên chức không phải thành phần chủ yếu được văn kiện nêu."
+        }
+      },
+      "orig_n": 39
+    },
+    {
+      "n": 40,
+      "q": "Hội nghị lần thứ 24 Ban Chấp hành Trung ương Đảng Khoá III (9-1975) đã đề ra nhiệm vụ gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Xây dựng chủ nghĩa xã hội ở hai miền Bắc - Nam"
+        },
+        {
+          "key": "B",
+          "text": "Hoàn thành thống nhất đất nước về mặt nhà nước"
+        },
+        {
+          "key": "C",
+          "text": "Hoàn thành công cuộc khôi phục và phát triển kinh tế sau chiến tranh"
+        },
+        {
+          "key": "D",
+          "text": "Hiệp thương chính trị thống nhất đất nước"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Hội nghị Trung ương 24 khóa III (9/1975) đề ra nhiệm vụ hoàn thành thống nhất đất nước về mặt nhà nước. Tiếp đó, Hội nghị Hiệp thương chính trị (11/1975) được tổ chức, Tổng tuyển cử bầu Quốc hội chung diễn ra ngày 25/4/1976, và tháng 7/1976 nước Cộng hòa xã hội chủ nghĩa Việt Nam ra đời.",
+        "w": {
+          "A": "Xây dựng CNXH trên cả nước là nhiệm vụ do Đại hội IV (12/1976) đề ra, sau khi đã thống nhất nhà nước.",
+          "C": "Khôi phục kinh tế là nhiệm vụ song song, không phải nhiệm vụ trọng tâm Hội nghị 24 đặt ra.",
+          "D": "Hiệp thương chính trị (11/1975) là biện pháp thực hiện nhiệm vụ thống nhất, không phải nhiệm vụ do Hội nghị đề ra."
+        }
+      },
+      "orig_n": 40
+    },
+    {
+      "n": 41,
+      "q": "Việt Nam trở thành thành viên đầy đủ của Hiệp hội các quốc gia Đông Nam Á năm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "1997"
+        },
+        {
+          "key": "B",
+          "text": "1994"
+        },
+        {
+          "key": "C",
+          "text": "1996"
+        },
+        {
+          "key": "D",
+          "text": "1995"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Ngày 28/7/1995, Việt Nam chính thức trở thành thành viên đầy đủ thứ 7 của ASEAN. Cùng năm này, Việt Nam bình thường hóa quan hệ với Mỹ, nên 1995 là năm bước ngoặt về đối ngoại.",
+        "w": {
+          "A": "Năm 1997 là năm Lào và Mianma gia nhập ASEAN.",
+          "B": "Năm 1994 Mỹ bỏ cấm vận, Việt Nam chưa gia nhập ASEAN.",
+          "C": "Năm 1996 Việt Nam đã là thành viên ASEAN."
+        }
+      },
+      "orig_n": 41
+    },
+    {
+      "n": 42,
+      "q": "Chỉ thị “Nhật - Pháp bắn nhau và hành động của chúng ta” được thông qua vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Ngày 6-3-1945"
+        },
+        {
+          "key": "B",
+          "text": "Ngày 9-3-1945"
+        },
+        {
+          "key": "C",
+          "text": "Ngày 14-9-1945"
+        },
+        {
+          "key": "D",
+          "text": "Ngày 12-3-1945"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Đêm 9/3/1945 Nhật đảo chính Pháp. Ngay đêm đó, Ban Thường vụ Trung ương họp mở rộng ở Đình Bảng (Bắc Ninh), và ngày 12/3/1945 ra Chỉ thị \"Nhật - Pháp bắn nhau và hành động của chúng ta\", phát động cao trào kháng Nhật cứu nước.",
+        "w": {
+          "A": "Ngày 6/3 gắn với Hiệp định Sơ bộ Việt - Pháp năm 1946.",
+          "B": "Ngày 9/3/1945 là ngày Nhật đảo chính Pháp và Ban Thường vụ bắt đầu họp, chỉ thị chưa được ban hành.",
+          "C": "Ngày 14/9 gắn với Tạm ước Việt - Pháp năm 1946."
+        }
+      },
+      "orig_n": 42
+    },
+    {
+      "n": 43,
+      "q": "Hội nghị 18 TU Đảng (1/1970) và Hội nghị Bộ chính trị (6/1970) đề chủ trương mới nhằm chống lại chiến lược “Việt Nam hóa chiến tranh”, hướng tiến công chính là vùng nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Lấy nông thôn làm hướng chính"
+        },
+        {
+          "key": "B",
+          "text": "Tập trung vào vị trí trọng yếu làm hướng chính"
+        },
+        {
+          "key": "C",
+          "text": "Lấy đô thị làm hướng chính"
+        },
+        {
+          "key": "D",
+          "text": "Tập trung dánh chiếm vùng miền núi"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Trước chiến lược \"Việt Nam hóa chiến tranh\" và kế hoạch bình định của Mỹ - ngụy, Hội nghị Trung ương 18 (1/1970) và Hội nghị Bộ Chính trị (6/1970) chủ trương đẩy mạnh đấu tranh chống bình định, giành dân. Nông thôn được xác định là hướng tiến công chính, kết hợp tiến công ở đô thị và rừng núi.",
+        "w": {
+          "B": "\"Vị trí trọng yếu\" là cách nói chung, không phải hướng chính được xác định.",
+          "C": "Đô thị là địa bàn phối hợp, không phải hướng chính lúc đó.",
+          "D": "Miền núi là địa bàn hỗ trợ, không phải hướng tiến công chính."
+        }
+      },
+      "orig_n": 43
+    },
+    {
+      "n": 44,
+      "q": "Kẻ thù chính của cách mạng Việt Nam ngay sau Cách mạng tháng Tám - 1945 là lực lượng nào sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Quân Tưởng Giới Thạch và tay sai"
+        },
+        {
+          "key": "B",
+          "text": "Giặc đói và giặc dốt"
+        },
+        {
+          "key": "C",
+          "text": "Thực dân Pháp"
+        },
+        {
+          "key": "D",
+          "text": "Thực dân Anh"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Sau Cách mạng Tháng Tám, nước ta có nhiều kẻ thù, nhưng Chỉ thị \"Kháng chiến kiến quốc\" (25/11/1945) xác định kẻ thù chính là thực dân Pháp xâm lược. Phải tập trung mũi nhọn đấu tranh vào Pháp, vì Pháp đã quay lại xâm lược Nam Bộ từ ngày 23/9/1945.",
+        "w": {
+          "A": "Quân Tưởng và tay sai là đối tượng ta chủ trương hòa hoãn, không phải kẻ thù chính.",
+          "B": "Giặc đói, giặc dốt là khó khăn nội tại, không phải kẻ thù chính trị - quân sự.",
+          "D": "Quân Anh vào miền Nam với danh nghĩa giải giáp Nhật, đồng thời giúp Pháp trở lại, nhưng không phải kẻ thù chính."
+        }
+      },
+      "orig_n": 44
+    },
+    {
+      "n": 45,
+      "q": "Nghị quyết nào sau đây được xem như là “Tuyên ngôn văn hóa” của Đảng trong thời kì CNH-HĐH?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hội nghị lần thứ 5 (7/1998) khóa VIII"
+        },
+        {
+          "key": "B",
+          "text": "Hội nghị lần thứ 6 (2/1999), Khóa VIII"
+        },
+        {
+          "key": "C",
+          "text": "Hội nghị giữa nhiệm kỳ (1/1994) Khóa VII"
+        },
+        {
+          "key": "D",
+          "text": "Hội nghị lần thứ 2 (12/1996), khóa VIII"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Nghị quyết Hội nghị Trung ương 5 khóa VIII (7/1998) về xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc được coi là \"Tuyên ngôn văn hóa\" của Đảng trong thời kỳ CNH, HĐH. Nghị quyết nêu 5 quan điểm chỉ đạo và 10 nhiệm vụ cụ thể.",
+        "w": {
+          "B": "Hội nghị Trung ương 6 khóa VIII (lần 2, 2/1999) bàn về công tác xây dựng Đảng, không phải về văn hóa.",
+          "C": "Hội nghị giữa nhiệm kỳ khóa VII (1/1994) bàn về CNH, HĐH và các nguy cơ, không phải về văn hóa.",
+          "D": "Hội nghị Trung ương 2 khóa VIII (12/1996) bàn về giáo dục - đào tạo và khoa học - công nghệ."
+        }
+      },
+      "orig_n": 45
+    },
+    {
+      "n": 46,
+      "q": "Đâu là mục tiêu cơ bản và cấp bách của cách mạng Việt Nam sau thắng lợi cuộc kháng chiến chống Mỹ năm 1975?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Bảo đảm nhu cầu đời sống của nhân dân"
+        },
+        {
+          "key": "B",
+          "text": "Xây dựng nền kinh tế thị trường định hướng XHCN"
+        },
+        {
+          "key": "C",
+          "text": "Bảo đảm nền kinh tế vững chắc"
+        },
+        {
+          "key": "D",
+          "text": "Bảo đảm công cuộc xây dựng CNXH đúng định hướng"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Sau năm 1975, chiến tranh để lại hậu quả nặng nề, đời sống nhân dân rất khó khăn. Vì vậy, bảo đảm nhu cầu đời sống của nhân dân được Đảng xác định là mục tiêu vừa cơ bản vừa cấp bách. Yêu cầu này được nhấn mạnh trong các chủ trương \"làm cho sản xuất bung ra\" và ổn định, cải thiện đời sống những năm cuối thập niên 1970, đầu thập niên 1980.",
+        "w": {
+          "B": "Kinh tế thị trường định hướng XHCN là khái niệm của thời kỳ đổi mới, từ cuối thập niên 1980 và đầu thập niên 1990.",
+          "C": "Xây dựng nền kinh tế vững chắc là mục tiêu lâu dài, không phải nhu cầu cấp bách trước mắt.",
+          "D": "Bảo đảm định hướng XHCN là yêu cầu chung, không phải mục tiêu cấp bách gắn trực tiếp với đời sống nhân dân."
+        }
+      },
+      "orig_n": 46
+    },
+    {
+      "n": 47,
+      "q": "Trong “Chính cương của Đảng Lao động Việt Nam”, Đảng đã phát triền và hoàn thiện nhận thức về lực lượng cách mạng không chỉ là công nhân, nông dân mà còn các lực lượng yêu nước khác. Các lực lượng đó được gọi là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Vô sản"
+        },
+        {
+          "key": "B",
+          "text": "Dân chủ"
+        },
+        {
+          "key": "C",
+          "text": "Nhân dân"
+        },
+        {
+          "key": "D",
+          "text": "Dân tộc"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Chính cương năm 1951 xác định lực lượng cách mạng là \"nhân dân\", gồm công nhân, nông dân, tiểu tư sản, tư sản dân tộc và thân sĩ (địa chủ) yêu nước, tiến bộ. Khái niệm \"nhân dân\" thể hiện bước phát triển, hoàn thiện nhận thức của Đảng về lực lượng cách mạng.",
+        "w": {
+          "A": "\"Vô sản\" chỉ giai cấp công nhân, quá hẹp so với khái niệm lực lượng cách mạng của Chính cương.",
+          "B": "\"Dân chủ\" là tính chất của chế độ, không phải tên gọi lực lượng cách mạng.",
+          "D": "\"Dân tộc\" là cách nói chung, Chính cương dùng thuật ngữ \"nhân dân\"."
+        }
+      },
+      "orig_n": 47
+    },
+    {
+      "n": 48,
+      "q": "Hội nghị nào mở đường cho phong trào “Đồng khởi” ở miền Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hội nghị Trung ương 14 - khóa II của Đảng (11-1958)"
+        },
+        {
+          "key": "B",
+          "text": "Hội nghị Trung ương 13 - khóa II của Đảng (12-1957)"
+        },
+        {
+          "key": "C",
+          "text": "Hội nghị Trung ương 12 - khóa II của Đảng (3-1957)"
+        },
+        {
+          "key": "D",
+          "text": "Hội nghị Trung ương 15 - khóa II của Đảng (1-1959)"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Hội nghị Trung ương 15 khóa II (1/1959, họp hai đợt) xác định con đường phát triển cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền về tay nhân dân, bằng bạo lực cách mạng, kết hợp lực lượng chính trị với lực lượng vũ trang. Nghị quyết 15 mở đường cho phong trào Đồng khởi (1959 - 1960).",
+        "w": {
+          "A": "Hội nghị Trung ương 14 (11/1958) chủ yếu bàn kế hoạch cải tạo và phát triển kinh tế ở miền Bắc.",
+          "B": "Hội nghị Trung ương 13 (12/1957) chưa đề ra chủ trương dùng bạo lực cách mạng ở miền Nam.",
+          "C": "Hội nghị Trung ương 12 (3/1957) không phải hội nghị mở đường cho Đồng khởi."
+        }
+      },
+      "orig_n": 48
+    },
+    {
+      "n": 49,
+      "q": "Chủ trương phát động Tổng khởi nghĩa giành chính quyền năm 1945 được Đảng đưa ra trong Hội nghị Trung ương nào sau đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hội nghị toàn quốc của Đảng (8/1945)"
+        },
+        {
+          "key": "B",
+          "text": "Hội nghị Quân sự cách mạng Bắc Kỳ (4/1945)"
+        },
+        {
+          "key": "C",
+          "text": "Hội nghị lần thứ VIII của Ban Chấp hành Trung ương Đảng (5/1941)"
+        },
+        {
+          "key": "D",
+          "text": "Hội nghị mở rộng của Ban thường vụ Trung ương Đảng (9/1945)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Hội nghị toàn quốc của Đảng họp tại Tân Trào từ ngày 13 đến 15/8/1945, ngay khi Nhật đầu hàng Đồng minh. Hội nghị quyết định phát động Tổng khởi nghĩa giành chính quyền từ tay phát xít Nhật trước khi quân Đồng minh vào Đông Dương. Đêm 13/8, Ủy ban Khởi nghĩa toàn quốc ra Quân lệnh số 1.",
+        "w": {
+          "B": "Hội nghị Quân sự cách mạng Bắc Kỳ (4/1945) bàn việc thống nhất lực lượng vũ trang, xây dựng chiến khu, chưa phát lệnh Tổng khởi nghĩa.",
+          "C": "Hội nghị Trung ương 8 (5/1941) xác định chuẩn bị khởi nghĩa vũ trang là nhiệm vụ trung tâm, chưa phát động Tổng khởi nghĩa.",
+          "D": "Tháng 9/1945 cách mạng đã thành công, không còn phát động khởi nghĩa."
+        }
+      },
+      "orig_n": 49
+    },
+    {
+      "n": 50,
+      "q": "Nghị quyết số 20-NQ/TW năm 2012 Hội nghị Trung ương 6, khóa XI đã xác định lĩnh vực nào sau đây cần được ưu tiên tập trung đầu tư trước một bước trong hoạt động của các ngành, các cấp?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Khoa học và công nghệ"
+        },
+        {
+          "key": "B",
+          "text": "Văn hóa - xã hội"
+        },
+        {
+          "key": "C",
+          "text": "Y tế"
+        },
+        {
+          "key": "D",
+          "text": "Giáo dục - đào tạo"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Nghị quyết 20-NQ/TW (10/2012) của Hội nghị Trung ương 6 khóa XI bàn về phát triển khoa học và công nghệ phục vụ CNH, HĐH. Nghị quyết khẳng định khoa học và công nghệ là quốc sách hàng đầu, cần được ưu tiên tập trung đầu tư trước một bước trong hoạt động của các ngành, các cấp.",
+        "w": {
+          "B": "Văn hóa - xã hội có các nghị quyết riêng (Trung ương 5 khóa VIII, Trung ương 9 khóa XI), không phải Nghị quyết 20.",
+          "C": "Y tế không phải nội dung của Nghị quyết 20-NQ/TW năm 2012.",
+          "D": "Giáo dục - đào tạo là nội dung của Nghị quyết 29-NQ/TW (Trung ương 8 khóa XI, 11/2013)."
+        }
+      },
+      "orig_n": 50
+    },
+    {
+      "n": 51,
+      "q": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ VII (1991) của Đảng là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "\"Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển\""
+        },
+        {
+          "key": "B",
+          "text": "“Tiếp tục sự nghiệp đổi mới, đẩy mạnh công nghiệp hóa, hiện đại hóa vì mục tiêu dân giàu, nước mạnh, xã hội công bằng, văn minh, vững bước đi lên chủ nghĩa xã hội”"
+        },
+        {
+          "key": "C",
+          "text": "“Tiếp tục nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại”"
+        },
+        {
+          "key": "D",
+          "text": "“Đại hội của trí tuệ - đổi mới, dân chủ - kỷ cương - đoàn kết”"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Đại hội VII (6/1991) được xác định là \"Đại hội của trí tuệ - đổi mới, dân chủ - kỷ cương - đoàn kết\". Đại hội thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH và Chiến lược ổn định, phát triển kinh tế - xã hội đến năm 2000.",
+        "w": {
+          "A": "Đây là chủ đề Đại hội X (2006).",
+          "B": "Đây là tinh thần chủ đề Đại hội VIII (1996).",
+          "C": "Đây là chủ đề Đại hội XI (2011)."
+        }
+      },
+      "orig_n": 51
+    },
+    {
+      "n": 52,
+      "q": "Nội dung cơ bản của đường lối kháng chiến chống Pháp được Đảng xác định là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Kháng chiến toàn dân, toàn diện, lâu dài, tranh thủ sự giúp đỡ của bạn bè thế giới"
+        },
+        {
+          "key": "B",
+          "text": "Kháng chiến toàn dân, toàn diện, lâu dài"
+        },
+        {
+          "key": "C",
+          "text": "Kháng chiến toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính"
+        },
+        {
+          "key": "D",
+          "text": "Kháng chiến toàn dân, toàn diện, tự lực cánh sinh"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Đường lối kháng chiến chống Pháp thể hiện trong Lời kêu gọi toàn quốc kháng chiến, Chỉ thị \"Toàn dân kháng chiến\" và tác phẩm \"Kháng chiến nhất định thắng lợi\" của Trường Chinh. Phương châm là kháng chiến toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính.",
+        "w": {
+          "A": "Tranh thủ sự giúp đỡ quốc tế có được coi trọng, nhưng phương châm cơ bản là dựa vào sức mình là chính.",
+          "B": "Phương án này thiếu vế \"dựa vào sức mình là chính\".",
+          "D": "Phương án này thiếu vế \"lâu dài\", một nội dung then chốt của đường lối."
+        }
+      },
+      "orig_n": 52
+    },
+    {
+      "n": 53,
+      "q": "Tại Đại hội lần thứ XIII (2021), Đảng xác định mục tiêu phấn đấu của Việt Nam, đến năm 2025, kỷ niệm 50 năm giải phóng hoàn toàn miền Nam, thống nhất đất nước là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Trở thành nước phát triển, thu nhập cao"
+        },
+        {
+          "key": "B",
+          "text": "Là nước đang phát triển, có thu nhập cao"
+        },
+        {
+          "key": "C",
+          "text": "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp"
+        },
+        {
+          "key": "D",
+          "text": "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Đại hội XIII (2021) đặt ra ba mốc mục tiêu. Đến năm 2025: là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp. Đến năm 2030: có công nghiệp hiện đại, thu nhập trung bình cao. Đến năm 2045: trở thành nước phát triển, thu nhập cao.",
+        "w": {
+          "A": "Đây là mục tiêu đến năm 2045.",
+          "B": "Văn kiện không có mục tiêu \"nước đang phát triển, có thu nhập cao\".",
+          "D": "Đây là mục tiêu đến năm 2030."
+        }
+      },
+      "orig_n": 53
+    },
+    {
+      "n": 54,
+      "q": "Trong nhiệm kỳ Đại hội đại biểu toàn quốc lần thứ X của Đảng (2006), Nghị quyết nào của Đảng bàn về “Chiến lược biển Việt Nam đến năm 2020”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Nghị quyết số 21-NQ/TW -Hội nghị Trung ương lần thứ 6 (1-2008)"
+        },
+        {
+          "key": "B",
+          "text": "Nghị quyết số 09-NQ/TW ngày 9/2/2007- Hội nghị Trung ương lần thứ 4 (2-2007)"
+        },
+        {
+          "key": "C",
+          "text": "Nghị quyết số 26-NQ/TW - Hội nghị Trung ương lần thứ 7 (8/2008)"
+        },
+        {
+          "key": "D",
+          "text": "Nghị quyết số 04-NQ/TW - Hội nghị Trung ương lần thứ 3 (8-2006)"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Hội nghị Trung ương 4 khóa X ra Nghị quyết 09-NQ/TW ngày 9/2/2007 về \"Chiến lược biển Việt Nam đến năm 2020\". Nghị quyết đặt mục tiêu đưa nước ta trở thành quốc gia mạnh về biển, giàu lên từ biển.",
+        "w": {
+          "A": "Nghị quyết 21 (Trung ương 6 khóa X, 1/2008) bàn về hoàn thiện thể chế kinh tế thị trường định hướng XHCN.",
+          "C": "Nghị quyết 26 (Trung ương 7 khóa X, 8/2008) bàn về nông nghiệp, nông dân, nông thôn.",
+          "D": "Nghị quyết 04 (Trung ương 3 khóa X, 8/2006) bàn về phòng, chống tham nhũng, lãng phí."
+        }
+      },
+      "orig_n": 54
+    },
+    {
+      "n": 55,
+      "q": "Trong bản “Luận cương chính trị” (tháng 10-1930) Đảng xác định ưu tiên thực hiện nhiệm vụ nào trước?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đấu tranh giải phóng dân tộc"
+        },
+        {
+          "key": "B",
+          "text": "Đấu tranh dân tộc và đấu tranh giai cấp"
+        },
+        {
+          "key": "C",
+          "text": "Đấu tranh giải phóng giai cấp vô sản"
+        },
+        {
+          "key": "D",
+          "text": "Đấu tranh giai cấp và cách mạng ruộng đất"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Luận cương chính trị (10/1930) do Trần Phú soạn thảo coi \"vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền\". Văn kiện đặt nặng đấu tranh giai cấp và cách mạng ruộng đất, chưa thấy rõ việc đặt nhiệm vụ giải phóng dân tộc lên hàng đầu. Đây chính là hạn chế của Luận cương.",
+        "w": {
+          "A": "Đặt giải phóng dân tộc lên hàng đầu là tư tưởng của Cương lĩnh đầu tiên (2/1930) và Hội nghị Trung ương 8 (1941), không phải của Luận cương.",
+          "B": "Luận cương có nêu cả hai nhiệm vụ nhưng không coi chúng ngang nhau; trọng tâm là giai cấp và ruộng đất.",
+          "C": "\"Giải phóng giai cấp vô sản\" không phải cách Luận cương xác định nhiệm vụ trước mắt của cách mạng tư sản dân quyền."
+        }
+      },
+      "orig_n": 55
+    },
+    {
+      "n": 56,
+      "q": "Trong bản “Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (bổ sung, phát triển năm 2011”, Đảng chủ trương xây dựng Nhà nước như thế nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Có Nhà nước pháp quyền của nhân dân, do nhân dân, vì nhân dân…"
+        },
+        {
+          "key": "B",
+          "text": "Có Nhà nước dân chủ của nhân dân, do nhân dân, vì nhân dân…"
+        },
+        {
+          "key": "C",
+          "text": "Có Nhà nước của nhân dân, do nhân dân, vì nhân dân…"
+        },
+        {
+          "key": "D",
+          "text": "Có Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân…"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Cương lĩnh (bổ sung, phát triển năm 2011) xác định một trong những đặc trưng của xã hội XHCN là có Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân, do Đảng Cộng sản lãnh đạo.",
+        "w": {
+          "A": "Phương án này thiếu cụm \"xã hội chủ nghĩa\", nên chưa đúng bản chất Nhà nước mà Cương lĩnh nêu.",
+          "B": "Cương lĩnh không dùng cụm \"Nhà nước dân chủ\" trong đặc trưng này.",
+          "C": "Phương án này thiếu \"pháp quyền xã hội chủ nghĩa\", đó là điểm mới quan trọng của Cương lĩnh 2011."
+        }
+      },
+      "orig_n": 56
+    },
+    {
+      "n": 57,
+      "q": "Nội dung nào sau đây không đúng với vai trò lãnh đạo của Đảng cộng sản Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đảng lãnh đạo thông qua tổ chức đảng và đảng viên hoạt động trong các tổ chức chính trị"
+        },
+        {
+          "key": "B",
+          "text": "Đảng lãnh đạo bằng cương lĩnh, chiến lược, các định hướng về chính sách và chủ trương lớn."
+        },
+        {
+          "key": "C",
+          "text": "Đảng lãnh đạo bằng công tác tuyên truyền, thuyết phục, vận động, tổ chức, kiểm tra, giám sát và bằng hành động gương mẫu của đảng viên"
+        },
+        {
+          "key": "D",
+          "text": "Đảng lãnh đạo bằng Hiến pháp và hệ thống pháp luật Việt Nam"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Đảng lãnh đạo bằng cương lĩnh, chiến lược, định hướng chính sách, bằng công tác tuyên truyền, vận động, kiểm tra, giám sát, và thông qua tổ chức đảng, đảng viên. Quản lý xã hội bằng Hiến pháp và pháp luật là chức năng của Nhà nước. Vì vậy, nói \"Đảng lãnh đạo bằng Hiến pháp và pháp luật\" là không đúng.",
+        "w": {
+          "A": "Lãnh đạo thông qua tổ chức đảng và đảng viên là một phương thức lãnh đạo đúng của Đảng.",
+          "B": "Lãnh đạo bằng cương lĩnh, chiến lược, chủ trương lớn là phương thức lãnh đạo đúng của Đảng.",
+          "C": "Tuyên truyền, vận động, kiểm tra, giám sát và nêu gương là phương thức lãnh đạo đúng của Đảng."
+        }
+      },
+      "orig_n": 57
+    },
+    {
+      "n": 58,
+      "q": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng (1991) đã nêu ra mấy phương hướng lớn xây dựng CNXH?",
+      "o": [
+        {
+          "key": "A",
+          "text": "9 phương hướng"
+        },
+        {
+          "key": "B",
+          "text": "6 phương hướng"
+        },
+        {
+          "key": "C",
+          "text": "8 phương hướng"
+        },
+        {
+          "key": "D",
+          "text": "7 phương hướng"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Cương lĩnh năm 1991 (Đại hội VII) nêu 6 đặc trưng của xã hội XHCN và 7 phương hướng cơ bản xây dựng CNXH. Cương lĩnh 2011 phát triển lên thành 8 đặc trưng và 8 phương hướng. Dễ nhớ: năm 1991 có \"6 đặc trưng - 7 phương hướng\".",
+        "w": {
+          "A": "Không cương lĩnh nào nêu 9 phương hướng.",
+          "B": "Số 6 là số đặc trưng trong Cương lĩnh 1991, không phải số phương hướng.",
+          "C": "Số 8 phương hướng thuộc Cương lĩnh bổ sung, phát triển năm 2011."
+        }
+      },
+      "orig_n": 58
+    },
+    {
+      "n": 59,
+      "q": "Chiến dịch Hồ Chí Minh giải phóng Sài Gòn - Gia Định bắt đầu từ ngày nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Ngày 6/1/1975"
+        },
+        {
+          "key": "B",
+          "text": "Ngày 5/3/1975"
+        },
+        {
+          "key": "C",
+          "text": "Ngày 4/3/1975"
+        },
+        {
+          "key": "D",
+          "text": "Ngày 26/4/1975"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Chiến dịch Hồ Chí Minh bắt đầu lúc 17 giờ ngày 26/4/1975, khi năm cánh quân đồng loạt tiến công vào Sài Gòn. Đến 11 giờ 30 phút ngày 30/4/1975, xe tăng quân giải phóng tiến vào Dinh Độc Lập, chiến dịch toàn thắng.",
+        "w": {
+          "A": "Ngày 6/1/1975 là ngày giải phóng Phước Long.",
+          "B": "Ngày 5/3/1975 nằm trong giai đoạn mở màn chiến dịch Tây Nguyên, không liên quan chiến dịch Hồ Chí Minh.",
+          "C": "Ngày 4/3/1975 là ngày bắt đầu chiến dịch Tây Nguyên."
+        }
+      },
+      "orig_n": 59
+    },
+    {
+      "n": 60,
+      "q": "Tại sao nói cách mạng tháng Tám có tính chất dân chủ nhưng chưa đầy đủ và sâu sắc?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chưa phát huy tinh thần đoàn kết của nhân dân"
+        },
+        {
+          "key": "B",
+          "text": "Chưa giành được độc lập tự do cho nhân dân"
+        },
+        {
+          "key": "C",
+          "text": "Chưa làm cách mạng ruộng đất, xóa bỏ tàn tích phong kiến"
+        },
+        {
+          "key": "D",
+          "text": "Chưa xóa bỏ hết triều đại phong kiến"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Cách mạng Tháng Tám chủ yếu giải quyết nhiệm vụ giải phóng dân tộc, giành chính quyền. Ruộng đất chưa được chia cho nông dân, chế độ sở hữu ruộng đất phong kiến chưa bị xóa bỏ. Vì vậy, tính chất dân chủ của cuộc cách mạng chưa đầy đủ và sâu sắc.",
+        "w": {
+          "A": "Cách mạng Tháng Tám đã phát huy cao độ khối đoàn kết toàn dân trong Mặt trận Việt Minh.",
+          "B": "Cách mạng đã giành được độc lập, đây chính là thành quả lớn nhất.",
+          "D": "Vua Bảo Đại đã thoái vị (30/8/1945), chế độ quân chủ bị xóa bỏ."
+        }
+      },
+      "orig_n": 60
+    },
+    {
+      "n": 61,
+      "q": "Sự kiện trực tiếp nào đưa đến quyết định toàn quốc kháng chiến của Đảng và Chính phủ Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Pháp gửi tối hậu thư buộc Việt Nam giao quyền kiểm soát thủ đô Hà Nội"
+        },
+        {
+          "key": "B",
+          "text": "Pháp tấn công Nam Bộ và Nam Trung bộ"
+        },
+        {
+          "key": "C",
+          "text": "Pháp chiếm Hải Phòng và Lạng Sơn"
+        },
+        {
+          "key": "D",
+          "text": "Hội nghị Fontainebleau thất bại"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Ngày 18/12/1946, Pháp gửi tối hậu thư đòi tước vũ khí tự vệ, đòi kiểm soát an ninh, trật tự ở Thủ đô Hà Nội. Đây là sự kiện trực tiếp buộc Ban Thường vụ Trung ương họp (18 - 19/12/1946) và quyết định phát động toàn quốc kháng chiến.",
+        "w": {
+          "B": "Pháp đánh Nam Bộ từ tháng 9/1945, đó là bối cảnh chung chứ không phải nguyên nhân trực tiếp.",
+          "C": "Pháp đánh chiếm Hải Phòng, Lạng Sơn (11/1946) là hành động khiêu khích trước đó, chưa phải giọt nước tràn ly.",
+          "D": "Hội nghị Phôngtennơblô thất bại (9/1946) xảy ra trước đó vài tháng, sau đó ta vẫn ký được Tạm ước để hòa hoãn."
+        }
+      },
+      "orig_n": 61
+    },
+    {
+      "n": 62,
+      "q": "Tháng 5/1945, Hội nghị quân sự Bắc kỳ quyết định thống nhất các lực lượng vũ trang, tên gọi là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Việt Nam tuyên truyền giải phóng quân"
+        },
+        {
+          "key": "B",
+          "text": "Việt Nam giải phóng quân"
+        },
+        {
+          "key": "C",
+          "text": "Quân đội nhân dân Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "Cứu quốc quân"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Hội nghị Quân sự cách mạng Bắc Kỳ (4/1945) quyết định thống nhất các lực lượng vũ trang. Ngày 15/5/1945, Việt Nam Tuyên truyền Giải phóng quân và Cứu quốc quân hợp nhất thành Việt Nam Giải phóng quân. (Đề ghi tháng 5 là theo thời điểm việc hợp nhất diễn ra.)",
+        "w": {
+          "A": "Việt Nam Tuyên truyền Giải phóng quân (22/12/1944) là một trong hai lực lượng được hợp nhất.",
+          "C": "Tên Quân đội nhân dân Việt Nam được dùng từ năm 1950.",
+          "D": "Cứu quốc quân (phát triển từ đội du kích Bắc Sơn) là lực lượng còn lại được hợp nhất."
+        }
+      },
+      "orig_n": 62
+    },
+    {
+      "n": 63,
+      "q": "Chủ trương chuyển hướng chỉ đạo chiến lược cách mạng của Đảng được bắt đầu từ Hội nghị Trung ương nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 2 (7/1936)"
+        },
+        {
+          "key": "B",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 6 (11/1939)"
+        },
+        {
+          "key": "C",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 8 (5/1941)"
+        },
+        {
+          "key": "D",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 7 (11/1940)"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Hội nghị Trung ương 6 (11/1939) tại Bà Điểm (Hóc Môn) mở đầu việc chuyển hướng chỉ đạo chiến lược. Hội nghị đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, tạm gác khẩu hiệu cách mạng ruộng đất và lập Mặt trận Dân tộc thống nhất phản đế Đông Dương. Chủ trương này được hoàn chỉnh ở Hội nghị Trung ương 8 (5/1941).",
+        "w": {
+          "A": "Hội nghị Trung ương 2 (7/1936) đề ra chủ trương đấu tranh đòi dân sinh, dân chủ thời kỳ 1936 - 1939.",
+          "C": "Hội nghị Trung ương 8 (5/1941) hoàn chỉnh sự chuyển hướng chứ không phải mở đầu.",
+          "D": "Hội nghị Trung ương 7 (11/1940) tiếp tục chủ trương của Hội nghị 6, không phải điểm bắt đầu."
+        }
+      },
+      "orig_n": 63
+    },
+    {
+      "n": 64,
+      "q": "Để khẳng định địa vị pháp lý của Nhà nước Việt Nam Dân chủ Cộng hoà, năm 1946, Đảng đã chủ trương tổ chức hoạt động nào dưới đây?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đưa Đảng ra hoạt động công khai"
+        },
+        {
+          "key": "B",
+          "text": "Kêu gọi nhân dân đề cử người tài ra giúp nước"
+        },
+        {
+          "key": "C",
+          "text": "Tổng tuyển cử trong cả nước theo hình thức phổ thông đầu phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Xây dựng các trụ sở hành chính ở các khu tự do"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Ngày 6/1/1946, cuộc Tổng tuyển cử theo hình thức phổ thông đầu phiếu được tổ chức trong cả nước, bầu ra Quốc hội khóa I. Quốc hội lập Chính phủ chính thức và thông qua Hiến pháp 1946, qua đó khẳng định địa vị pháp lý của Nhà nước Việt Nam Dân chủ Cộng hòa.",
+        "w": {
+          "A": "Đảng tuyên bố tự giải tán (thực chất rút vào hoạt động bí mật) từ 11/1945, đến năm 1951 mới ra hoạt động công khai.",
+          "B": "Kêu gọi người tài giúp nước là chính sách dùng người, không tạo cơ sở pháp lý cho Nhà nước.",
+          "D": "Xây dựng trụ sở hành chính không tạo nên địa vị pháp lý cho Nhà nước."
+        }
+      },
+      "orig_n": 64
+    },
+    {
+      "n": 65,
+      "q": "Chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam được thành lập năm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "1969"
+        },
+        {
+          "key": "B",
+          "text": "1970"
+        },
+        {
+          "key": "C",
+          "text": "1974"
+        },
+        {
+          "key": "D",
+          "text": "1972"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Ngày 6/6/1969, Đại hội đại biểu quốc dân miền Nam quyết định thành lập Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam, do kiến trúc sư Huỳnh Tấn Phát làm Chủ tịch. Sự kiện này tăng thêm vị thế pháp lý cho cách mạng miền Nam trên bàn đàm phán Pari.",
+        "w": {
+          "B": "Năm 1970 diễn ra Hội nghị cấp cao ba nước Đông Dương, không phải năm thành lập Chính phủ lâm thời.",
+          "C": "Năm 1974 Chính phủ lâm thời đã hoạt động từ lâu.",
+          "D": "Năm 1972 diễn ra cuộc Tiến công chiến lược và trận \"Điện Biên Phủ trên không\"."
+        }
+      },
+      "orig_n": 65
+    },
+    {
+      "n": 66,
+      "q": "Trong “Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (bổ sung, phát triển năm 2011”, Đảng xác định mục tiêu xây dựng xã hội Việt Nam như thế nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Dân giàu, nước mạnh, công bằng, dân chủ, văn minh"
+        },
+        {
+          "key": "B",
+          "text": "Dân giàu, nước mạnh, dân chủ, văn minh"
+        },
+        {
+          "key": "C",
+          "text": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh"
+        },
+        {
+          "key": "D",
+          "text": "Dân giàu, nước mạnh, công bằng, văn minh"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Cương lĩnh bổ sung, phát triển năm 2011 xác định mục tiêu xây dựng xã hội \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\". So với cách nói trước đây (\"công bằng, dân chủ\"), Cương lĩnh 2011 đảo \"dân chủ\" lên trước \"công bằng\".",
+        "w": {
+          "A": "Đây là thứ tự cũ (\"công bằng, dân chủ\") của các văn kiện trước, không phải cách nói trong Cương lĩnh 2011.",
+          "B": "Phương án này thiếu yếu tố \"công bằng\".",
+          "D": "Phương án này thiếu yếu tố \"dân chủ\"."
+        }
+      },
+      "orig_n": 66
+    },
+    {
+      "n": 67,
+      "q": "Chỉ thị “Kháng chiến kiến quốc” thông qua trong thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Ngày 22/11/1946"
+        },
+        {
+          "key": "B",
+          "text": "Ngày 25/11/1946"
+        },
+        {
+          "key": "C",
+          "text": "Ngày 22/11/1945"
+        },
+        {
+          "key": "D",
+          "text": "Ngày 25/11/1945"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Ngày 25/11/1945, Ban Chấp hành Trung ương ra Chỉ thị \"Kháng chiến kiến quốc\". Chỉ thị xác định kẻ thù chính là thực dân Pháp, nêu khẩu hiệu \"Dân tộc trên hết, Tổ quốc trên hết\" và đề ra các nhiệm vụ cấp bách: củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, cải thiện đời sống nhân dân.",
+        "w": {
+          "A": "Năm 1946 là sai, Chỉ thị ra đời năm 1945.",
+          "B": "Ngày 25/11 đúng nhưng năm 1946 là sai.",
+          "C": "Ngày 22/11/1945 không phải ngày ra Chỉ thị."
+        }
+      },
+      "orig_n": 67
+    },
+    {
+      "n": 68,
+      "q": "Hội nghị BCH Trung ương Đảng lần thứ 8 (5-1941) xác định nhiệm vụ chủ yếu trước mắt của cách mạng là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Giảm tô, giảm thuế, chia lại ruộng đất"
+        },
+        {
+          "key": "B",
+          "text": "Giải phóng dân tộc"
+        },
+        {
+          "key": "C",
+          "text": "Xóa bỏ giai cấp địa chủ phong kiến, làm cho người cày có ruộng"
+        },
+        {
+          "key": "D",
+          "text": "Giải phóng các dân tộc Đông Dương"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Hội nghị Trung ương 8 (5/1941) khẳng định nhiệm vụ chủ yếu, trước mắt là giải phóng dân tộc, vì \"quyền lợi của bộ phận, của giai cấp phải đặt dưới sự sinh tử, tồn vong của quốc gia, dân tộc\". Hội nghị tiếp tục tạm gác khẩu hiệu cách mạng ruộng đất.",
+        "w": {
+          "A": "Giảm tô, giảm thuế, chia lại ruộng công chỉ là chính sách ruộng đất phù hợp, phục vụ nhiệm vụ giải phóng dân tộc.",
+          "C": "Xóa bỏ địa chủ, \"người cày có ruộng\" bị tạm gác trong thời kỳ này.",
+          "D": "Hội nghị chủ trương giải quyết vấn đề dân tộc trong khuôn khổ từng nước Đông Dương, nên cách nói chung \"giải phóng các dân tộc Đông Dương\" không chính xác bằng."
+        }
+      },
+      "orig_n": 68
+    },
+    {
+      "n": 69,
+      "q": "Lần đầu tiên Đảng xác định một trong những đặc trưng của CNXH là“Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc” tại Đại hội Đảng nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng (1991)"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (1986)"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (1996)"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng (2001)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH, được Đại hội VII (1991) thông qua, lần đầu nêu 6 đặc trưng của xã hội XHCN. Trong đó có đặc trưng \"có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc\".",
+        "w": {
+          "B": "Đại hội VI (1986) khởi xướng đổi mới nhưng chưa nêu hệ thống đặc trưng của CNXH.",
+          "C": "Đại hội VIII (1996) kế thừa nội dung này, nhưng Hội nghị Trung ương 5 khóa VIII (1998) mới cụ thể hóa thành nghị quyết riêng về văn hóa.",
+          "D": "Đại hội IX (2001) chỉ tiếp tục khẳng định, không phải lần đầu."
+        }
+      },
+      "orig_n": 69
+    },
+    {
+      "n": 70,
+      "q": "Trong Cương lĩnh năm 2011, Đảng rút ra bài học kinh nghiệm về sự lãnh đạo Đảng trong quá trình đổi mới. Đáp án nào sau đây là đúng nhất?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Sự lãnh đạo đúng đắn của Đảng là nhân tố hàng đầu bảo đảm những thắng lợi của cách mạng Việt Nam"
+        },
+        {
+          "key": "B",
+          "text": "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng ngang tầm đòi hỏi"
+        },
+        {
+          "key": "C",
+          "text": "Thường xuyên đổi mới phương thức lãnh đạo của Đảng"
+        },
+        {
+          "key": "D",
+          "text": "Sự lãnh đạo đúng đắn của Đảng là nhân tố hàng đầu quyết định thắng lợi của cách mạng Việt Nam"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Cương lĩnh 2011 rút ra bài học: \"Sự lãnh đạo đúng đắn của Đảng là nhân tố hàng đầu quyết định thắng lợi của cách mạng Việt Nam\". Từ khóa cần nhớ là \"nhân tố hàng đầu quyết định thắng lợi\".",
+        "w": {
+          "A": "\"Bảo đảm những thắng lợi\" không phải cách diễn đạt của Cương lĩnh; văn kiện dùng chữ \"quyết định thắng lợi\".",
+          "B": "Nâng cao năng lực lãnh đạo là nhiệm vụ xây dựng Đảng, không phải nguyên văn bài học về vai trò lãnh đạo.",
+          "C": "Đổi mới phương thức lãnh đạo là yêu cầu cụ thể, không phải bài học khái quát được nêu."
+        }
+      },
+      "orig_n": 70
+    },
+    {
+      "n": 71,
+      "q": "Quân viễn chinh Pháp rút khỏi miền Bắc nước ta vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Ngày 15/5/1955"
+        },
+        {
+          "key": "B",
+          "text": "Ngày 16/5/1955"
+        },
+        {
+          "key": "C",
+          "text": "Ngày 15/6/1955"
+        },
+        {
+          "key": "D",
+          "text": "Ngày 10/10/1954"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Theo Hiệp định Giơnevơ, quân Pháp rút dần khỏi miền Bắc. Ngày 16/5/1955, toán quân Pháp cuối cùng rút khỏi đảo Cát Bà (Hải Phòng), miền Bắc hoàn toàn giải phóng.",
+        "w": {
+          "A": "Ngày 15/5/1955 là trước một ngày so với mốc quân Pháp rút hết.",
+          "C": "Ngày 15/6/1955 không phải mốc quân Pháp rút khỏi miền Bắc.",
+          "D": "Ngày 10/10/1954 là ngày ta tiếp quản Thủ đô Hà Nội, quân Pháp còn ở Hải Phòng."
+        }
+      },
+      "orig_n": 71
+    },
+    {
+      "n": 72,
+      "q": "Sau khi miền Bắc giải phóng hoàn toàn (1955), Đảng chủ trương xây dựng miền Bắc như thế nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Tiếp tục thực hiện cách mạng dân tộc dân chủ nhân dân"
+        },
+        {
+          "key": "B",
+          "text": "Đưa miền Bắc quá độ lên CNXH"
+        },
+        {
+          "key": "C",
+          "text": "Xây dựng nền kinh tế thị trường ở miền Bắc"
+        },
+        {
+          "key": "D",
+          "text": "Xây dựng kinh tế kiểu thời chiến"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Sau khi miền Bắc được giải phóng, Đảng chủ trương đưa miền Bắc quá độ lên chủ nghĩa xã hội, xây dựng miền Bắc thành hậu phương lớn, căn cứ địa cách mạng của cả nước. Chủ trương này được khẳng định rõ tại Đại hội III (1960).",
+        "w": {
+          "A": "Cách mạng dân tộc dân chủ nhân dân về cơ bản đã hoàn thành ở miền Bắc (cùng với cải cách ruộng đất), chỉ còn tiếp tục ở miền Nam.",
+          "C": "Kinh tế thị trường là chủ trương của thời kỳ đổi mới, không phải năm 1955.",
+          "D": "Kinh tế thời chiến chỉ được chuyển hướng khi Mỹ đánh phá miền Bắc từ năm 1965."
+        }
+      },
+      "orig_n": 72
+    },
+    {
+      "n": 73,
+      "q": "Hội nghị nào của Ban chấp hành Trung ương Đảng khóa VIII đã thông qua Nghị quyết về “Định hướng chiến lược phát triển giáo dục - đào tạo trong thời kỳ công nghiệp hoá, hiện đại hoá và nhiệm vụ đến nǎm 2000”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 2 (12/1996)"
+        },
+        {
+          "key": "B",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 5 (7/1998)"
+        },
+        {
+          "key": "C",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 7 (8/1999)"
+        },
+        {
+          "key": "D",
+          "text": "Hội nghị Ban chấp hành Trung ương lần thứ 3 (6/1997)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Hội nghị Trung ương 2 khóa VIII (12/1996) ra hai nghị quyết: về định hướng chiến lược phát triển giáo dục - đào tạo và về khoa học - công nghệ trong thời kỳ CNH, HĐH. Hội nghị khẳng định giáo dục - đào tạo cùng khoa học - công nghệ là quốc sách hàng đầu.",
+        "w": {
+          "B": "Hội nghị Trung ương 5 (7/1998) bàn về văn hóa.",
+          "C": "Hội nghị Trung ương 7 (8/1999) không phải hội nghị ra nghị quyết chiến lược giáo dục.",
+          "D": "Hội nghị Trung ương 3 (6/1997) bàn về phát huy dân chủ, xây dựng Nhà nước và chiến lược cán bộ."
+        }
+      },
+      "orig_n": 73
+    },
+    {
+      "n": 74,
+      "q": "Những hoạt động nào sau đây của Nguyễn Ái Quốc chứng tỏ từ một người yêu nước chân chính Người đã trở thành người cộng sản?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Bỏ phiếu tán thành gia nhập Quốc tế cộng sản và tham gia sáng lập Đảng cộng sản Pháp"
+        },
+        {
+          "key": "B",
+          "text": "Tham gia Đảng xã hội của Pháp"
+        },
+        {
+          "key": "C",
+          "text": "Gửi yêu sách đến hội nghị Vecxây, thành lập “Hội liên hiệp thuộc địa”"
+        },
+        {
+          "key": "D",
+          "text": "Nhận ra những vấn đề quan trong trong bản “Sơ thảo Lần thứ nhất những Luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Tại Đại hội Đảng Xã hội Pháp ở Tua (12/1920), Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập Quốc tế Cộng sản và tham gia sáng lập Đảng Cộng sản Pháp. Sự kiện này đánh dấu bước chuyển từ người yêu nước thành người cộng sản.",
+        "w": {
+          "B": "Năm 1919 Người tham gia Đảng Xã hội Pháp khi vẫn là một người yêu nước, chưa phải người cộng sản.",
+          "C": "Gửi yêu sách đến Hội nghị Vécxây (1919) là hoạt động yêu nước; Hội Liên hiệp thuộc địa (1921) lập ra sau khi Người đã là đảng viên cộng sản.",
+          "D": "Đọc Luận cương của Lênin (7/1920) giúp Người tìm ra con đường cứu nước, nhưng hành động tổ chức để trở thành người cộng sản diễn ra ở Đại hội Tua."
+        }
+      },
+      "orig_n": 74
+    },
+    {
+      "n": 75,
+      "q": "Đâu là nguyên nhân cơ bản nhất quyết định sự bùng nổ của phong trào cách mạng 1930 - 1931?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đảng Cộng sản Việt Nam ra đời kịp thời lãnh đạo phong trào đấu tranh"
+        },
+        {
+          "key": "B",
+          "text": "Địa chủ phong kiến tay sai tăng cường bóc lột nhân dân Việt Nam"
+        },
+        {
+          "key": "C",
+          "text": "Thực dân Pháp tiến hành khủng bố trắng sau khởi nghĩa Yên Bái"
+        },
+        {
+          "key": "D",
+          "text": "Ảnh hưởng cuộc khủng hoảng kinh tế 1929-1933 làm đời sống nhân dân cơ cực"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Khủng hoảng kinh tế 1929 - 1933 và chính sách khủng bố trắng là những nguyên nhân thúc đẩy. Nhân tố cơ bản, quyết định làm bùng nổ phong trào 1930 - 1931 là Đảng Cộng sản Việt Nam ra đời và kịp thời lãnh đạo. Đảng đã tập hợp, hướng phong trào đấu tranh của công nông theo một đường lối đúng đắn.",
+        "w": {
+          "B": "Sự bóc lột của địa chủ là nguyên nhân sâu xa, kéo dài, không phải nhân tố quyết định sự bùng nổ năm 1930.",
+          "C": "Khủng bố trắng sau khởi nghĩa Yên Bái là nguyên nhân trực tiếp làm mâu thuẫn gay gắt hơn, không phải nguyên nhân cơ bản nhất.",
+          "D": "Khủng hoảng kinh tế làm đời sống cơ cực là điều kiện khách quan, không quyết định việc phong trào bùng nổ có tổ chức."
+        }
+      },
+      "orig_n": 75
+    },
+    {
+      "n": 76,
+      "q": "Hội nghị nào của BCH TƯ Đảng Khóa XI, đưa ra kết luận tiếp tục tăng cường sự lãnh đạo của Đảng đối với công tác phòng, chống tham nhũng, lãng phí?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Nghị quyết số 12-NQ/TW, ngày 16/01/2012, Hội nghị Trung ương 4 (khóa XI)"
+        },
+        {
+          "key": "B",
+          "text": "Nghị quyết số 20-NQ/TW BCH (10-2012), Hội nghị Trung ương 6 (khóa XI)"
+        },
+        {
+          "key": "C",
+          "text": "Nghị quyết số 29-NQ/TW, ngày 4/11/2013, Hội nghị Trung ương 8 (khóa XI)"
+        },
+        {
+          "key": "D",
+          "text": "Nghị quyết số 25-NQ/TW, ngày 03/6/2013, Hội nghị Trung ương 7 (khóa XI)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Nghị quyết 12-NQ/TW (16/1/2012) của Hội nghị Trung ương 4 khóa XI bàn về \"Một số vấn đề cấp bách về xây dựng Đảng hiện nay\". Một trọng tâm của Nghị quyết là ngăn chặn suy thoái tư tưởng chính trị, đạo đức, lối sống và đẩy mạnh phòng, chống tham nhũng, lãng phí. Đây là phương án phù hợp nhất trong các lựa chọn. (Kết luận chuyên đề về tiếp tục phòng, chống tham nhũng, lãng phí được ban hành sau đó tại Hội nghị Trung ương 5 khóa XI, không có trong các phương án.)",
+        "w": {
+          "B": "Nghị quyết 20 (Trung ương 6 khóa XI) bàn về phát triển khoa học và công nghệ.",
+          "C": "Nghị quyết 29 (Trung ương 8 khóa XI) bàn về đổi mới căn bản, toàn diện giáo dục và đào tạo.",
+          "D": "Nghị quyết 25 (Trung ương 7 khóa XI) bàn về công tác dân vận."
+        },
+        "d": "Cần giáo viên xác minh lại: Bản thân giải thích (x.e) tự nhận đáp án A chỉ là \"phương án phù hợp nhất\" trong 4 lựa chọn, không phải văn kiện đúng nội dung câu hỏi: x.e viết rõ \"Kết luận chuyên đề về tiếp tục phòng, chống tham nhũng, lãng phí được ban hành sau đó tại Hội nghị Trung ương 5 khóa XI, không có trong các phương án\". Như vậy không có đáp án nào trong 4 lựa chọn thực sự là văn kiện được hỏi (\"kết luận tiếp tục tăng cường... phòng, chống tham nhũng, lãng phí\"). Căn cứ: Giáo trình (chương 3) chỉ đề cập Nghị quyết số 12-NQ/TW (16/1/2012, Hội nghị Trung ương 4 khóa XI) \"Về một số vấn đề cấp bách xây dựng Đảng hiện nay\", trong đó có nội dung đấu tranh ngăn chặn suy thoái và tệ nạn tham nhũng, tiêu cực (tr. ~147-148) — không phải một văn kiện có tên gọi riêng về \"tiếp tục phòng, chống tham nhũng, lãng phí\". Giáo trình không đề cập Kết luận chuyên đề của Hội nghị Trung ương 5 khóa XI mà bản giải thích câu hỏi nhắc tới, nên không đủ cơ sở xác nhận đáp án đúng trong 4 lựa chọn đã cho."
+      },
+      "orig_n": 76
+    },
+    {
+      "n": 77,
+      "q": "Nhận định nào sau đây phản ánh đầy đủ ý nghĩa quan trọng của cách mạng Tháng Tám năm 1945 đối với cách mạng thế giới?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cách mạng giải phóng dân tộc lần đầu tiên giành thắng lợi ở một nước thuộc địa, đã đột phá một khâu quan trọng trong hệ thống thuộc địa của chủ nghĩa đế quốc, mở đầu thời kỳ suy sụp và tan rã của chủ nghĩa thực dân mới"
+        },
+        {
+          "key": "B",
+          "text": "Cách mạng vô sản lần đầu tiên giành thắng lợi ở một nước thuộc địa, đã đột phá một khâu quan trọng trong hệ thống thuộc địa của chủ nghĩa đế quốc, mở đầu thời kỳ suy sụp và tan rã của chủ nghĩa thực dân cũ"
+        },
+        {
+          "key": "C",
+          "text": "Cách mạng giải phóng dân tộc lần đầu tiên giành thắng lợi ở một nước thuộc địa, đã đột phá một khâu quan trọng trong hệ thống thuộc địa của chủ nghĩa đế quốc, mở đầu thời kỳ suy sụp và tan rã của chủ nghĩa thực dân cũ"
+        },
+        {
+          "key": "D",
+          "text": "Cách mạng giải phóng dân tộc lần đầu tiên giành thắng lợi ở một nước nhỏ bé, đã phá tan xiềng xích của chủ nghĩa đế quốc, mở đầu thời kỳ suy sụp và tan rã của chủ nghĩa thực dân mới"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Cách mạng Tháng Tám là cuộc cách mạng giải phóng dân tộc đầu tiên do một đảng cộng sản lãnh đạo giành thắng lợi ở một nước thuộc địa. Cuộc cách mạng đột phá một khâu quan trọng trong hệ thống thuộc địa của chủ nghĩa đế quốc, mở đầu thời kỳ suy sụp và tan rã của chủ nghĩa thực dân cũ.",
+        "w": {
+          "A": "Sai ở cụm \"thực dân mới\": năm 1945 hệ thống bắt đầu tan rã là chủ nghĩa thực dân cũ.",
+          "B": "Sai ở cụm \"cách mạng vô sản\": tính chất của Cách mạng Tháng Tám là giải phóng dân tộc.",
+          "D": "Sai ở cụm \"nước nhỏ bé\" và \"thực dân mới\": ý nghĩa nằm ở chỗ đây là nước thuộc địa và chủ nghĩa thực dân cũ bắt đầu tan rã."
+        }
+      },
+      "orig_n": 77
+    },
+    {
+      "n": 78,
+      "q": "Tháng 1-1961 và tháng 2-1962, các Hội nghị của Bộ Chính trị đã xác định phương châm tiến công nào sau đây khi đối phó với “chiến lược chiến tranh đặc biệt” của Mỹ?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Tiến công địch tập trung vào vùng đô thị"
+        },
+        {
+          "key": "B",
+          "text": "Tiến công địch trên cả ba vùng chiến lược"
+        },
+        {
+          "key": "C",
+          "text": "Tiến công địch vào những nơi địch sơ hở, suy yếu"
+        },
+        {
+          "key": "D",
+          "text": "Tiến công địch chủ yếu ở các vùng nông thôn, miền núi"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Các Hội nghị Bộ Chính trị (1/1961, 2/1962) chủ trương tiến công địch trên cả ba vùng chiến lược: rừng núi, nông thôn đồng bằng và đô thị. Mỗi vùng có hình thức đấu tranh phù hợp, bằng ba mũi giáp công: quân sự, chính trị, binh vận.",
+        "w": {
+          "A": "Chỉ tập trung vào đô thị là sai, vì đô thị chỉ là một trong ba vùng.",
+          "C": "\"Đánh vào nơi sơ hở\" là nguyên tắc tác chiến chung, không phải phương châm Bộ Chính trị đề ra lúc đó.",
+          "D": "Phương án này bỏ sót vùng đô thị, trong khi phương châm là tiến công trên cả ba vùng."
+        }
+      },
+      "orig_n": 78
+    },
+    {
+      "n": 79,
+      "q": "Sau Cách mạng tháng Tám năm 1945, để giải quyết nạn đói trước mắt, Chủ tịch Hồ Chí Minh và Đảng, Chính phủ đã có biện pháp gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Kêu gọi sự cứu trợ của thế giới"
+        },
+        {
+          "key": "B",
+          "text": "Tịch thu gạo của người giàu chia cho người nghèo"
+        },
+        {
+          "key": "C",
+          "text": "Cấm dùng gạo, ngô để nấu rượu"
+        },
+        {
+          "key": "D",
+          "text": "Nhường cơm sẻ áo, kêu gọi lập hũ gạo cứu đói"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Để cứu đói trước mắt, Chủ tịch Hồ Chí Minh kêu gọi đồng bào \"nhường cơm sẻ áo\", lập \"hũ gạo cứu đói\", tổ chức \"Ngày đồng tâm\" (mỗi tuần nhịn ăn một bữa để cứu dân nghèo). Đây là biện pháp tiêu biểu, phát huy tinh thần tương thân tương ái của toàn dân. Về lâu dài, Đảng phát động tăng gia sản xuất.",
+        "w": {
+          "A": "Ta chủ yếu dựa vào sức mình, vì lúc đó chưa có nước nào công nhận và viện trợ.",
+          "B": "Chính quyền không tịch thu gạo của người giàu, mà vận động sự tự nguyện chia sẻ và nghiêm trị đầu cơ.",
+          "C": "Cấm dùng lương thực nấu rượu có được thực hiện, nhưng chỉ là biện pháp hỗ trợ; biện pháp tiêu biểu, chủ yếu là vận động nhường cơm sẻ áo."
+        }
+      },
+      "orig_n": 79
+    },
+    {
+      "n": 80,
+      "q": "Đại hội nào của Đảng khởi xướng công cuộc đổi mới toàn diện đất nước?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (1986)"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng (1991)"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng (2001)"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (1996)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Đại hội VI (12/1986) đã nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật, và khởi xướng đường lối đổi mới toàn diện đất nước, trước hết là đổi mới tư duy kinh tế. Đây là bước ngoặt của sự nghiệp xây dựng CNXH ở nước ta.",
+        "w": {
+          "B": "Đại hội VII (1991) tiếp tục, phát triển đường lối đổi mới và thông qua Cương lĩnh.",
+          "C": "Đại hội IX (2001) diễn ra khi đổi mới đã được 15 năm.",
+          "D": "Đại hội VIII (1996) đánh dấu bước chuyển sang đẩy mạnh CNH, HĐH, không phải khởi xướng đổi mới."
+        }
+      },
+      "orig_n": 80
+    },
+    {
+      "n": 81,
+      "q": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng đưa ra mục tiêu đối ngoại: “Việt Nam là bạn, đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế…”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ XII (2016) của Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ XI (2011) của Đảng"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX (2001) của Đảng"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ X (2006) của Đảng"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Đại hội XI (2011) xác định: \"Việt Nam là bạn, đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế\". So với Đại hội X, điểm mới là cụm \"thành viên có trách nhiệm\".",
+        "w": {
+          "A": "Đại hội XII (2016) kế thừa cách nói của Đại hội XI, không phải nơi đầu tiên nêu ra.",
+          "C": "Đại hội IX (2001) nêu \"Việt Nam sẵn sàng là bạn, là đối tác tin cậy\".",
+          "D": "Đại hội X (2006) nêu \"là bạn, là đối tác tin cậy\", chưa có \"thành viên có trách nhiệm\"."
+        }
+      },
+      "orig_n": 82
+    },
+    {
+      "n": 82,
+      "q": "Các tổ chức nào dưới đây đã tham dự Hội nghị hợp nhất các tổ chức cộng sản do Nguyễn Ái Quốc chủ trì năm 1930?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đông Dương cộng sản Đảng và An Nam cộng sản Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Đảng cộng sản Đông dương và An Nam cộng sản Đảng"
+        },
+        {
+          "key": "C",
+          "text": "Đông Dương cộng sản liên đoàn và An Nam cộng sản Đảng"
+        },
+        {
+          "key": "D",
+          "text": "Đông Dương cộng sản Đảng và An Nam cộng sản Đảng và Đông Dương cộng sản liên đoàn"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Hội nghị hợp nhất diễn ra từ ngày 6/1/1930 tại Cửu Long (Hương Cảng, Trung Quốc), có đại biểu của Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng tham dự. Đông Dương Cộng sản Liên đoàn không kịp cử đại biểu, đến ngày 24/2/1930 mới được chấp nhận gia nhập Đảng.",
+        "w": {
+          "B": "Tên \"Đảng Cộng sản Đông Dương\" chỉ có từ tháng 10/1930, nên không thể là tổ chức dự hội nghị.",
+          "C": "Đông Dương Cộng sản Liên đoàn không dự hội nghị, đồng thời phương án bỏ sót Đông Dương Cộng sản Đảng.",
+          "D": "Đông Dương Cộng sản Liên đoàn không có mặt tại hội nghị mà gia nhập sau."
+        }
+      },
+      "orig_n": 83
+    },
+    {
+      "n": 83,
+      "q": "Để giữ vững thành quả cách mạng 1945, Đảng xác định thực hiện hai nhiệm vụ chiến lược gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Củng cố, bảo vệ chính quyền cách mạng và ra sức xây dựng chế độ mới"
+        },
+        {
+          "key": "B",
+          "text": "Thực hiện nền giáo dục mới và giải quyết nạn đói"
+        },
+        {
+          "key": "C",
+          "text": "Thành lập chính phủ chính thức và thông qua Hiến pháp mới"
+        },
+        {
+          "key": "D",
+          "text": "Quyết tâm kháng chiến chống Pháp xâm lược và trừng trị bọn nội phản"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Sau Cách mạng Tháng Tám, Đảng xác định hai nhiệm vụ chiến lược là củng cố, bảo vệ chính quyền cách mạng và ra sức xây dựng chế độ mới. Hai nhiệm vụ này được thể hiện qua Chỉ thị \"Kháng chiến kiến quốc\" (25/11/1945), với tinh thần \"vừa kháng chiến, vừa kiến quốc\".",
+        "w": {
+          "B": "Giáo dục mới và cứu đói là những biện pháp cụ thể, không phải nhiệm vụ chiến lược.",
+          "C": "Lập Chính phủ chính thức và thông qua Hiến pháp là kết quả của việc xây dựng chế độ mới, không phải hai nhiệm vụ chiến lược.",
+          "D": "Kháng chiến chống Pháp và trừng trị nội phản là nhiệm vụ cụ thể, cấp bách, nằm trong nhiệm vụ bảo vệ chính quyền."
+        }
+      },
+      "orig_n": 84
+    },
+    {
+      "n": 84,
+      "q": "Cao trào đánh Mỹ, diệt Ngụy ở miền Nam đã phát triển mạnh mẽ sau chiến thắng quân sự nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chiến thắng Vạn Tường (1965)"
+        },
+        {
+          "key": "B",
+          "text": "Chiến thắng Buôn Mê Thuột (1975)"
+        },
+        {
+          "key": "C",
+          "text": "Chiến thắng Phước Long (1975)"
+        },
+        {
+          "key": "D",
+          "text": "Chiến thắng Ấp Bắc (1963)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "Chiến thắng Vạn Tường (Quảng Ngãi, 8/1965) là trận thắng lớn đầu tiên trước quân viễn chinh Mỹ. Trận đánh chứng minh quân dân miền Nam có thể đánh thắng Mỹ trong chiến tranh cục bộ, từ đó mở ra cao trào \"tìm Mỹ mà đánh, lùng ngụy mà diệt\".",
+        "w": {
+          "B": "Buôn Ma Thuột (3/1975) mở màn giai đoạn kết thúc chiến tranh, khi quân Mỹ đã rút.",
+          "C": "Phước Long (1/1975) là trận thăm dò khả năng can thiệp trở lại của Mỹ.",
+          "D": "Ấp Bắc (1/1963) mở ra phong trào thi đua \"Ấp Bắc, giết giặc lập công\" trong chiến tranh đặc biệt, khi quân viễn chinh Mỹ chưa vào."
+        }
+      },
+      "orig_n": 85
+    },
+    {
+      "n": 85,
+      "q": "Tại Đại hội lần thứ XIII (2021), Đảng xác định mục tiêu phấn đấu của Việt Nam, đến năm 2045, kỷ niệm 100 năm thành lập nước Việt Nam Dân chủ Cộng hòa, nay là nước Cộng hòa xã hội chủ nghĩa Việt Nam là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao"
+        },
+        {
+          "key": "B",
+          "text": "Là nước đang phát triển, có thu nhập cao"
+        },
+        {
+          "key": "C",
+          "text": "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp"
+        },
+        {
+          "key": "D",
+          "text": "Trở thành nước phát triển, thu nhập cao"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Theo Đại hội XIII (2021), đến năm 2045, kỷ niệm 100 năm thành lập nước, Việt Nam phấn đấu trở thành nước phát triển, thu nhập cao. Đây là mốc xa nhất trong ba mốc 2025, 2030, 2045.",
+        "w": {
+          "A": "Đây là mục tiêu đến năm 2030.",
+          "B": "Văn kiện không có mục tiêu \"nước đang phát triển, có thu nhập cao\".",
+          "C": "Đây là mục tiêu đến năm 2025."
+        }
+      },
+      "orig_n": 86
+    },
+    {
+      "n": 86,
+      "q": "Đảng chủ trương bắt đầu tiến hành công nghiệp hóa, hiện đại hóa đất nước trong nhiệm kỳ Đại hội nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (1986)"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (1996)"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng (2001)"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng (1991)"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Đại hội VIII (6/1996) nhận định đất nước đã ra khỏi khủng hoảng và quyết định chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa. Đại hội đặt mục tiêu đến năm 2020 cơ bản trở thành nước công nghiệp. (Khái niệm CNH, HĐH đã được nêu từ Hội nghị giữa nhiệm kỳ khóa VII năm 1994.)",
+        "w": {
+          "A": "Đại hội VI (1986) tập trung khởi xướng đổi mới, thực hiện ba chương trình kinh tế lớn.",
+          "C": "Đến Đại hội IX (2001), CNH, HĐH đã được tiến hành từ nhiệm kỳ trước.",
+          "D": "Đại hội VII (1991) đặt mục tiêu ổn định, vượt qua khủng hoảng, chưa chuyển sang thời kỳ đẩy mạnh CNH, HĐH."
+        }
+      },
+      "orig_n": 87
+    },
+    {
+      "n": 87,
+      "q": "20h 03 phút ngày 19/12/1946, những loạt đại bác đầu tiên bắn vào thành Hà Nội, báo hiệu cuộc kháng chiến toàn quốc bắt đầu. Đó là địa điểm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Làng Vạn Phúc"
+        },
+        {
+          "key": "B",
+          "text": "Chợ Đồng Xuân"
+        },
+        {
+          "key": "C",
+          "text": "Ô Cầu Dền"
+        },
+        {
+          "key": "D",
+          "text": "Pháo Đài Láng"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Đúng 20 giờ 03 phút ngày 19/12/1946, pháo từ Pháo đài Láng bắn vào thành Hà Nội, phát lệnh mở đầu cuộc kháng chiến toàn quốc. Cùng lúc đó, điện ở Thủ đô tắt và các lực lượng đồng loạt nổ súng.",
+        "w": {
+          "A": "Làng Vạn Phúc (Hà Đông) là nơi Chủ tịch Hồ Chí Minh viết Lời kêu gọi toàn quốc kháng chiến, không phải nơi nổ phát pháo đầu tiên.",
+          "B": "Chợ Đồng Xuân là chiến trường giao tranh ác liệt của Liên khu I, không phải nơi phát lệnh.",
+          "C": "Ô Cầu Dền không phải nơi bắn loạt đại bác hiệu lệnh."
+        }
+      },
+      "orig_n": 88
+    },
+    {
+      "n": 88,
+      "q": "Hình thức đấu tranh chủ yếu trong phong trào vận động dân chủ giai đoạn 1936-1939 là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Vũ trang"
+        },
+        {
+          "key": "B",
+          "text": "Quân sự, chính trị và ngoại giao"
+        },
+        {
+          "key": "C",
+          "text": "Chính trị"
+        },
+        {
+          "key": "D",
+          "text": "Quân sự và chính trị"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Thời kỳ 1936 - 1939, Đảng chủ trương đấu tranh đòi tự do, dân chủ, cơm áo, hòa bình, với hình thức chủ yếu là đấu tranh chính trị công khai, hợp pháp và nửa hợp pháp. Tiêu biểu là phong trào Đông Dương đại hội và các cuộc mít tinh, báo chí công khai.",
+        "w": {
+          "A": "Đấu tranh vũ trang không được sử dụng trong thời kỳ này.",
+          "B": "Kết hợp quân sự, chính trị, ngoại giao là đặc điểm thời kỳ kháng chiến.",
+          "D": "Thời kỳ này không có đấu tranh quân sự."
+        }
+      },
+      "orig_n": 89
+    },
+    {
+      "n": 89,
+      "q": "Tổ chức nào dưới đây được xem là tiền thân của Đảng cộng sản Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Việt Nam quốc dân Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Tân Việt cách mạng đảng"
+        },
+        {
+          "key": "C",
+          "text": "Tâm tâm xã"
+        },
+        {
+          "key": "D",
+          "text": "“Hội Việt Nam cách mạng thanh niên”"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Hội Việt Nam Cách mạng Thanh niên (6/1925) do Nguyễn Ái Quốc sáng lập, với hạt nhân là Cộng sản đoàn. Hội đào tạo cán bộ, truyền bá chủ nghĩa Mác - Lênin và là tổ chức tiền thân trực tiếp của Đảng Cộng sản Việt Nam.",
+        "w": {
+          "A": "Việt Nam Quốc dân đảng (1927) là đảng theo khuynh hướng dân chủ tư sản, thất bại sau khởi nghĩa Yên Bái (1930).",
+          "B": "Tân Việt Cách mạng đảng là tổ chức yêu nước, sau phân hóa thành Đông Dương Cộng sản Liên đoàn, không phải tiền thân trực tiếp của Đảng.",
+          "C": "Tâm tâm xã (1923) là tổ chức yêu nước của thanh niên ở Quảng Châu, sau trở thành cơ sở cho Hội Thanh niên."
+        }
+      },
+      "orig_n": 90
+    },
+    {
+      "n": 90,
+      "q": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng xác định vai trò của kinh tế tư nhân “là một trong những động lực của nền kinh tế”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội đại biểu toàn quốc lần thứ XI (2011) của Đảng"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội đại biểu toàn quốc lần thứ X (2006) của Đảng"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội đại biểu toàn quốc lần thứ XII (2016) của Đảng"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội đại biểu toàn quốc lần thứ IX (2001) của Đảng"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Đại hội X (2006) khẳng định kinh tế tư nhân có vai trò quan trọng, \"là một trong những động lực của nền kinh tế\". Đây là bước phát triển so với Đại hội IX, khi kinh tế tư nhân mới được coi là bộ phận cấu thành quan trọng.",
+        "w": {
+          "A": "Đại hội XI (2011) tiếp tục cách nhìn này, không phải nơi đầu tiên nêu.",
+          "C": "Đại hội XII (2016) nâng lên thành \"một động lực quan trọng\".",
+          "D": "Đại hội IX (2001), qua Hội nghị Trung ương 5 khóa IX, coi kinh tế tư nhân là bộ phận cấu thành quan trọng của nền kinh tế quốc dân."
+        }
+      },
+      "orig_n": 91
+    },
+    {
+      "n": 91,
+      "q": "Giai đoạn 1961-1965, Đảng đã lãnh đạo nhân dân đánh bại chiến lược chiến tranh nào của đế quốc Mỹ?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Việt Nam hóa chiến tranh"
+        },
+        {
+          "key": "B",
+          "text": "Chiến lược chiến tranh đặc biệt"
+        },
+        {
+          "key": "C",
+          "text": "Chiến tranh đơn phương"
+        },
+        {
+          "key": "D",
+          "text": "Chiến lược chiến tranh cục bộ"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Giai đoạn 1961 - 1965, Mỹ tiến hành chiến lược \"chiến tranh đặc biệt\": dùng quân đội Sài Gòn là chủ yếu, do cố vấn Mỹ chỉ huy, xương sống là \"ấp chiến lược\". Với các thắng lợi như Ấp Bắc, Bình Giã, Ba Gia, Đồng Xoài, quân dân miền Nam đã làm phá sản chiến lược này.",
+        "w": {
+          "A": "\"Việt Nam hóa chiến tranh\" diễn ra giai đoạn 1969 - 1973.",
+          "C": "\"Chiến tranh đơn phương\" là thủ đoạn ở miền Nam giai đoạn 1954 - 1960.",
+          "D": "\"Chiến tranh cục bộ\" diễn ra giai đoạn 1965 - 1968."
+        }
+      },
+      "orig_n": 92
+    },
+    {
+      "n": 92,
+      "q": "Tìm đáp án đúng nhất về một trong tám đặc trưng của CNXH được thể hiện trong Cương lĩnh năm 2011 của Đảng?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Con người được giải phóng khỏi áp bức, bóc lột, bất công, làm theo năng lực, hưởng theo lao động, có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện cá nhân"
+        },
+        {
+          "key": "B",
+          "text": "Con người có cuộc sống ấm no, tự do, hạnh phúc, được phát triển theo khả năng và nhu cầu của mình"
+        },
+        {
+          "key": "C",
+          "text": "Con người được giải phóng khỏi áp bức, bóc lột, bất công, làm theo năng lực, hưởng theo nhu cầu, có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện cá nhân"
+        },
+        {
+          "key": "D",
+          "text": "Con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "Cương lĩnh 2011 nêu 8 đặc trưng của xã hội XHCN, trong đó có đặc trưng \"con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện\". Cách diễn đạt này ngắn gọn hơn Cương lĩnh 1991.",
+        "w": {
+          "A": "Đây là cách diễn đạt của Cương lĩnh 1991 (\"được giải phóng khỏi áp bức... làm theo năng lực, hưởng theo lao động\").",
+          "B": "\"Phát triển theo khả năng và nhu cầu\" không phải văn bản của Cương lĩnh.",
+          "C": "\"Hưởng theo nhu cầu\" là nguyên tắc của giai đoạn cao (chủ nghĩa cộng sản), không thuộc đặc trưng nào trong Cương lĩnh."
+        }
+      },
+      "orig_n": 93
+    },
+    {
+      "n": 93,
+      "q": "Văn kiện nào của Đảng nhấn mạnh “Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chính cương vắn tắt, Sách lược vắn tắt (2/1930)"
+        },
+        {
+          "key": "B",
+          "text": "Luận cương chính trị (10/1930)"
+        },
+        {
+          "key": "C",
+          "text": "Đường Cách mệnh (1927)"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ thị thành lập Hội phản đế Đồng minh (11/1930)"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "Luận cương chính trị (10/1930) của Trần Phú nhấn mạnh \"vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền\". Câu này phản ánh việc Luận cương đặt nặng nhiệm vụ cách mạng ruộng đất và đấu tranh giai cấp.",
+        "w": {
+          "A": "Chính cương vắn tắt, Sách lược vắn tắt (2/1930) đặt nhiệm vụ chống đế quốc, giành độc lập dân tộc lên hàng đầu.",
+          "C": "\"Đường Kách mệnh\" (1927) là tác phẩm lý luận của Nguyễn Ái Quốc, chưa phải văn kiện của Đảng.",
+          "D": "Chỉ thị thành lập Hội Phản đế Đồng minh (11/1930) lại nhấn mạnh việc tập hợp lực lượng dân tộc rộng rãi."
+        }
+      },
+      "orig_n": 94
+    },
+    {
+      "n": 94,
+      "q": "Giai đoạn 1965-1968, Đảng đã lãnh đạo nhân dân đánh bại chiến lược chiến tranh nào của đế quốc Mỹ?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chiến tranh đơn phương"
+        },
+        {
+          "key": "B",
+          "text": "Chiến lược chiến tranh đặc biệt"
+        },
+        {
+          "key": "C",
+          "text": "Chiến lược chiến tranh cục bộ"
+        },
+        {
+          "key": "D",
+          "text": "Việt Nam hóa chiến tranh"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "Giai đoạn 1965 - 1968, Mỹ tiến hành chiến lược \"chiến tranh cục bộ\", đưa quân viễn chinh Mỹ và chư hầu trực tiếp tham chiến. Qua chiến thắng Vạn Tường, hai mùa khô 1965 - 1966 và 1966 - 1967, rồi cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968, ta đã đánh bại chiến lược này.",
+        "w": {
+          "A": "\"Chiến tranh đơn phương\" thuộc giai đoạn 1954 - 1960.",
+          "B": "\"Chiến tranh đặc biệt\" thuộc giai đoạn 1961 - 1965.",
+          "D": "\"Việt Nam hóa chiến tranh\" thuộc giai đoạn 1969 - 1973."
+        }
+      },
+      "orig_n": 95
+    }
+  ]
+}
