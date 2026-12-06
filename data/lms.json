@@ -65,7 +65,8 @@
           "A": "Bạo lực cách mạng là phương pháp chung, quá khái quát, không phải hình thức đấu tranh được Hội nghị 8 nêu cụ thể.",
           "B": "Kết hợp quân sự, chính trị, ngoại giao là phương châm của các cuộc kháng chiến về sau, không phải chủ trương năm 1941.",
           "C": "Kết hợp đấu tranh vũ trang với chính trị là cách nói chung, chưa phản ánh đúng hình thức được xác định là khởi nghĩa vũ trang giành chính quyền."
-        }
+        },
+        "d": "Câu có thể gây tranh cãi: D 'Khởi nghĩa vũ trang' là đáp án chọn; A (bạo lực cách mạng) và C (vũ trang kết hợp chính trị) cũng liên quan, tùy cách hiểu 'hình thức đấu tranh'."
       },
       "orig_n": 2
     },
@@ -139,7 +140,7 @@
       "o": [
         {
           "key": "A",
-          "text": "Uu tiên phát triển công nghiệp nhẹ và nông nghiệp, chỉ tập trung một số ngành công nghiệp nặng"
+          "text": "Ưu tiên phát triển công nghiệp nhẹ và nông nghiệp, chỉ tập trung một số ngành công nghiệp nặng"
         },
         {
           "key": "B",
@@ -375,7 +376,7 @@
         },
         {
           "key": "D",
-          "text": "Tạp chí thư tín quôc tế"
+          "text": "Tạp chí thư tín quốc tế"
         }
       ],
       "a": "A",
@@ -417,7 +418,8 @@
           "A": "Công nhân trở thành giai cấp lãnh đạo khi có Đảng tiên phong, không phải nhờ riêng phong trào vô sản hóa.",
           "C": "Phong trào góp phần làm giai cấp công nhân trưởng thành, nhưng vai trò trực tiếp của nó là truyền bá lý luận.",
           "D": "Phong trào công nhân chuyển hẳn từ tự phát sang tự giác gắn với sự ra đời của Đảng năm 1930; vô sản hóa chỉ là bước thúc đẩy."
-        }
+        },
+        "d": "Câu có thể gây tranh cãi: B, C, D đều có thể bảo vệ như 'vai trò' của vô sản hóa (truyền bá lý luận / trưởng thành của giai cấp công nhân / chuyển từ tự phát sang tự giác); không có câu then chốt trong giáo trình."
       },
       "orig_n": 15
     },
@@ -512,8 +514,9 @@
         "w": {
           "B": "Năm 2009 Việt Nam đã là thành viên WTO được hơn hai năm.",
           "D": "Năm 2008 Việt Nam đã là thành viên WTO.",
-          "C": "Trước đây đề đánh dấu đây là đáp án đúng, nhưng đã xác minh lại theo giáo trình: đáp án này sai."
-        }
+          "C": "Đáp án này không đúng."
+        },
+        "d": "Câu có thể gây tranh cãi: x.w.C còn sót ghi chú biên tập ('Trước đây đề đánh dấu đây là đáp án đúng...'); x.e cũng giải thích dài dòng về A/C. Đề mơ hồ giữa 2006 (kết nạp) và 2007 (chính thức); giữ A=2007."
       },
       "orig_n": 18
     },
@@ -737,7 +740,8 @@
           "A": "\"Trước mùa mưa năm 1975\" là chỉ đạo sau thắng lợi Tây Nguyên, khi Bộ Chính trị quyết định giải phóng Sài Gòn trước mùa mưa.",
           "B": "Phương án giải phóng ngay trong năm 1975 do đợt 2 bổ sung, không phải nội dung của đợt 1.",
           "C": "Không có kế hoạch chỉ gói gọn trong năm 1976."
-        }
+        },
+        "d": "Câu có thể gây tranh cãi: C 'Kế hoạch hoàn thành trong năm 1976' tương thích một phần với kế hoạch hai năm 1975-1976 (D); chọn D theo nguyên văn."
       },
       "orig_n": 27
     },
@@ -993,7 +997,8 @@
           "A": "Công nhân chưa phải thành phần chủ yếu trong giai đoạn đầu của Hội.",
           "C": "Công nhân, nông dân chỉ tham gia nhiều hơn từ phong trào vô sản hóa (1928 - 1929).",
           "D": "Viên chức không phải thành phần chủ yếu được văn kiện nêu."
-        }
+        },
+        "d": "Câu có thể gây tranh cãi: B (học sinh, sinh viên, trí thức yêu nước) và D (học sinh, sinh viên, viên chức, trí thức) chồng lấn: D là B cộng thêm 'viên chức'; giáo trình chỉ nói 'giác ngộ thanh niên yêu nước', không liệt kê thành phần."
       },
       "orig_n": 39
     },
@@ -1121,7 +1126,8 @@
           "B": "Kinh tế thị trường định hướng XHCN là khái niệm của thời kỳ đổi mới, từ cuối thập niên 1980 và đầu thập niên 1990.",
           "C": "Xây dựng nền kinh tế vững chắc là mục tiêu lâu dài, không phải nhu cầu cấp bách trước mắt.",
           "D": "Bảo đảm định hướng XHCN là yêu cầu chung, không phải mục tiêu cấp bách gắn trực tiếp với đời sống nhân dân."
-        }
+        },
+        "d": "Câu có thể gây tranh cãi: Đề thiếu bối cảnh: 'mục tiêu cơ bản và cấp bách' là của Kế hoạch 5 năm 1976-1980 (Đại hội IV), không phải của 'cách mạng Việt Nam sau 1975' chung chung; x.e viện dẫn sai ('làm cho sản xuất bung ra', cuối 70-đầu 80). Đáp án A có căn cứ nên g…"
       },
       "orig_n": 46
     },
@@ -1313,7 +1319,8 @@
           "A": "Đặt giải phóng dân tộc lên hàng đầu là tư tưởng của Cương lĩnh đầu tiên (2/1930) và Hội nghị Trung ương 8 (1941), không phải của Luận cương.",
           "B": "Luận cương có nêu cả hai nhiệm vụ nhưng không coi chúng ngang nhau; trọng tâm là giai cấp và ruộng đất.",
           "C": "\"Giải phóng giai cấp vô sản\" không phải cách Luận cương xác định nhiệm vụ trước mắt của cách mạng tư sản dân quyền."
-        }
+        },
+        "d": "Câu có thể gây tranh cãi: Đề 'xác định ưu tiên thực hiện nhiệm vụ nào trước' thực ra là nhận xét hạn chế của Luận cương; D và C đều có thể được hiểu là 'ưu tiên', Luận cương nêu cả đánh đổ đế quốc và phong kiến cùng lúc."
       },
       "orig_n": 55
     },
@@ -1511,7 +1518,7 @@
     },
     {
       "n": 48,
-      "q": "Tháng 5/1945, Hội nghị quân sự Bắc kỳ quyết định thống nhất các lực lượng vũ trang, tên gọi là gì?",
+      "q": "Tháng 4/1945, Hội nghị quân sự Bắc kỳ quyết định thống nhất các lực lượng vũ trang, tên gọi là gì?",
       "o": [
         {
           "key": "A",
@@ -1953,7 +1960,8 @@
           "A": "Ta chủ yếu dựa vào sức mình, vì lúc đó chưa có nước nào công nhận và viện trợ.",
           "B": "Chính quyền không tịch thu gạo của người giàu, mà vận động sự tự nguyện chia sẻ và nghiêm trị đầu cơ.",
           "C": "Cấm dùng lương thực nấu rượu có được thực hiện, nhưng chỉ là biện pháp hỗ trợ; biện pháp tiêu biểu, chủ yếu là vận động nhường cơm sẻ áo."
-        }
+        },
+        "d": "Câu có thể gây tranh cãi: C (cấm dùng gạo, ngô nấu rượu) cũng là biện pháp thực tế của Chính phủ chống đói; D chọn vì tiêu biểu nhưng đề không nói 'tiêu biểu nhất'. Giáo trình nhấn 'tăng gia sản xuất' là biện pháp hàng đầu lâu dài."
       },
       "orig_n": 79
     },

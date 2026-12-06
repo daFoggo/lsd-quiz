@@ -1,0 +1,3351 @@
+{
+  "id": "rv1",
+  "label": "ÔN SAI 1",
+  "title": "Đợt 1: nhóm kiến thức sai nhiều nhất",
+  "description": "101 câu bạn từng làm sai, gom theo nhóm kiến thức; câu có ★ là kiến thức lặp ở nhiều đề gốc nên dễ ra thi.",
+  "source": "Tổng hợp từ kết quả làm bài thực tế",
+  "questions": [
+    {
+      "n": 1,
+      "q": "Ý nghĩa nào sau đây KHÔNG phải của phong trào 1936 - 1939?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chứng minh năng lực lãnh đạo cách mạng của Đảng Cộng sản Đông Dương."
+        },
+        {
+          "key": "B",
+          "text": "Buộc chính quyền thực dân phải thực hiện một số yêu sách về dân sinh, dân chủ."
+        },
+        {
+          "key": "C",
+          "text": "Là cuộc tập dượt đầu tiên chuẩn bị cho Tổng khởi nghĩa tháng Tám sau này"
+        },
+        {
+          "key": "D",
+          "text": "Là cuộc tập dượt thứ hai chuẩn bị cho Tổng khởi nghĩa tháng Tám sau này"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Cuộc tập dượt đầu tiên chuẩn bị cho Tổng khởi nghĩa tháng Tám là phong trào 1930–1931; phong trào 1936–1939 là cuộc tập dượt thứ hai. Vì vậy phương án C không phải ý nghĩa của phong trào 1936–1939.",
+        "w": {
+          "A": "Phong trào 1936–1939 khẳng định năng lực lãnh đạo của Đảng trong việc chuyển hướng hình thức đấu tranh phù hợp, nên là ý nghĩa đúng.",
+          "B": "Phong trào buộc chính quyền thực dân nhượng bộ một số yêu sách dân sinh, dân chủ, nên là ý nghĩa đúng.",
+          "D": "Phong trào 1936–1939 đúng là cuộc tập dượt thứ hai, nên đây là ý nghĩa đúng."
+        }
+      },
+      "orig_n": 152,
+      "src": "c1#95"
+    },
+    {
+      "n": 2,
+      "q": "Được sự chỉ đạo của Quốc tế Cộng sản, ban lãnh đạo của Đảng ở nước ngoài do ai đứng đầu?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Nguyễn Ái Quốc"
+        },
+        {
+          "key": "B",
+          "text": "Nguyễn Văn Cừ"
+        },
+        {
+          "key": "C",
+          "text": "Hà Huy Tập"
+        },
+        {
+          "key": "D",
+          "text": "Lê Hồng Phong"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Ban Chỉ huy ở ngoài thành lập năm 1934 do Lê Hồng Phong đứng đầu, có vai trò quan trọng trong khôi phục hệ thống tổ chức Đảng và chuẩn bị Đại hội I (3/1935).",
+        "w": {
+          "A": "Nguyễn Ái Quốc thời gian này đang ở Liên Xô học tập, nghiên cứu.",
+          "B": "Nguyễn Văn Cừ là Tổng Bí thư thời kỳ 1938–1940.",
+          "C": "Hà Huy Tập tham gia Ban Chỉ huy ở ngoài và trở thành Tổng Bí thư năm 1936, nhưng không phải người đứng đầu khi mới thành lập."
+        }
+      },
+      "orig_n": 154,
+      "src": "c1#97"
+    },
+    {
+      "n": 3,
+      "q": "Nội dung nào dưới đây phản ánh đúng ý nghĩa lịch sử của cuộc vận động dân chủ 1936 - 1939 ở Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Lần đầu tiên hình thành trên thực tế liên minh công - nông"
+        },
+        {
+          "key": "B",
+          "text": "Xây dựng được lực lượng chính trị quần chúng đông đảo cho cách mạng"
+        },
+        {
+          "key": "C",
+          "text": "Là cuộc diễn tập đầu tiên chuẩn bị cho Cách mạng tháng Tám năm 1945"
+        },
+        {
+          "key": "D",
+          "text": "Bước đầu khẳng định năng lực lãnh đạo của Đảng Cộng sản Đông Dương"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Qua phong trào dân chủ 1936–1939, Đảng đã tập hợp, giác ngộ và tổ chức được một đội quân chính trị quần chúng đông đảo, đồng thời xây dựng đội ngũ cán bộ. Đây là ý nghĩa nổi bật, chuẩn bị lực lượng cho Cách mạng tháng Tám.",
+        "w": {
+          "A": "Liên minh công nông hình thành lần đầu trên thực tế trong phong trào 1930–1931.",
+          "C": "Phong trào 1936–1939 là cuộc diễn tập thứ hai; cuộc diễn tập đầu tiên là phong trào 1930–1931.",
+          "D": "Năng lực lãnh đạo của Đảng được khẳng định bước đầu từ phong trào 1930–1931."
+        }
+      },
+      "orig_n": 155,
+      "src": "c1#98"
+    },
+    {
+      "n": 4,
+      "q": "Đến tháng 3/1938, Mặt trận thống nhất nhân dân phản đế Đông Dương được đổi tên thành….",
+      "o": [
+        {
+          "key": "A",
+          "text": "mặt trận dân tộc Đông Dương"
+        },
+        {
+          "key": "B",
+          "text": "mặt trận Phản đế Đông Dương"
+        },
+        {
+          "key": "C",
+          "text": "mặt trận Việt Minh"
+        },
+        {
+          "key": "D",
+          "text": "mặt trận Dân chủ Đông Dương"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Tháng 3/1938, Hội nghị Trung ương quyết định đổi Mặt trận thống nhất nhân dân phản đế Đông Dương thành Mặt trận Dân chủ Đông Dương, phù hợp với mục tiêu đấu tranh dân sinh, dân chủ thời kỳ 1936–1939.",
+        "w": {
+          "A": "Mặt trận dân tộc Đông Dương không phải tên gọi chính thức của mặt trận nào trong thời kỳ này.",
+          "B": "Mặt trận dân tộc thống nhất phản đế Đông Dương được lập theo Hội nghị Trung ương 6 (11/1939).",
+          "C": "Mặt trận Việt Minh thành lập theo Hội nghị Trung ương 8 (5/1941)."
+        }
+      },
+      "orig_n": 159,
+      "src": "c1#102"
+    },
+    {
+      "n": 5,
+      "q": "Hội nghị nào của Ban chấp hành Trung ương Đảng chủ trương tạm gác các khẩu hiệu \"độc lập dân tộc\" và \"cách mạng ruộng đất\"?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hội nghị họp tháng 10-1930"
+        },
+        {
+          "key": "B",
+          "text": "Hội nghị họp tháng 7-1936"
+        },
+        {
+          "key": "C",
+          "text": "Hội nghị họp tháng 11-1939"
+        },
+        {
+          "key": "D",
+          "text": "Hội nghị họp tháng 5-1941"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Hội nghị Ban Chấp hành Trung ương tháng 7/1936 do Lê Hồng Phong chủ trì xác định kẻ thù trước mắt là bọn phản động thuộc địa và tay sai, tạm gác khẩu hiệu độc lập dân tộc và cách mạng ruộng đất, chuyển sang đấu tranh đòi tự do, dân chủ, cơm áo, hòa bình.",
+        "w": {
+          "A": "Hội nghị 10/1930 thông qua Luận cương, đề cao cách mạng ruộng đất chứ không tạm gác.",
+          "C": "Hội nghị 11/1939 đặt lại nhiệm vụ giải phóng dân tộc lên hàng đầu, chỉ tạm gác khẩu hiệu cách mạng ruộng đất.",
+          "D": "Hội nghị 5/1941 nêu cao nhiệm vụ giải phóng dân tộc, không tạm gác khẩu hiệu độc lập."
+        }
+      },
+      "orig_n": 160,
+      "src": "c1#103"
+    },
+    {
+      "n": 6,
+      "q": "Nguyên nhân chủ yếu khiến cho cuộc vận động dân chủ 1936-1939 chấm dứt là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Liên Xô suy yếu do bị chủ nghĩa đế quốc tấn công"
+        },
+        {
+          "key": "B",
+          "text": "Chiến tranh thế giới thứ hai bùng nổ"
+        },
+        {
+          "key": "C",
+          "text": "Bọn phản động thuộc địa phản công phong trào cách mạng"
+        },
+        {
+          "key": "D",
+          "text": "Đảng Cộng sản Đông Dương phải rút vào hoạt động bí mật"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Tháng 9/1939, Chiến tranh thế giới thứ hai bùng nổ; chính phủ Pháp thi hành chính sách thời chiến, cấm các hoạt động dân chủ, đặt Đảng Cộng sản ra ngoài vòng pháp luật. Vì thế cuộc vận động dân chủ 1936–1939 chấm dứt.",
+        "w": {
+          "A": "Liên Xô năm 1939 chưa bị tấn công, chỉ bị Đức tấn công từ tháng 6/1941.",
+          "C": "Bọn phản động thuộc địa phản công là hệ quả của bối cảnh chiến tranh, không phải nguyên nhân chủ yếu.",
+          "D": "Đảng rút vào bí mật là hệ quả của việc Pháp đàn áp khi chiến tranh bùng nổ, không phải nguyên nhân."
+        }
+      },
+      "orig_n": 161,
+      "src": "c1#104"
+    },
+    {
+      "n": 7,
+      "q": "Tác phẩm “Vấn đề dân cày” do ai soạn thảo?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Trường Chinh và Lê Hồng Phong"
+        },
+        {
+          "key": "B",
+          "text": "Võ Nguyên Giáp và Trường Chinh"
+        },
+        {
+          "key": "C",
+          "text": "Nguyễn Văn Cừ và Lê Duẩn"
+        },
+        {
+          "key": "D",
+          "text": "Phạm Văn Đồng và Trần Phú"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Tác phẩm Vấn đề dân cày (1937–1938) do Trường Chinh (bút danh Qua Ninh) và Võ Nguyên Giáp (bút danh Vân Đình) viết, phân tích tình cảnh nông dân và vấn đề ruộng đất, là sách báo công khai tiêu biểu thời kỳ 1936–1939.",
+        "w": {
+          "A": "Lê Hồng Phong không phải tác giả Vấn đề dân cày.",
+          "C": "Nguyễn Văn Cừ viết tác phẩm Tự chỉ trích (1939), không viết Vấn đề dân cày.",
+          "D": "Trần Phú soạn Luận cương chính trị 10/1930 và hy sinh năm 1931, không viết tác phẩm này."
+        }
+      },
+      "orig_n": 162,
+      "src": "c1#105"
+    },
+    {
+      "n": 8,
+      "q": "Mục tiêu cụ thể trước mắt của cao trào cách mạng 1936-1939 là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Độc lập dân tộc"
+        },
+        {
+          "key": "B",
+          "text": "Các quyền dân chủ đơn sơ"
+        },
+        {
+          "key": "C",
+          "text": "Ruộng đất cho dân cày"
+        },
+        {
+          "key": "D",
+          "text": "Giải phóng dân tộc"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Thời kỳ 1936–1939, Đảng xác định mục tiêu trước mắt là đòi các quyền dân chủ đơn sơ, tự do, dân sinh, cơm áo và hòa bình, phù hợp với điều kiện Mặt trận Nhân dân Pháp cầm quyền và nguy cơ phát xít.",
+        "w": {
+          "A": "Độc lập dân tộc là mục tiêu chiến lược, tạm gác trong thời kỳ này.",
+          "C": "Khẩu hiệu ruộng đất cho dân cày cũng được tạm gác trong thời kỳ 1936–1939.",
+          "D": "Giải phóng dân tộc được đặt lên hàng đầu từ năm 1939, không phải mục tiêu trước mắt của thời kỳ 1936–1939."
+        }
+      },
+      "orig_n": 163,
+      "src": "c1#106"
+    },
+    {
+      "n": 9,
+      "q": "Nội dung nào sau đây không phải là mục tiêu của cách mạng trong thời kỳ 1936 - 1939?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chống đế quốc và phong kiến, làm cho nước Việt Nam, độc lập, tư do"
+        },
+        {
+          "key": "B",
+          "text": "Đấu tranh chống chế độ phản động thuộc địa và tay sai"
+        },
+        {
+          "key": "C",
+          "text": "Đấu tranh đòi tự do, dân sinh, dân chủ, cơm áo và hòa bình"
+        },
+        {
+          "key": "D",
+          "text": "Chống phát xít, chống chiến tranh đế quốc"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Thời kỳ 1936–1939, Đảng tạm gác khẩu hiệu đánh đổ đế quốc và phong kiến, giành độc lập để tập trung đòi dân sinh, dân chủ. Vì vậy chống đế quốc và phong kiến làm cho nước Việt Nam độc lập, tự do không phải mục tiêu trực tiếp của thời kỳ này.",
+        "w": {
+          "B": "Đấu tranh chống bọn phản động thuộc địa và tay sai đúng là mục tiêu của thời kỳ 1936–1939.",
+          "C": "Đòi tự do, dân sinh, dân chủ, cơm áo, hòa bình là mục tiêu trực tiếp của thời kỳ này.",
+          "D": "Chống phát xít, chống chiến tranh đế quốc là mục tiêu được nêu theo tinh thần Đại hội VII Quốc tế Cộng sản."
+        }
+      },
+      "orig_n": 164,
+      "src": "c1#107"
+    },
+    {
+      "n": 10,
+      "q": "Chọn phương án đúng nhất: Phong trào 1936-1939, Đảng Cộng sản Đông Dương đã xuất bản các tờ báo công khai như…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chuông rè, An Nam trẻ, Lao động"
+        },
+        {
+          "key": "B",
+          "text": "An Nam trẻ, Tin tức, Tiền phong"
+        },
+        {
+          "key": "C",
+          "text": "Tiền phong, Dân chúng, Lao động"
+        },
+        {
+          "key": "D",
+          "text": "Tiền phong, Thanh niên, Dân chúng"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Thời kỳ 1936–1939, Đảng lợi dụng điều kiện công khai ra nhiều tờ báo tiếng Việt và tiếng Pháp như Tiền phong, Dân chúng, Lao động, Tin tức, Le Peuple... để tuyên truyền đường lối. Phương án C gồm toàn báo của thời kỳ này.",
+        "w": {
+          "A": "Chuông rè và An Nam trẻ là báo của Nguyễn An Ninh thời kỳ 1920, không phải báo công khai của Đảng 1936–1939.",
+          "B": "Có Tin tức, Tiền phong nhưng An Nam trẻ là báo thập niên 1920, nên phương án không đúng hoàn toàn.",
+          "D": "Báo Thanh niên do Nguyễn Ái Quốc lập năm 1925 ở Quảng Châu, không thuộc thời kỳ 1936–1939."
+        }
+      },
+      "orig_n": 166,
+      "src": "c1#109"
+    },
+    {
+      "n": 11,
+      "q": "Cho biết đối tượng của cách mạng trong giai đoạn 1936 - 1939",
+      "o": [
+        {
+          "key": "A",
+          "text": "Bọn đế quốc xâm lược"
+        },
+        {
+          "key": "B",
+          "text": "Địa chủ phong kiến"
+        },
+        {
+          "key": "C",
+          "text": "Đế quốc và phong kiến"
+        },
+        {
+          "key": "D",
+          "text": "Một bộ phận đế quốc xâm lược và tay sai"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Thời kỳ 1936–1939, Đảng xác định kẻ thù trước mắt chưa phải toàn bộ đế quốc Pháp mà là bọn phản động thuộc địa (một bộ phận đế quốc) và tay sai, những kẻ chống lại chính sách của Mặt trận Nhân dân Pháp.",
+        "w": {
+          "A": "Đế quốc xâm lược nói chung là kẻ thù chiến lược; thời kỳ này Đảng chỉ nhắm vào bộ phận phản động thuộc địa.",
+          "B": "Địa chủ phong kiến nói chung không bị coi là đối tượng trực tiếp, Đảng tạm gác khẩu hiệu cách mạng ruộng đất.",
+          "C": "Đế quốc và phong kiến là đối tượng của cả cách mạng dân tộc dân chủ, rộng hơn đối tượng trước mắt thời kỳ 1936–1939."
+        }
+      },
+      "orig_n": 167,
+      "src": "c1#110"
+    },
+    {
+      "n": 12,
+      "q": "Phong trào Đông Dương Đại hội sôi nổi nhất năm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "1936"
+        },
+        {
+          "key": "B",
+          "text": "1937"
+        },
+        {
+          "key": "C",
+          "text": "1938"
+        },
+        {
+          "key": "D",
+          "text": "1940"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Năm 1936, nhân việc Mặt trận Nhân dân Pháp cử phái đoàn sang điều tra tình hình thuộc địa, Đảng phát động phong trào Đông Dương Đại hội, lập các ủy ban hành động thu thập nguyện vọng của nhân dân. Phong trào sôi nổi nhất trong năm 1936.",
+        "w": {
+          "B": "Năm 1937 nổi bật với phong trào đón phái viên Gôđa và các cuộc mít tinh, Đông Dương Đại hội đã bị chính quyền ngăn cấm.",
+          "C": "Năm 1938 nổi bật với Mặt trận Dân chủ Đông Dương và cuộc mít tinh 1/5 ở Hà Nội.",
+          "D": "Năm 1940 Đảng đã chuyển sang hoạt động bí mật, xảy ra các khởi nghĩa Bắc Sơn, Nam Kỳ."
+        }
+      },
+      "orig_n": 169,
+      "src": "c1#112"
+    },
+    {
+      "n": 13,
+      "q": "Phong trào 1936 - 1939 đã để lại bài học kinh nghiệm gì cho cách mạng Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Xây dựng liên minh công nông vững chắc"
+        },
+        {
+          "key": "B",
+          "text": "Dùng bạo lực để đấu tranh giành chính quyền"
+        },
+        {
+          "key": "C",
+          "text": "Tổ chức quần chúng đấu tranh công khai, hợp pháp"
+        },
+        {
+          "key": "D",
+          "text": "Xây dựng lực lượng vũ trang và chính trị hùng mạnh"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Phong trào 1936–1939 để lại bài học về tổ chức quần chúng đấu tranh công khai, hợp pháp, kết hợp với bí mật, bất hợp pháp, lợi dụng điều kiện thuận lợi để mở rộng ảnh hưởng của Đảng và xây dựng lực lượng chính trị.",
+        "w": {
+          "A": "Liên minh công nông là bài học được rút ra từ phong trào 1930–1931.",
+          "B": "Dùng bạo lực giành chính quyền là bài học của phong trào 1930–1931 và thời kỳ 1939–1945.",
+          "D": "Xây dựng lực lượng vũ trang và chính trị hùng mạnh là bài học của thời kỳ 1939–1945."
+        }
+      },
+      "orig_n": 170,
+      "src": "c1#113"
+    },
+    {
+      "n": 14,
+      "q": "Đại hội lần thứ VII của Quốc tế Cộng sản (7/1935) xác định kẻ thù nguy hiểm trước mắt của nhân dân thế giới là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chủ nghĩa đế quốc, thực dân"
+        },
+        {
+          "key": "B",
+          "text": "Chủ nghĩa phân biệt chủng tộc"
+        },
+        {
+          "key": "C",
+          "text": "Chủ nghĩa thực dân cũ"
+        },
+        {
+          "key": "D",
+          "text": "Chủ nghĩa phát xít"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Đại hội VII Quốc tế Cộng sản (Mátxcơva, 7/1935) nhận định chủ nghĩa phát xít là kẻ thù nguy hiểm trước mắt của giai cấp vô sản và nhân dân thế giới. Vì vậy, Đại hội chủ trương lập mặt trận nhân dân rộng rãi chống phát xít, chống chiến tranh, bảo vệ hòa bình; đây là căn cứ để Đảng ta chuyển hướng chỉ đạo năm 1936.",
+        "w": {
+          "A": "Chủ nghĩa đế quốc, thực dân là kẻ thù chung lâu dài, nhưng Đại hội VII chỉ rõ kẻ thù nguy hiểm trực tiếp lúc đó là phát xít.",
+          "B": "Chủ nghĩa phân biệt chủng tộc không được Đại hội VII xác định là kẻ thù chủ yếu trước mắt.",
+          "C": "Chủ nghĩa thực dân cũ là khái niệm dùng cho thời kỳ sau, không phải nội dung nghị quyết Đại hội VII."
+        }
+      },
+      "orig_n": 171,
+      "src": "c1#114"
+    },
+    {
+      "n": 15,
+      "q": "Điểm giống nhau trong phong trào 1930-1931 và phong trào 1936- 1939 là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Sử dụng hình thức đấu tranh phong phú, đa dạng"
+        },
+        {
+          "key": "B",
+          "text": "Sử dụng bạo lực cách mạng để giành chính quyền"
+        },
+        {
+          "key": "C",
+          "text": "Tập hợp quần chúng trong một mặt trận thống nhất"
+        },
+        {
+          "key": "D",
+          "text": "Để lại bài học về sự liên minh công nông"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Cả hai phong trào đều dùng nhiều hình thức đấu tranh: 1930–1931 có mít tinh, biểu tình, bãi công, biểu tình có vũ trang, lập Xô viết; 1936–1939 có mít tinh, biểu tình, đấu tranh báo chí, nghị trường, kết hợp công khai với bí mật. Hình thức phong phú, đa dạng là điểm chung.",
+        "w": {
+          "B": "Phong trào 1936–1939 đấu tranh chủ yếu bằng hình thức hòa bình, công khai, không dùng bạo lực giành chính quyền.",
+          "C": "Phong trào 1930–1931 chưa có mặt trận thống nhất rộng rãi; mặt trận chỉ được lập thời kỳ 1936–1939.",
+          "D": "Bài học liên minh công nông rút ra chủ yếu từ 1930–1931, còn 1936–1939 nổi bật bài học về mặt trận dân tộc thống nhất."
+        },
+        "d": "Câu có thể gây tranh cãi: Điểm giống nhau: A hợp lý, nhưng C (tập hợp trong mặt trận - 1930-31 có Hội Phản đế đồng minh) và D (liên minh công nông) cũng có thể bảo vệ."
+      },
+      "orig_n": 173,
+      "src": "c1#116"
+    },
+    {
+      "n": 16,
+      "q": "Hình thức đấu tranh xuất hiện lần đầu tiên trong phong trào 1936 - 1939 ở Việt Nam là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đấu tranh báo chí"
+        },
+        {
+          "key": "B",
+          "text": "Đấu tranh đòi thả tù chính trị"
+        },
+        {
+          "key": "C",
+          "text": "Đấu tranh đòi tự do, dân sinh"
+        },
+        {
+          "key": "D",
+          "text": "Đấu tranh nghị trường"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Đấu tranh nghị trường là hình thức mới, lần đầu được Đảng sử dụng trong thời kỳ 1936–1939: đưa người của mặt trận ra ứng cử vào Viện Dân biểu Bắc Kỳ, Trung Kỳ, Hội đồng quản hạt Nam Kỳ, Hội đồng thành phố. Qua đó Đảng vạch trần chính sách phản động và bênh vực quyền lợi nhân dân ngay trong cơ quan của chính quyền thực dân.",
+        "w": {
+          "A": "Đấu tranh báo chí đã có từ những năm 1920 (như báo Thanh niên), thời kỳ này chỉ phát triển công khai mạnh hơn.",
+          "B": "Đòi thả tù chính trị là yêu sách quen thuộc, đã có từ trước, không phải hình thức mới.",
+          "C": "Đòi tự do, dân sinh là mục tiêu, nội dung đấu tranh chứ không phải một hình thức đấu tranh mới."
+        }
+      },
+      "orig_n": 176,
+      "src": "c1#118"
+    },
+    {
+      "n": 17,
+      "q": "Hội nghị Ban chấp hành Trung ương Đảng họp tháng 7-1936 chủ trương thành lập mặt trận nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Mặt trận dân chủ Đông Dương"
+        },
+        {
+          "key": "B",
+          "text": "Mặt trận nhân dân phản đế Đông Dương"
+        },
+        {
+          "key": "C",
+          "text": "Mặt trận dân tộc thống nhất phản đế Đông Dương"
+        },
+        {
+          "key": "D",
+          "text": "Mặt trận phản đế đồng minh Đông Dương"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Hội nghị Trung ương 7/1936 do Lê Hồng Phong chủ trì chủ trương thành lập Mặt trận nhân dân phản đế Đông Dương. Đến tháng 3/1938, mặt trận này đổi tên thành Mặt trận thống nhất dân chủ Đông Dương (Mặt trận dân chủ Đông Dương).",
+        "w": {
+          "A": "Mặt trận dân chủ Đông Dương là tên đổi lại từ tháng 3/1938, không phải tên được chủ trương năm 1936.",
+          "C": "Mặt trận dân tộc thống nhất phản đế Đông Dương do Hội nghị 11/1939 chủ trương thành lập.",
+          "D": "Không có tổ chức tên “Mặt trận phản đế đồng minh Đông Dương”; đây là tên ghép nhầm với Hội phản đế đồng minh (1930)."
+        }
+      },
+      "orig_n": 187,
+      "src": "c1#128"
+    },
+    {
+      "n": 18,
+      "q": "Phong trào đấu tranh tiêu biểu nhất nhằm đòi quyền tự do, dân sinh, dân chủ trong thời kỳ 1936 - 1939 là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "phong trào Đông Dương đại hội"
+        },
+        {
+          "key": "B",
+          "text": "mít tinh kỷ niệm ngày Quốc tế lao động (1/5/1938)"
+        },
+        {
+          "key": "C",
+          "text": "vận động đưa người của Mặt trận dân chủ Đông Dương ứng cử vào Viện Dân biểu"
+        },
+        {
+          "key": "D",
+          "text": "xuất bản nhiều tờ báo công khai tuyên truyền vận động nhân dân đấu tranh"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Cuộc mít tinh ngày 1/5/1938 tại khu Đấu Xảo (Hà Nội) thu hút khoảng 2,5 vạn người, là cuộc mít tinh lớn nhất trong thời kỳ 1936–1939 và cũng lần đầu tiên ngày Quốc tế lao động được kỷ niệm công khai. Theo đề, đây là sự kiện tiêu biểu nhất của cuộc đấu tranh đòi tự do, dân sinh, dân chủ.",
+        "w": {
+          "A": "Phong trào Đông Dương đại hội (1936) là phong trào lớn mở đầu, thu thập dân nguyện, nhưng theo đề không phải sự kiện tiêu biểu nhất.",
+          "C": "Ứng cử vào Viện Dân biểu là hình thức đấu tranh nghị trường, mang tính hỗ trợ chứ không phải phong trào quần chúng tiêu biểu nhất.",
+          "D": "Xuất bản báo công khai là hình thức đấu tranh báo chí, quan trọng nhưng không phải phong trào quần chúng tiêu biểu nhất."
+        }
+      },
+      "orig_n": 201,
+      "src": "c1#141"
+    },
+    {
+      "n": 19,
+      "q": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (7/1936) khẳng định nhiệm vụ chiến lược của cách mạng tư sản dân quyền ở Đông Dương là",
+      "o": [
+        {
+          "key": "A",
+          "text": "chống đế quốc và chống phong kiến"
+        },
+        {
+          "key": "B",
+          "text": "chống phát xít và chống chiến tranh"
+        },
+        {
+          "key": "C",
+          "text": "chống chiến tranh và bảo vệ hòa bình"
+        },
+        {
+          "key": "D",
+          "text": "chống chế độ phản động thuộc địa và tay sai."
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Phong trào dân chủ 1936-1939 và chủ trương của Đảng] Hội nghị Trung ương 7/1936 vẫn khẳng định nhiệm vụ chiến lược của cách mạng tư sản dân quyền là chống đế quốc và chống phong kiến. Hội nghị chỉ xác định nhiệm vụ trước mắt là chống phát xít, chống chiến tranh, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo, hòa bình.",
+        "w": {
+          "B": "Chống phát xít, chống chiến tranh là nhiệm vụ trực tiếp, trước mắt chứ không phải nhiệm vụ chiến lược.",
+          "C": "Chống chiến tranh, bảo vệ hòa bình thuộc mục tiêu trước mắt, không phải nhiệm vụ chiến lược.",
+          "D": "Chống chế độ phản động thuộc địa và tay sai là kẻ thù trước mắt của thời kỳ 1936–1939, không phải nhiệm vụ chiến lược."
+        }
+      },
+      "orig_n": 202,
+      "src": "c1#142"
+    },
+    {
+      "n": 20,
+      "q": "Từ năm 1954 đến 1960, Mỹ thực hiện chiến lược chiến tranh gì ở miền Nam Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chiến lược “Chiến tranh đơn phương”."
+        },
+        {
+          "key": "B",
+          "text": "Chiến lược “Chiến tranh đặc biệt”."
+        },
+        {
+          "key": "C",
+          "text": "Chiến lược “Chiến tranh cục bộ”."
+        },
+        {
+          "key": "D",
+          "text": "Chiến lược “Việt Nam hóa chiến tranh”"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] [★ kiến thức lặp ở 2 đề gốc] Từ 1954 đến 1960, Mỹ thực hiện chiến lược “Chiến tranh đơn phương” ở miền Nam: dùng chính quyền Ngô Đình Diệm để đàn áp, khủng bố phong trào cách mạng, phá hoại Hiệp định Giơnevơ. Phong trào Đồng khởi đã làm phá sản chiến lược này.",
+        "w": {
+          "B": "“Chiến tranh đặc biệt” được thực hiện trong giai đoạn 1961–1965.",
+          "C": "“Chiến tranh cục bộ” được thực hiện trong giai đoạn 1965–1968.",
+          "D": "“Việt Nam hóa chiến tranh” được thực hiện trong giai đoạn 1969–1973."
+        }
+      },
+      "orig_n": 196,
+      "src": "c2#152"
+    },
+    {
+      "n": 21,
+      "q": "Mỹ đã đưa Ngô Đình Diệm lên làm thủ tướng vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "5/7/1954"
+        },
+        {
+          "key": "B",
+          "text": "6/7/1954"
+        },
+        {
+          "key": "C",
+          "text": "7/7/1954"
+        },
+        {
+          "key": "D",
+          "text": "15/7/1955"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Sau khi Mỹ hất cẳng Pháp, Bảo Đại theo sức ép của Mỹ cử Ngô Đình Diệm làm thủ tướng; ngày 7/7/1954 Diệm chính thức lập nội các ở Sài Gòn. Từ đó Mỹ dùng Diệm làm công cụ thực hiện chủ nghĩa thực dân mới ở miền Nam.",
+        "w": {
+          "A": "5/7/1954 là mốc không chính xác, Diệm chưa lập chính phủ vào ngày này.",
+          "B": "6/7/1954 là mốc không chính xác, sớm hơn ngày ra mắt nội các Diệm một ngày.",
+          "D": "Tháng 7/1955 là lúc Diệm bác bỏ hiệp thương tổng tuyển cử; đến 10/1955 Diệm mới truất phế Bảo Đại, lên làm tổng thống."
+        }
+      },
+      "orig_n": 213,
+      "src": "c2#167"
+    },
+    {
+      "n": 22,
+      "q": "Dự thảo \"Đề cương cách mạng miền Nam\" được viết vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "7/1954"
+        },
+        {
+          "key": "B",
+          "text": "8/1955"
+        },
+        {
+          "key": "C",
+          "text": "8/1956"
+        },
+        {
+          "key": "D",
+          "text": "9/1957"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Dự thảo “Đề cương cách mạng miền Nam” được đồng chí Lê Duẩn soạn thảo vào tháng 8/1956, trong bối cảnh Mỹ – Diệm phá hoại Hiệp định Giơnevơ và khủng bố cách mạng. Văn kiện chỉ ra phải dùng bạo lực cách mạng, đặt cơ sở cho Nghị quyết Trung ương 15.",
+        "w": {
+          "A": "7/1954 là thời điểm ký Hiệp định Giơnevơ.",
+          "B": "8/1955 là lúc ta đấu tranh đòi hiệp thương tổng tuyển cử, Đề cương chưa ra đời.",
+          "D": "9/1957 muộn hơn thời điểm soạn thảo Đề cương."
+        }
+      },
+      "orig_n": 223,
+      "src": "c2#176"
+    },
+    {
+      "n": 23,
+      "q": "Bản đề cương cách mạng miền Nam do ai chủ trì dự thảo?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Phạm Hùng"
+        },
+        {
+          "key": "B",
+          "text": "Lê Đức Thọ"
+        },
+        {
+          "key": "C",
+          "text": "Phạm Văn Đồng"
+        },
+        {
+          "key": "D",
+          "text": "Lê Duẩn"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Đồng chí Lê Duẩn, khi đó ở lại lãnh đạo cách mạng miền Nam, đã chủ trì dự thảo “Đề cương cách mạng miền Nam” (8/1956). Văn kiện khẳng định con đường phát triển của cách mạng miền Nam là bạo lực cách mạng, góp phần chuẩn bị cho Nghị quyết 15.",
+        "w": {
+          "A": "Phạm Hùng là lãnh đạo cách mạng miền Nam nhưng không phải người chủ trì dự thảo Đề cương.",
+          "B": "Lê Đức Thọ nổi tiếng với vai trò cố vấn đặc biệt tại đàm phán Pari, không chủ trì Đề cương.",
+          "C": "Phạm Văn Đồng là Thủ tướng Chính phủ, trưởng đoàn tại Hội nghị Giơnevơ, không chủ trì Đề cương."
+        }
+      },
+      "orig_n": 222,
+      "src": "c2#175"
+    },
+    {
+      "n": 24,
+      "q": "Hội nghị Trung ương lần thứ 15 của Đảng (đầu năm 1959) xác định con đường cơ bản của cách mạng miền Nam là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "khởi nghĩa giành chính quyền về tay nhân dân"
+        },
+        {
+          "key": "B",
+          "text": "đấu tranh chính trị hòa bình để giữ gìn lực lượng cách mạng"
+        },
+        {
+          "key": "C",
+          "text": "kết hợp đấu tranh quân sự với đấu tranh chính trị - ngoại giao"
+        },
+        {
+          "key": "D",
+          "text": "đấu tranh phá “ấp chiến lược”, thực hiện lập “làng chiến đấu”"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Hội nghị Trung ương 15 (1/1959) xác định con đường phát triển cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền về tay nhân dân, bằng con đường bạo lực cách mạng, lấy lực lượng chính trị là chủ yếu kết hợp với lực lượng vũ trang. Nghị quyết này là ngọn cờ dẫn tới phong trào “Đồng khởi”.",
+        "w": {
+          "B": "Đấu tranh chính trị hòa bình để giữ gìn lực lượng là phương châm giai đoạn 1954–1959, chính Hội nghị 15 đã vượt qua.",
+          "C": "Kết hợp đấu tranh quân sự, chính trị, ngoại giao là phương châm phát triển về sau, nhất là từ 1965–1968.",
+          "D": "Phá “ấp chiến lược”, lập “làng chiến đấu” là nhiệm vụ chống “Chiến tranh đặc biệt” (1961–1965)."
+        }
+      },
+      "orig_n": 220,
+      "src": "c2#173"
+    },
+    {
+      "n": 25,
+      "q": "Mỹ - Diệm đã ra luật 10/59 vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "6/5/1959"
+        },
+        {
+          "key": "B",
+          "text": "10/5/1959"
+        },
+        {
+          "key": "C",
+          "text": "10/10/1959"
+        },
+        {
+          "key": "D",
+          "text": "5/10/1959"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Luật 10/59 (tên gọi theo số hiệu: luật số 10 năm 1959) được Ngô Đình Diệm ban hành ngày 6/5/1959, đặt cộng sản ngoài vòng pháp luật, lê máy chém khắp miền Nam; đây cũng phù hợp với bối cảnh 'tháng 3-1959 Diệm tuyên bố đặt miền Nam trong tình trạng chiến tranh' được nêu trong giáo trình. Đáp án đúng là A (6/5/1959), không phải C (10/10/1959) — con số '10/59' dễ bị nhầm thành ngày 10 tháng 10.",
+        "w": {
+          "B": "10/5/1959 không phải ngày ban hành Luật 10/59.",
+          "D": "5/10/1959 không phải ngày ban hành Luật 10/59.",
+          "C": "Đáp án này không đúng."
+        }
+      },
+      "orig_n": 225,
+      "src": "c2#178"
+    },
+    {
+      "n": 26,
+      "q": "Phong trào “Đồng khởi” (1959 – 1960) đánh đấu bước ngoặt của cách mạng miền Nam vì…",
+      "o": [
+        {
+          "key": "A",
+          "text": "chuyển cách mạng từ thế giữ gìn lực lượng sang thế tiến công"
+        },
+        {
+          "key": "B",
+          "text": "dẫn đến sự ra đời Mặt trận dân tộc giải phóng miền Nam Việt Nam"
+        },
+        {
+          "key": "C",
+          "text": "làm lung lay tận gốc chính quyền tay sai Ngô Đình Diệm"
+        },
+        {
+          "key": "D",
+          "text": "giáng đòn nặng nề vào chính sách thực dân mới của Mỹ"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Phong trào Đồng khởi (1959–1960) làm phá sản chiến lược “Chiến tranh đơn phương”, chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công. Đây chính là lý do Đồng khởi được coi là bước ngoặt.",
+        "w": {
+          "B": "Sự ra đời của Mặt trận (20/12/1960) là kết quả của phong trào, không phải bản chất của bước ngoặt.",
+          "C": "Làm lung lay chính quyền Diệm là tác động của phong trào, không nói lên bước ngoặt về thế cách mạng.",
+          "D": "Giáng đòn vào chính sách thực dân mới là ý nghĩa của phong trào, nhưng chưa thể hiện được bước ngoặt về thế cách mạng."
+        }
+      },
+      "orig_n": 198,
+      "src": "c2#154"
+    },
+    {
+      "n": 27,
+      "q": "Thắng lợi nào của quân dân miền Nam đóng vai trò quyết định trong việc đánh bại chiến lược “Chiến tranh đơn phương” của Mỹ (1954 – 1960)?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đồng khởi (Bến Tre)"
+        },
+        {
+          "key": "B",
+          "text": "Ấp Bắc (Mỹ Tho)"
+        },
+        {
+          "key": "C",
+          "text": "Bình Giã (Bà Rịa)"
+        },
+        {
+          "key": "D",
+          "text": "Ba Gia (Quảng Ngãi)"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Phong trào “Đồng khởi” (1959–1960), bùng nổ mạnh mẽ ở Bến Tre từ 17/1/1960, đã làm tan rã từng mảng chính quyền Diệm ở nông thôn, làm phá sản chiến lược “Chiến tranh đơn phương”. Thắng lợi này đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công.",
+        "w": {
+          "B": "Ấp Bắc (1/1963) là thắng lợi chống “Chiến tranh đặc biệt”, không thuộc giai đoạn 1954–1960.",
+          "C": "Bình Giã (12/1964–1/1965) góp phần làm phá sản “Chiến tranh đặc biệt”.",
+          "D": "Ba Gia (5/1965) cũng là thắng lợi chống “Chiến tranh đặc biệt” giai đoạn cuối."
+        }
+      },
+      "orig_n": 211,
+      "src": "c2#165"
+    },
+    {
+      "n": 28,
+      "q": "Nội dung nào KHÔNG phản ánh đúng ý nghĩa của phong trào “Đồng khởi” của quân dân miền Nam Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Làm lung lay tận gốc chính quyền Ngô Đình Diệm"
+        },
+        {
+          "key": "B",
+          "text": "Giáng đòn nặng nề vào chính sách thực dân mới của Mĩ"
+        },
+        {
+          "key": "C",
+          "text": "làm thất bại chiến lược “Chiến tranh đặc biệt” của Mĩ"
+        },
+        {
+          "key": "D",
+          "text": "Đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Phong trào “Đồng khởi” (1959–1960) làm phá sản chiến lược “Chiến tranh đơn phương”, giáng đòn nặng vào chính sách thực dân mới của Mỹ. “Chiến tranh đặc biệt” chỉ ra đời sau đó (1961) nên không thể bị “Đồng khởi” làm thất bại.",
+        "w": {
+          "A": "Đúng là ý nghĩa của Đồng khởi: làm lung lay tận gốc chính quyền Ngô Đình Diệm.",
+          "B": "Đúng là ý nghĩa của Đồng khởi: giáng đòn nặng nề vào chính sách thực dân mới của Mỹ.",
+          "D": "Đúng là ý nghĩa của Đồng khởi: đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam."
+        }
+      },
+      "orig_n": 224,
+      "src": "c2#177"
+    },
+    {
+      "n": 29,
+      "q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) đã bầu ai làm Bí thư thứ nhất?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hồ Chí Minh"
+        },
+        {
+          "key": "B",
+          "text": "Phạm Văn Đồng"
+        },
+        {
+          "key": "C",
+          "text": "Lê Duẩn"
+        },
+        {
+          "key": "D",
+          "text": "Trường Chinh"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Đại hội III (9/1960) bầu Chủ tịch Hồ Chí Minh làm Chủ tịch Ban Chấp hành Trung ương và đồng chí Lê Duẩn làm Bí thư thứ nhất Ban Chấp hành Trung ương Đảng.",
+        "w": {
+          "A": "Hồ Chí Minh được bầu làm Chủ tịch Ban Chấp hành Trung ương, không phải Bí thư thứ nhất.",
+          "B": "Phạm Văn Đồng là Thủ tướng Chính phủ, không giữ chức Bí thư thứ nhất.",
+          "D": "Trường Chinh làm Tổng Bí thư từ năm 1951 đến năm 1956, sau đó làm Chủ tịch Ủy ban Thường vụ Quốc hội; ông không phải Bí thư thứ nhất được bầu năm 1960."
+        }
+      },
+      "orig_n": 204,
+      "src": "c2#159"
+    },
+    {
+      "n": 30,
+      "q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9/1960) xác định cách mạng xã hội chủ nghĩa ở miền Bắc có vai trò như thế nào đối với sự phát triển của cách mạng cả nước?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Quyết định nhất"
+        },
+        {
+          "key": "B",
+          "text": "Quyết định trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Căn cứ địa cách mạng"
+        },
+        {
+          "key": "D",
+          "text": "Hậu phương kháng chiến"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Đại hội III (9/1960) xác định cách mạng xã hội chủ nghĩa ở miền Bắc giữ vai trò quyết định nhất đối với sự phát triển của cách mạng cả nước, còn cách mạng dân tộc dân chủ nhân dân ở miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam.",
+        "w": {
+          "B": "“Quyết định trực tiếp” là vai trò của cách mạng miền Nam.",
+          "C": "Miền Bắc được coi là hậu phương, căn cứ địa của cách mạng cả nước, nhưng đó không phải cách diễn đạt “vai trò” mà Đại hội III xác định.",
+          "D": "“Hậu phương kháng chiến” là chức năng chứ không phải vai trò mà Đại hội nêu."
+        }
+      },
+      "orig_n": 195,
+      "src": "c2#151"
+    },
+    {
+      "n": 31,
+      "q": "Ai là người đầu tiên giữ chức Chủ tịch Mặt trận dân tộc giải phóng miền Nam Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Nguyễn Thị Bình"
+        },
+        {
+          "key": "B",
+          "text": "Lê Đức Thọ"
+        },
+        {
+          "key": "C",
+          "text": "Nguyễn Hữu Thọ"
+        },
+        {
+          "key": "D",
+          "text": "Huỳnh Tấn Phát"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Luật sư Nguyễn Hữu Thọ là Chủ tịch đầu tiên của Ủy ban Trung ương Mặt trận Dân tộc giải phóng miền Nam Việt Nam, được bầu tại Đại hội lần thứ nhất của Mặt trận (1962).",
+        "w": {
+          "A": "Nguyễn Thị Bình là trưởng đoàn đàm phán của Chính phủ Cách mạng lâm thời tại Hội nghị Pari.",
+          "B": "Lê Đức Thọ là Cố vấn đặc biệt của đoàn Việt Nam Dân chủ Cộng hòa tại Hội nghị Pari.",
+          "D": "Huỳnh Tấn Phát là Chủ tịch Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam (1969)."
+        }
+      },
+      "orig_n": 200,
+      "src": "c2#155"
+    },
+    {
+      "n": 32,
+      "q": "Pháp thực hiện rút quân khỏi miền Nam Việt Nam trong bối cảnh nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Pháp đã hoàn tất chuyền giao trách nhiệm thi hành Hiệp định Giơ-ne-vơ cho Mỹ"
+        },
+        {
+          "key": "B",
+          "text": "Pháp đã thi hành đầy đủ các điều khoản của Hiệp định Giơ-ne-vơ"
+        },
+        {
+          "key": "C",
+          "text": "Miền Nam đã tiến hành hiệp thương tổng tuyển cử thống nhất đất nước"
+        },
+        {
+          "key": "D",
+          "text": "Chưa thực hiện cuộc hiệp thương tổng tuyển cử thống nhất 2 miền Nam, Bắc"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Miền Nam 1954-1960: Chiến tranh đơn phương, Đồng khởi] Tháng 4/1956, Pháp rút hết quân khỏi miền Nam khi cuộc hiệp thương tổng tuyển cử thống nhất hai miền (dự kiến tháng 7/1956) chưa được thực hiện. Mỹ và chính quyền Diệm cố tình phá hoại, khiến việc thống nhất bằng tổng tuyển cử không thành.",
+        "w": {
+          "A": "Hiệp định không có điều khoản chuyển giao trách nhiệm cho Mỹ; Mỹ không ký Hiệp định Giơnevơ.",
+          "B": "Pháp chưa thi hành đầy đủ Hiệp định, đặc biệt điều khoản tổng tuyển cử.",
+          "C": "Hiệp thương tổng tuyển cử đã không diễn ra do Mỹ – Diệm phá hoại."
+        },
+        "d": "Câu có thể gây tranh cãi: A (Pháp đã chuyển giao trách nhiệm cho Mỹ) và D đều mô tả bối cảnh; 'chưa hiệp thương' là điều kiện chứ không phải bối cảnh rút quân duy nhất."
+      },
+      "orig_n": 203,
+      "src": "c2#158"
+    },
+    {
+      "n": 33,
+      "q": "Chiến thắng nào sau đây có ý nghĩa buộc Mỹ phải tuyên bố “Mỹ hóa” trở lại chiến tranh xâm lược Việt Nam, thừa nhận thất bại của chiến lược “Việt Nam hóa chiến tranh”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân năm 1968"
+        },
+        {
+          "key": "B",
+          "text": "Cuộc Tiến công chiến lược năm 1972"
+        },
+        {
+          "key": "C",
+          "text": "Trận “Điện Biên Phủ trên không” năm 1972"
+        },
+        {
+          "key": "D",
+          "text": "Mỹ ký Hiệp định Pari năm 1973"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] [★ kiến thức lặp ở 2 đề gốc] Cuộc Tiến công chiến lược năm 1972 giáng đòn nặng nề vào “Việt Nam hóa chiến tranh”, buộc Mỹ tuyên bố “Mỹ hóa” trở lại chiến tranh xâm lược, tức thừa nhận sự thất bại của chiến lược này. Mỹ quay lại dùng không quân, hải quân đánh phá miền Bắc.",
+        "w": {
+          "A": "Tổng tiến công Mậu Thân 1968 buộc Mỹ “phi Mỹ hóa” chiến tranh, thừa nhận thất bại của “Chiến tranh cục bộ”.",
+          "C": "“Điện Biên Phủ trên không” (12/1972) buộc Mỹ trở lại bàn đàm phán và ký Hiệp định Pari.",
+          "D": "Việc ký Hiệp định Pari là kết quả, không phải chiến thắng buộc Mỹ “Mỹ hóa” trở lại."
+        }
+      },
+      "orig_n": 287,
+      "src": "c2#232"
+    },
+    {
+      "n": 34,
+      "q": "Chiến lược “Việt Nam hóa chiến tranh” được thực hiện trong thời kỳ của Tổng thống Mỹ nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Giôn-xơn"
+        },
+        {
+          "key": "B",
+          "text": "Ních-xơn"
+        },
+        {
+          "key": "C",
+          "text": "Ken-nơ-đi"
+        },
+        {
+          "key": "D",
+          "text": "Ai-xen-hao"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Chiến lược “Việt Nam hóa chiến tranh” do Tổng thống Nixon đề ra và thực hiện từ năm 1969, sau thất bại của “Chiến tranh cục bộ”. Mỹ rút dần quân, tăng cường quân đội Sài Gòn với chủ trương “dùng người Việt đánh người Việt”.",
+        "w": {
+          "A": "Johnson (Giôn-xơn) gắn với “Chiến tranh cục bộ” (1965–1968).",
+          "C": "Kennedy (Ken-nơ-đi) gắn với “Chiến tranh đặc biệt” (1961–1963).",
+          "D": "Eisenhower (Ai-xen-hao) gắn với giai đoạn “Chiến tranh đơn phương”, dựng chính quyền Ngô Đình Diệm."
+        }
+      },
+      "orig_n": 241,
+      "src": "c2#192"
+    },
+    {
+      "n": 35,
+      "q": "Hướng tiến công của Mỹ và quân đội Sài Gòn trong cuộc hành quân chiến lược “Lam Sơn – 719” là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đông Nam Bộ"
+        },
+        {
+          "key": "B",
+          "text": "Tây Nguyên"
+        },
+        {
+          "key": "C",
+          "text": "Liên Khu V"
+        },
+        {
+          "key": "D",
+          "text": "Đường 9 – Nam Lào"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Cuộc hành quân “Lam Sơn 719” (2–3/1971) do quân đội Sài Gòn tiến hành với sự yểm trợ của Mỹ nhằm vào Đường 9 – Nam Lào để cắt tuyến chi viện chiến lược của ta. Quân dân Việt – Lào đã đánh bại cuộc hành quân này.",
+        "w": {
+          "A": "Đông Nam Bộ là hướng trọng điểm trong các cuộc phản công mùa khô (1965–1967).",
+          "B": "Tây Nguyên không phải hướng tiến công của cuộc hành quân Lam Sơn 719.",
+          "C": "Liên khu V không phải hướng tiến công của Lam Sơn 719."
+        }
+      },
+      "orig_n": 246,
+      "src": "c2#195"
+    },
+    {
+      "n": 36,
+      "q": "Điều khoản nào của Hiệp định Pari năm 1973 có ý nghĩa quyết định đối với sự phát triển của cuộc kháng chiến chống Mĩ, cứu nước?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hai bên ngừng bắn và giữ nguyên vị trí ở miền Nam"
+        },
+        {
+          "key": "B",
+          "text": "Nhân dân miền Nam tự quyết định tương lai chính trị"
+        },
+        {
+          "key": "C",
+          "text": "Các bên thừa nhận thực tế ở miền Nam có hai chính quyền"
+        },
+        {
+          "key": "D",
+          "text": "Hoa Kì rút hết quân viễn chinh và quân các nước đồng minh"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Điều khoản Mỹ rút hết quân viễn chinh và quân các nước đồng minh khỏi miền Nam có ý nghĩa quyết định, vì nó làm thay đổi so sánh lực lượng có lợi cho cách mạng, tạo thời cơ để tiến tới giải phóng hoàn toàn miền Nam. Đó là việc căn bản hoàn thành nhiệm vụ “đánh cho Mỹ cút”.",
+        "w": {
+          "A": "Ngừng bắn tại chỗ là điều khoản quan trọng nhưng không trực tiếp làm thay đổi căn bản so sánh lực lượng.",
+          "B": "Quyền tự quyết của nhân dân miền Nam có ý nghĩa chính trị, nhưng không quyết định cục diện như việc Mỹ rút quân.",
+          "C": "Thừa nhận thực tế có hai chính quyền, hai quân đội là điều khoản phản ánh thực tế chứ không mang tính quyết định."
+        }
+      },
+      "orig_n": 247,
+      "src": "c2#196"
+    },
+    {
+      "n": 37,
+      "q": "Hướng tiến công chủ yếu của quân ta trong cuộc Tiến công chiến lược năm 1972 là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Quảng Trị"
+        },
+        {
+          "key": "B",
+          "text": "Tây Nguyên"
+        },
+        {
+          "key": "C",
+          "text": "Đông Nam Bộ"
+        },
+        {
+          "key": "D",
+          "text": "Bắc Trung Bộ"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Trong cuộc Tiến công chiến lược năm 1972 (bắt đầu từ 30/3/1972), quân ta chọn Quảng Trị làm hướng tiến công chủ yếu, cùng với Tây Nguyên và Đông Nam Bộ. Quân ta đã giải phóng Quảng Trị và giữ vững thành cổ trong 81 ngày đêm.",
+        "w": {
+          "B": "Tây Nguyên là một hướng phối hợp, không phải hướng chủ yếu.",
+          "C": "Đông Nam Bộ là một hướng phối hợp, không phải hướng chủ yếu.",
+          "D": "Bắc Trung Bộ là địa bàn miền Bắc, không phải chiến trường của cuộc tiến công này."
+        }
+      },
+      "orig_n": 249,
+      "src": "c2#198"
+    },
+    {
+      "n": 38,
+      "q": "Ý nghĩa lịch sử to lớn nhất của cuộc Tiến công chiến lược năm 1972 là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Giáng đòn nặng nề vào chiến lược “Việt Nam hóa chiến tranh”"
+        },
+        {
+          "key": "B",
+          "text": "Làm phá sản hoàn toàn chiến lược “Việt Nam hóa chiến tranh”"
+        },
+        {
+          "key": "C",
+          "text": "Làm phá sản về cơ bản chiến lược “Việt Nam hóa chiến tranh”"
+        },
+        {
+          "key": "D",
+          "text": "Làm lung lay ý chí xâm lược của Mỹ"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Cuộc Tiến công chiến lược năm 1972 đã giáng đòn nặng nề vào chiến lược “Việt Nam hóa chiến tranh”, buộc Mỹ phải tuyên bố “Mỹ hóa” trở lại chiến tranh. Chiến lược này chưa bị phá sản ngay mà chỉ bị phá sản sau Hiệp định Pari (1/1973).",
+        "w": {
+          "B": "Phá sản hoàn toàn “Việt Nam hóa chiến tranh” là kết quả của giai đoạn sau, khi Mỹ phải ký Hiệp định Pari và rút quân.",
+          "C": "Phá sản về cơ bản không phải cách tổng kết chuẩn đối với năm 1972; giáo trình dùng cụm “giáng đòn nặng nề”.",
+          "D": "Làm lung lay ý chí xâm lược của Mỹ là ý nghĩa của Tổng tiến công Mậu Thân 1968."
+        }
+      },
+      "orig_n": 250,
+      "src": "c2#199"
+    },
+    {
+      "n": 39,
+      "q": "Mĩ tiến hành cuộc chiến tranh bằng không quân và hải quân phá hoại miền Bắc Việt Nam lần thứ hai với mục đích chủ yếu là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "cứu nguy cho chiến lược “Chiến tranh đặc biệt”, kết thúc chiến tranh"
+        },
+        {
+          "key": "B",
+          "text": "trả đũa việc Quân giải phóng tiến công doanh trại quân đội Mĩ ở Plây-ku"
+        },
+        {
+          "key": "C",
+          "text": "uy hiếp tinh thần, làm lung lay ý chí chống Mĩ của quân dân hai miền Nam – Bắc"
+        },
+        {
+          "key": "D",
+          "text": "cứu nguy cho chiến lược Việt Nam hóa chiến tranh, tạo thế mạnh khi đàm phán"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Tháng 4/1972, Mỹ tiến hành chiến tranh phá hoại miền Bắc lần thứ hai nhằm cứu nguy cho chiến lược “Việt Nam hóa chiến tranh” sau đòn Tiến công chiến lược 1972, đồng thời tạo thế mạnh trên bàn đàm phán Pari. Đỉnh cao là cuộc tập kích bằng B52 cuối năm 1972.",
+        "w": {
+          "A": "Cứu nguy cho “Chiến tranh đặc biệt” không đúng; chiến tranh phá hoại lần hai diễn ra năm 1972.",
+          "B": "Lấy cớ trả đũa vụ Plây-ku (2/1965) là gắn với chiến tranh phá hoại lần thứ nhất.",
+          "C": "Uy hiếp tinh thần nhân dân hai miền là một mục đích chung, không phải mục đích chủ yếu của lần thứ hai."
+        }
+      },
+      "orig_n": 252,
+      "src": "c2#200"
+    },
+    {
+      "n": 40,
+      "q": "Quyền dân tộc cơ bản của nhân dân ta được khẳng định trong Hiệp định Pari năm 1973 là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Độc lập, chủ quyền"
+        },
+        {
+          "key": "B",
+          "text": "Thống nhất, độc lập, hòa bình, toàn vẹn lãnh thổ"
+        },
+        {
+          "key": "C",
+          "text": "Toàn vẹn lãnh thổ"
+        },
+        {
+          "key": "D",
+          "text": "Độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Điều 1 của Hiệp định Pari (1973) ghi rõ Hoa Kỳ và các nước cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam. Đây là đầy đủ bốn quyền dân tộc cơ bản mà nhân dân ta đấu tranh giành được.",
+        "w": {
+          "A": "Chỉ nêu độc lập, chủ quyền là chưa đầy đủ.",
+          "B": "“Hòa bình” không nằm trong bộ quyền dân tộc cơ bản được nêu; phương án này cũng thiếu chủ quyền.",
+          "C": "Toàn vẹn lãnh thổ chỉ là một trong bốn quyền."
+        }
+      },
+      "orig_n": 253,
+      "src": "c2#201"
+    },
+    {
+      "n": 41,
+      "q": "Mỹ tiến hành cuộc đảo chính ở Campuchia vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "2/1969"
+        },
+        {
+          "key": "B",
+          "text": "3/1969"
+        },
+        {
+          "key": "C",
+          "text": "3/1970"
+        },
+        {
+          "key": "D",
+          "text": "5/1971"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Ngày 18/3/1970, Mỹ giật dây thế lực tay sai Lon Nol làm đảo chính lật đổ chính phủ trung lập Xihanúc ở Campuchia. Sự kiện này mở đường cho việc mở rộng chiến tranh, thực hiện “Đông Dương hóa chiến tranh”.",
+        "w": {
+          "A": "2/1969 không phải thời điểm diễn ra đảo chính ở Campuchia.",
+          "B": "3/1969 sai năm; cuộc đảo chính diễn ra tháng 3/1970.",
+          "D": "5/1971 sau đảo chính hơn một năm, khi Mỹ đã mở rộng chiến tranh sang Campuchia và Lào."
+        }
+      },
+      "orig_n": 254,
+      "src": "c2#202"
+    },
+    {
+      "n": 42,
+      "q": "Cuộc hành quân \"Lam Sơn 719\" của Mỹ - Nguỵ bị đánh bại vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "1970"
+        },
+        {
+          "key": "B",
+          "text": "1971"
+        },
+        {
+          "key": "C",
+          "text": "1972"
+        },
+        {
+          "key": "D",
+          "text": "1973"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Cuộc hành quân “Lam Sơn 719” nhằm vào Đường 9 – Nam Lào diễn ra từ tháng 2 đến tháng 3/1971 và bị quân dân Việt – Lào đánh bại ngay trong năm 1971. Thắng lợi này giáng đòn mạnh vào “Việt Nam hóa chiến tranh” và “Đông Dương hóa chiến tranh”.",
+        "w": {
+          "A": "Năm 1970 Mỹ mới đảo chính ở Campuchia và mở rộng chiến tranh, chưa diễn ra Lam Sơn 719.",
+          "C": "Năm 1972 là năm diễn ra cuộc Tiến công chiến lược và “Điện Biên Phủ trên không”.",
+          "D": "Năm 1973 là năm ký Hiệp định Pari."
+        }
+      },
+      "orig_n": 256,
+      "src": "c2#204"
+    },
+    {
+      "n": 43,
+      "q": "Nội dung nào sau đây KHÔNG có trong Hiệp định Pari năm 1973?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hoa Kỳ và các nước cam kết tôn trọng các quyền dân tộc cơ bản của nước ta"
+        },
+        {
+          "key": "B",
+          "text": "Hoa Kỳ rút hết quân đội, cam kết không can thiệp vào công việc nội bộ của ta"
+        },
+        {
+          "key": "C",
+          "text": "Miền Nam tự quyết định tương lai chính trị thông qua tổng tuyển cử tự do"
+        },
+        {
+          "key": "D",
+          "text": "Các bên tham chiến thực hiện tập kết, chuyển quân, chuyển giao lực lượng"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Việc các bên tập kết, chuyển quân, chuyển giao khu vực là nội dung của Hiệp định Giơnevơ (1954); Hiệp định Pari (1973) quy định ngừng bắn tại chỗ, không có tập kết chuyển quân. Vì vậy đây là nội dung không có trong Hiệp định Pari.",
+        "w": {
+          "A": "Đây là nội dung có trong Hiệp định Pari: Hoa Kỳ và các nước cam kết tôn trọng quyền dân tộc cơ bản của Việt Nam.",
+          "B": "Đây là nội dung có trong Hiệp định: Hoa Kỳ rút hết quân và cam kết không can thiệp vào công việc nội bộ.",
+          "C": "Đây là nội dung có trong Hiệp định: nhân dân miền Nam tự quyết định tương lai chính trị qua tổng tuyển cử tự do."
+        }
+      },
+      "orig_n": 283,
+      "src": "c2#228"
+    },
+    {
+      "n": 44,
+      "q": "Hiệp định Pari về chấm dứt chiến tranh lập lại hoà bình ở Việt Nam được ký khi nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "20/7/1954"
+        },
+        {
+          "key": "B",
+          "text": "22/12/1954"
+        },
+        {
+          "key": "C",
+          "text": "27/2/1973"
+        },
+        {
+          "key": "D",
+          "text": "27/1/1973"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Hiệp định Pari về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký chính thức ngày 27/1/1973, sau thắng lợi của trận “Điện Biên Phủ trên không” cuối năm 1972. Hiệp định buộc Mỹ cam kết tôn trọng các quyền dân tộc cơ bản của Việt Nam và rút hết quân khỏi miền Nam.",
+        "w": {
+          "A": "20/7/1954 (thực tế rạng sáng 21/7) là thời điểm ký Hiệp định Giơnevơ về Đông Dương, không phải Hiệp định Pari.",
+          "B": "22/12/1954 không gắn với việc ký kết hiệp định nào về chấm dứt chiến tranh ở Việt Nam.",
+          "C": "27/2/1973 là sai tháng; tháng 2–3/1973 chỉ diễn ra Hội nghị quốc tế về Việt Nam nhằm bảo đảm thi hành Hiệp định đã ký."
+        }
+      },
+      "orig_n": 205,
+      "src": "c2#160"
+    },
+    {
+      "n": 45,
+      "q": "Trong cuộc kháng chiến chống Mỹ cứu nước (1954 – 1975), nhân dân Việt Nam đã căn bản hoàn thành nhiệm vụ “đánh cho Mỹ cút” bằng thắng lợi nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cuộc Tiến công chiến lược năm 1972"
+        },
+        {
+          "key": "B",
+          "text": "Trận “Điện Biên Phủ trên không” năm 1972"
+        },
+        {
+          "key": "C",
+          "text": "Mỹ ký Hiệp định Pari năm 1973"
+        },
+        {
+          "key": "D",
+          "text": "Cuộc Tổng tiến công và nổi dậy Xuân năm 1975"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Việt Nam hóa chiến tranh, 1972 và Hiệp định Pari] Với Hiệp định Pari ký ngày 27/1/1973, Mỹ phải rút hết quân viễn chinh và quân đồng minh khỏi miền Nam, nhân dân ta căn bản hoàn thành nhiệm vụ “đánh cho Mỹ cút”. Nhiệm vụ “đánh cho ngụy nhào” được hoàn thành vào mùa Xuân 1975.",
+        "w": {
+          "A": "Tiến công chiến lược năm 1972 chỉ giáng đòn vào “Việt Nam hóa chiến tranh”, Mỹ còn “Mỹ hóa” trở lại.",
+          "B": "“Điện Biên Phủ trên không” buộc Mỹ ký hiệp định, nhưng chính Hiệp định Pari mới quy định việc Mỹ rút quân.",
+          "D": "Tổng tiến công Xuân 1975 hoàn thành nhiệm vụ “đánh cho ngụy nhào”."
+        }
+      },
+      "orig_n": 295,
+      "src": "c2#239"
+    },
+    {
+      "n": 46,
+      "q": "Trong tạm ước 14/9/1946, Việt Nam tiếp tục nhân nhượng cho Pháp một số quyền lợi về",
+      "o": [
+        {
+          "key": "A",
+          "text": "kinh tế và văn hoá"
+        },
+        {
+          "key": "B",
+          "text": "kinh tế, chính trị"
+        },
+        {
+          "key": "C",
+          "text": "chính trị, quân sự"
+        },
+        {
+          "key": "D",
+          "text": "kinh tế và quân sự"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] [★ kiến thức lặp ở 2 đề gốc] Trong Tạm ước 14-9-1946, ta tiếp tục nhân nhượng cho Pháp một số quyền lợi về kinh tế và văn hóa ở Việt Nam. Đổi lại, Pháp cam kết đình chỉ chiến sự ở Nam Bộ, tạo thêm thời gian hòa hoãn để ta chuẩn bị lực lượng.",
+        "w": {
+          "B": "Ta không nhân nhượng về chính trị vì đó là vấn đề chủ quyền.",
+          "C": "Nhân nhượng về quân sự (cho 15.000 quân Pháp ra Bắc) thuộc Hiệp định Sơ bộ 6-3, không phải Tạm ước.",
+          "D": "Tạm ước không có nhân nhượng quân sự, chỉ có kinh tế và văn hóa."
+        }
+      },
+      "orig_n": 19,
+      "src": "c2#12"
+    },
+    {
+      "n": 47,
+      "q": "Quân đội Đồng minh nào dưới đây dưới danh nghĩa giải giáp quân Nhật kéo vào nước Việt Nam từ vĩ tuyến 16 trở vào Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Pháp"
+        },
+        {
+          "key": "B",
+          "text": "Anh"
+        },
+        {
+          "key": "C",
+          "text": "Trung Hoa Dân Quốc"
+        },
+        {
+          "key": "D",
+          "text": "Mĩ."
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Theo Hội nghị Pốtxđam, quân Anh vào giải giáp quân Nhật từ vĩ tuyến 16 trở vào Nam. Quân Anh đã dung túng, tiếp tay cho thực dân Pháp nổ súng đánh chiếm Sài Gòn ngày 23-9-1945.",
+        "w": {
+          "A": "Pháp không có tư cách giải giáp quân Nhật; Pháp núp bóng quân Anh để trở lại xâm lược.",
+          "C": "Quân Trung Hoa Dân Quốc vào từ vĩ tuyến 16 trở ra Bắc.",
+          "D": "Mỹ không trực tiếp đưa quân vào Việt Nam giải giáp quân Nhật."
+        }
+      },
+      "orig_n": 4,
+      "src": "c2#2"
+    },
+    {
+      "n": 48,
+      "q": "Chọn phương án đúng nhất: Biện pháp của Đảng để đối phó với quân Trung Hoa Dân Quốc và bọn phản cách mạng ở miền Bắc là nhân nhượng cho chúng một số yêu sách về…",
+      "o": [
+        {
+          "key": "A",
+          "text": "kinh tế, chính trị"
+        },
+        {
+          "key": "B",
+          "text": "kinh tế, văn hóa"
+        },
+        {
+          "key": "C",
+          "text": "chính trị, quân sự"
+        },
+        {
+          "key": "D",
+          "text": "kinh tế, quân sự."
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Để hòa hoãn với quân Tưởng, ta nhân nhượng một số yêu sách về kinh tế (cung cấp lương thực, cho tiêu tiền “quan kim”, “quốc tệ”) và chính trị (dành cho Việt Quốc, Việt Cách 70 ghế trong Quốc hội không qua bầu cử và một số ghế bộ trưởng).",
+        "w": {
+          "B": "Nhân nhượng về kinh tế, văn hóa là nội dung Tạm ước 14-9-1946 với Pháp.",
+          "C": "Ta không nhân nhượng quân sự cho quân Tưởng.",
+          "D": "Không có nhân nhượng quân sự cho Tưởng; nhân nhượng quân sự (cho quân Pháp ra Bắc) là trong Hiệp định Sơ bộ."
+        }
+      },
+      "orig_n": 39,
+      "src": "c2#31"
+    },
+    {
+      "n": 49,
+      "q": "Ý nào sau đây là nguyên tắc quan trọng nhất của Đảng Cộng sản Đông Dương trong chính sách đối ngoại giai đoạn 1945-1946?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Tránh một lúc phải đối đầu với nhiều kẻ thù"
+        },
+        {
+          "key": "B",
+          "text": "Mềm dẻo về sách lược, cứng rắn về nguyên tắc"
+        },
+        {
+          "key": "C",
+          "text": "Không chủ động khơi mào đối đầu quân sự với đối phương"
+        },
+        {
+          "key": "D",
+          "text": "Tranh thủ thời gian hòa bình để xây dựng, củng cố lực lượng"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Trong đối ngoại 1945–1946, Đảng lấy “cứng rắn về nguyên tắc, mềm dẻo về sách lược” làm nguyên tắc chỉ đạo: giữ vững độc lập, chủ quyền nhưng linh hoạt hòa hoãn, nhân nhượng có giới hạn. Các nguyên tắc khác đều xuất phát từ nguyên tắc cốt lõi này.",
+        "w": {
+          "A": "Tránh đối đầu cùng lúc với nhiều kẻ thù là mục đích sách lược, không phải nguyên tắc quan trọng nhất.",
+          "C": "Không khơi mào xung đột chỉ là một biểu hiện của sự mềm dẻo.",
+          "D": "Tranh thủ thời gian hòa bình là mục tiêu của hòa hoãn, không phải nguyên tắc chỉ đạo."
+        },
+        "d": "Câu có thể gây tranh cãi: 'Nguyên tắc quan trọng nhất' mơ hồ: A (tránh nhiều kẻ thù), C, D đều là chủ trương trong giai đoạn này; chỉ B là câu quen thuộc nên mới được chọn."
+      },
+      "orig_n": 56,
+      "src": "c2#44"
+    },
+    {
+      "n": 50,
+      "q": "Những sách lược nhân nhượng của Đảng ta với quân Tưởng và tay sai ở miền Bắc sau Cách mạng tháng Tám năm 1945 là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cho Việt Quốc, Việt Cách tham gia Quốc hội và Chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Cung cấp lương thực, thực phẩm cho quân đội Tưởng"
+        },
+        {
+          "key": "C",
+          "text": "Chấp nhận cho quân Tưởng tiêu tiền Quan kin, Quốc tệ"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B, C"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Để tránh xung đột với quân Tưởng, Đảng nhân nhượng: cho Việt Quốc, Việt Cách tham gia Quốc hội (70 ghế không qua bầu cử) và Chính phủ, cung cấp lương thực cho quân Tưởng, chấp nhận cho tiêu tiền quan kim, quốc tệ. Vì vậy cả ba ý đều đúng.",
+        "w": {
+          "A": "Đúng nhưng chưa đủ.",
+          "B": "Đúng nhưng chưa đủ.",
+          "C": "Đúng nhưng chưa đủ."
+        }
+      },
+      "orig_n": 180,
+      "src": "c2#141"
+    },
+    {
+      "n": 51,
+      "q": "Việt Nam kí với Pháp Hiệp định Sơ bộ ngày 6/3/1946 nhằm mục đích gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam"
+        },
+        {
+          "key": "B",
+          "text": "Tạo điều kiện xây dựng đất nước sau cách mạng"
+        },
+        {
+          "key": "C",
+          "text": "Phân hóa kẻ thù, tập trung đánh kẻ thù chủ yếu"
+        },
+        {
+          "key": "D",
+          "text": "Hoàn hoãn với Pháp để đấu tranh quân sự với Trung Hoa dân quốc"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Ký Hiệp định Sơ bộ 6-3-1946, ta hòa hoãn với Pháp để gạt quân Tưởng về nước, phân hóa và cô lập kẻ thù, tránh phải đối phó cùng lúc với nhiều kẻ thù. Nhờ đó ta có thêm thời gian củng cố lực lượng, tập trung vào kẻ thù chủ yếu.",
+        "w": {
+          "A": "Hiệp định không chấm dứt chiến tranh; Pháp vẫn tiếp tục lấn chiếm và bội ước sau đó.",
+          "B": "Tranh thủ thời gian xây dựng là hệ quả, không phải mục đích cốt lõi của sách lược phân hóa kẻ thù.",
+          "D": "Ta không đấu tranh quân sự với quân Tưởng; mục đích là buộc chúng rút về nước một cách hòa bình."
+        }
+      },
+      "orig_n": 21,
+      "src": "c2#14"
+    },
+    {
+      "n": 52,
+      "q": "Sau khi ký bản Hiệp định Sơ bộ, ngày 9-3-1946, Ban thường vụ Trung ương Đảng đã ra…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chỉ thị kháng chiến kiến quốc"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ thị Hoà để tiến"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ thị Toàn quốc kháng chiến"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B, C"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Ngày 9-3-1946, ba ngày sau khi ký Hiệp định Sơ bộ, Ban Thường vụ Trung ương Đảng ra Chỉ thị “Hòa để tiến”, phân tích rõ lý do và mục đích của việc hòa hoãn với Pháp. Chỉ thị nhấn mạnh phải đề cao cảnh giác, chuẩn bị sẵn sàng kháng chiến.",
+        "w": {
+          "A": "Chỉ thị Kháng chiến kiến quốc ra ngày 25-11-1945.",
+          "C": "Chỉ thị Toàn dân kháng chiến ra ngày 12-12-1946.",
+          "D": "Chỉ có Chỉ thị “Hòa để tiến” ra ngày 9-3-1946."
+        }
+      },
+      "orig_n": 72,
+      "src": "c2#54"
+    },
+    {
+      "n": 53,
+      "q": "Sau bản Hiệp định sơ bộ, ngày 14-9 Chủ tịch Hồ Chí Minh đã thay mặt Chính phủ ký bản Tạm ước với Chính phủ Pháp với nội dung:",
+      "o": [
+        {
+          "key": "A",
+          "text": "Pháp thừa nhận các quyền dân tộc cơ bản của nước Việt Nam"
+        },
+        {
+          "key": "B",
+          "text": "Chấm dứt chiến tranh ở Việt Nam"
+        },
+        {
+          "key": "C",
+          "text": "Đình chỉ xung đột ở miền Nam và sẽ tiếp tục đàm phán vào 1-1947"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B và C"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Đáp án đúng là C. Theo giáo trình, nội dung Tạm ước 14-9-1946 chỉ gồm việc đình chỉ xung đột ở Nam Bộ và tiếp tục đàm phán (cùng việc Việt Nam nhân nhượng thêm quyền lợi kinh tế, văn hóa cho Pháp). Phương án A (Pháp thừa nhận quyền dân tộc cơ bản) thực chất là nội dung của Hiệp định Giơnevơ 1954, còn phương án B sai vì Tạm ước không chấm dứt chiến tranh ở Việt Nam (ba tháng sau kháng chiến toàn quốc bùng nổ). Do đó đáp án tổng hợp D không chính xác.",
+        "w": {
+          "A": "Pháp chỉ thừa nhận các quyền dân tộc cơ bản của Việt Nam trong Hiệp định Giơnevơ 1954.",
+          "B": "Tạm ước không chấm dứt chiến tranh; ba tháng sau kháng chiến toàn quốc bùng nổ.",
+          "D": "Đáp án này không đúng."
+        }
+      },
+      "orig_n": 73,
+      "src": "c2#55"
+    },
+    {
+      "n": 54,
+      "q": "Hiệp ước Hoa - Pháp được ký kết ở đâu?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Pari"
+        },
+        {
+          "key": "B",
+          "text": "Trùng Khánh"
+        },
+        {
+          "key": "C",
+          "text": "Hương Cảng"
+        },
+        {
+          "key": "D",
+          "text": "Ma Cao"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Hiệp ước Hoa – Pháp được ký ngày 28-2-1946 tại Trùng Khánh (Trung Quốc). Theo đó Pháp được đưa quân ra Bắc thay quân Tưởng, đổi lại Pháp trả cho Tưởng một số quyền lợi ở Trung Quốc.",
+        "w": {
+          "A": "Pari là nơi ký Hiệp định Pari năm 1973 về Việt Nam.",
+          "C": "Hương Cảng là nơi gắn với Hội nghị thành lập Đảng (2-1930).",
+          "D": "Ma Cao là nơi họp Đại hội I của Đảng (3-1935)."
+        }
+      },
+      "orig_n": 75,
+      "src": "c2#57"
+    },
+    {
+      "n": 55,
+      "q": "Nhân dân Nam bộ đứng lên kháng chiến chống thực dân Pháp xâm lược bảo vệ chính quyền cách mạng vào ngày nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "23-9-1945"
+        },
+        {
+          "key": "B",
+          "text": "23-11-1945"
+        },
+        {
+          "key": "C",
+          "text": "19-12-1946"
+        },
+        {
+          "key": "D",
+          "text": "10-12-1946"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Ngày 23/9/1945, thực dân Pháp nổ súng đánh chiếm Sài Gòn, nhân dân Nam Bộ đứng lên kháng chiến bảo vệ chính quyền cách mạng; ngày này trở thành Ngày Nam Bộ kháng chiến.",
+        "w": {
+          "B": "23/11/1945 không gắn với sự kiện Nam Bộ kháng chiến (dễ nhầm với ngày khởi nghĩa Nam Kỳ 23/11/1940).",
+          "C": "19/12/1946 là ngày toàn quốc kháng chiến.",
+          "D": "10/12/1946 không phải ngày Nam Bộ kháng chiến."
+        }
+      },
+      "orig_n": 176,
+      "src": "c2#137"
+    },
+    {
+      "n": 56,
+      "q": "Đảng ta đã phát động phong trào gì để ủng hộ nhân lực cho Nam Bộ kháng chiến chống Pháp từ ngày 23-9-1945?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Vì miền Nam \"thành đồng Tổ quốc\""
+        },
+        {
+          "key": "B",
+          "text": "Hướng về miền Nam ruột thịt"
+        },
+        {
+          "key": "C",
+          "text": "Nam tiến"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B, C"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Để chi viện cho Nam Bộ kháng chiến từ 23/9/1945, Đảng và Chính phủ phát động phong trào “Nam tiến”, nhiều đoàn quân từ miền Bắc, miền Trung lên đường vào Nam chiến đấu.",
+        "w": {
+          "A": "Danh hiệu “thành đồng Tổ quốc” được dùng để ca ngợi miền Nam, không phải tên phong trào năm 1945.",
+          "B": "“Hướng về miền Nam ruột thịt” là khẩu hiệu thời kỳ kháng chiến chống Mỹ.",
+          "D": "A và B không phải phong trào năm 1945, nên không thể chọn cả ba."
+        }
+      },
+      "orig_n": 177,
+      "src": "c2#138"
+    },
+    {
+      "n": 57,
+      "q": "Thắng lợi của quân dân Việt Nam trong cuộc chiến đấu chống thực dân Pháp ở các đô thị phía Bắc vĩ tuyến 16 (từ tháng 12/1946 đến tháng 2/1947) đã…",
+      "o": [
+        {
+          "key": "A",
+          "text": "làm thất bại ý chí xâm lược của thực dân Pháp"
+        },
+        {
+          "key": "B",
+          "text": "làm phá sản kế hoạch “đánh nhanh thắng nhanh” của thực dân Pháp"
+        },
+        {
+          "key": "C",
+          "text": "mở ra bước phát triển lớn trong cuộc kháng chiến chống thực dân Pháp"
+        },
+        {
+          "key": "D",
+          "text": "làm thất bại bước đầu kế hoạch “đánh nhanh thắng nhanh” của Pháp"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Sách lược hòa hoãn với Tưởng, Pháp và Nam Bộ kháng chiến (1945-1947)] Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16 (12-1946 đến 2-1947) giam chân địch, bảo vệ cơ quan đầu não rút lên Việt Bắc, làm thất bại bước đầu kế hoạch “đánh nhanh thắng nhanh” của Pháp. Phải đến chiến thắng Việt Bắc 1947 kế hoạch này mới phá sản.",
+        "w": {
+          "A": "Ý chí xâm lược của Pháp chỉ bị đánh bại hoàn toàn với chiến thắng Điện Biên Phủ 1954.",
+          "B": "Kế hoạch đánh nhanh thắng nhanh chỉ phá sản sau chiến thắng Việt Bắc thu – đông 1947.",
+          "C": "Bước phát triển lớn của kháng chiến là chiến thắng Biên giới 1950."
+        }
+      },
+      "orig_n": 90,
+      "src": "c2#67"
+    },
+    {
+      "n": 58,
+      "q": "Dưới chế độ thực dân phong kiến, giai cấp nông dân Việt Nam có yêu cầu bức thiết nhất là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Độc lập dân tộc"
+        },
+        {
+          "key": "B",
+          "text": "Ruộng đất"
+        },
+        {
+          "key": "C",
+          "text": "Quyền bình đẳng nam, nữ"
+        },
+        {
+          "key": "D",
+          "text": "Được giảm tô, giảm tức"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] [★ kiến thức lặp ở 3 đề gốc] Nông dân chiếm khoảng 90% dân số, bị đế quốc và phong kiến áp bức, bóc lột nặng nề; nguồn gốc mọi khổ cực của họ là ách thống trị của thực dân. Theo quan điểm của Nguyễn Ái Quốc và Cương lĩnh đầu tiên, ở một nước thuộc địa, chỉ khi giành được độc lập dân tộc thì nông dân mới có điều kiện giải quyết vấn đề ruộng đất, nên độc lập dân tộc là yêu cầu bức thiết nhất.",
+        "w": {
+          "B": "Ruộng đất là nguyện vọng thiết thân của nông dân, nhưng muốn có ruộng đất thì trước hết phải đánh đổ đế quốc giành độc lập.",
+          "C": "Bình đẳng nam nữ là yêu cầu dân chủ chung, không phải yêu cầu bức thiết nhất của nông dân.",
+          "D": "Giảm tô, giảm tức chỉ là yêu sách trước mắt, mang tính cải lương, không phải yêu cầu cơ bản nhất."
+        },
+        "d": "Câu có thể gây tranh cãi: Yêu cầu bức thiết nhất của nông dân: độc lập dân tộc (A) hay ruộng đất (B) tùy cách hiểu; GT không nêu. Nhiều ngân hàng đề chọn ruộng đất."
+      },
+      "orig_n": 6,
+      "src": "c1#5"
+    },
+    {
+      "n": 59,
+      "q": "Trong đợt khai thác thuộc địa lần thứ nhất của thực dân Pháp ở nước ta có giai cấp mới nào được hình thành?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Giai cấp tư sản"
+        },
+        {
+          "key": "B",
+          "text": "Giai cấp tư sản và công nhân"
+        },
+        {
+          "key": "C",
+          "text": "Giai cấp công nhân"
+        },
+        {
+          "key": "D",
+          "text": "Giai cấp tiểu tư sản"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] [★ kiến thức lặp ở 2 đề gốc] Trong cuộc khai thác thuộc địa lần thứ nhất, Pháp mở mỏ, xây dựng đường sắt, bến cảng, đồn điền, nhà máy, từ đó giai cấp công nhân Việt Nam ra đời. Giai cấp tư sản và tiểu tư sản chỉ mới manh nha, đến cuộc khai thác lần thứ hai (sau Chiến tranh thế giới thứ nhất) mới hình thành rõ rệt; vì thế công nhân ra đời trước tư sản.",
+        "w": {
+          "A": "Tư sản Việt Nam chỉ hình thành thành giai cấp sau Chiến tranh thế giới thứ nhất, trong cuộc khai thác lần thứ hai.",
+          "B": "Sai vì ghép cả tư sản, trong khi tư sản hình thành muộn hơn công nhân.",
+          "D": "Tiểu tư sản trở thành một tầng lớp đáng kể chủ yếu sau Chiến tranh thế giới thứ nhất."
+        }
+      },
+      "orig_n": 4,
+      "src": "c1#3"
+    },
+    {
+      "n": 60,
+      "q": "Đặc điểm nổi bật ra đời của giai cấp công nhân Việt Nam như thế nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Ra đời trước giai cấp tư sản, trong cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp"
+        },
+        {
+          "key": "B",
+          "text": "Phần lớn xuất thân từ nông dân"
+        },
+        {
+          "key": "C",
+          "text": "Chịu sự áp bức và bóc lột của đế quốc, phong kiến và tư sản"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] [★ kiến thức lặp ở 2 đề gốc] Đặc điểm nổi bật về sự ra đời của giai cấp công nhân Việt Nam là ra đời trước giai cấp tư sản dân tộc, ngay trong cuộc khai thác thuộc địa lần thứ nhất của Pháp. Đây là điểm khác với nhiều nước tư bản, nơi tư sản ra đời trước rồi mới sinh ra vô sản.",
+        "w": {
+          "B": "Xuất thân từ nông dân là đặc điểm về thành phần, nguồn gốc xã hội, không phải đặc điểm về thời điểm ra đời.",
+          "C": "Chịu nhiều tầng áp bức là đặc điểm về địa vị, không trả lời về sự ra đời.",
+          "D": "Sai vì B và C không phải đặc điểm về sự ra đời nên không thể chọn tất cả."
+        },
+        "d": "Câu có thể gây tranh cãi: 'Đặc điểm nổi bật ra đời': A, B (xuất thân nông dân - GT có nêu) đều đúng, D 'Cả a,b,c' cũng bảo vệ được; key A chọn theo ý riêng."
+      },
+      "orig_n": 8,
+      "src": "c1#7"
+    },
+    {
+      "n": 61,
+      "q": "Khi nào phong trào công nhân Việt Nam hoàn toàn trở thành một phong trào tự giác?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Năm 1920 (tổ chức công hội ở Sài Gòn được thành lập)"
+        },
+        {
+          "key": "B",
+          "text": "Năm 1925 (cuộc bãi công Ba Son)"
+        },
+        {
+          "key": "C",
+          "text": "Năm 1929 (sự ra đời ba tổ chức cộng sản)"
+        },
+        {
+          "key": "D",
+          "text": "Năm 1930 (Đảng Cộng sản Việt Nam ra đời)"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] [★ kiến thức lặp ở 2 đề gốc] Phong trào công nhân từng bước chuyển từ tự phát sang tự giác: bãi công Ba Son (8-1925) đánh dấu bước chuyển, các tổ chức cộng sản năm 1929 thúc đẩy mạnh mẽ. Chỉ khi Đảng Cộng sản Việt Nam ra đời (đầu năm 1930), giai cấp công nhân có đội tiên phong với đường lối Mác-Lênin thì phong trào mới hoàn toàn trở thành tự giác.",
+        "w": {
+          "A": "Công hội Sài Gòn (1920) do Tôn Đức Thắng tổ chức mới là bước đầu, phong trào vẫn mang tính tự phát.",
+          "B": "Bãi công Ba Son 1925 chỉ đánh dấu bước chuyển từ tự phát sang tự giác, chưa hoàn toàn tự giác.",
+          "C": "Ba tổ chức cộng sản 1929 còn phân tán, tranh giành ảnh hưởng, chưa có một đảng thống nhất lãnh đạo."
+        }
+      },
+      "orig_n": 10,
+      "src": "c1#9"
+    },
+    {
+      "n": 62,
+      "q": "Sự kiện chứng tỏ bước chuyển biến từ tự phát sang tự giác của công nhân Việt Nam…",
+      "o": [
+        {
+          "key": "A",
+          "text": "năm 1920 tổ chức công hội ở Sài Gòn được thành lập"
+        },
+        {
+          "key": "B",
+          "text": "năm 1925 cuộc bãi công nhân Ba Son"
+        },
+        {
+          "key": "C",
+          "text": "năm 1929 sự ra đời của các tổ chức cộng sản"
+        },
+        {
+          "key": "D",
+          "text": "năm 1930 Đảng Cộng sản Việt Nam ra đời"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] [★ kiến thức lặp ở 2 đề gốc] Tháng 8-1925, công nhân xưởng Ba Son (Sài Gòn) bãi công, không chịu sửa chữa tàu Misơlê chở quân sang đàn áp cách mạng Trung Quốc. Cuộc bãi công không chỉ vì quyền lợi kinh tế mà mang mục đích chính trị, đánh dấu bước chuyển từ tự phát sang tự giác của phong trào công nhân.",
+        "w": {
+          "A": "Công hội Sài Gòn (1920) mới là tổ chức sơ khai, phong trào vẫn tự phát.",
+          "C": "Các tổ chức cộng sản 1929 đánh dấu phong trào phát triển mạnh, không phải mốc bắt đầu chuyển biến.",
+          "D": "Đảng ra đời năm 1930 đánh dấu phong trào hoàn toàn tự giác, không phải bước chuyển biến."
+        }
+      },
+      "orig_n": 70,
+      "src": "c1#65"
+    },
+    {
+      "n": 63,
+      "q": "Ở Việt Nam, giai cấp có trước khi thực dân Pháp tiến hành khai thác thuộc địa là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "giai cấp nông dân, địa chủ phong kiến"
+        },
+        {
+          "key": "B",
+          "text": "giai cấp nông dân, địa chủ phong kiến, thợ thủ công"
+        },
+        {
+          "key": "C",
+          "text": "giai cấp nông dân, địa chủ phong kiến, tư sản dân tộc"
+        },
+        {
+          "key": "D",
+          "text": "giai cấp nông dân, địa chủ phong kiến, công nhân"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] Trước khi Pháp tiến hành khai thác thuộc địa, Việt Nam là xã hội phong kiến thuần nông với hai giai cấp cơ bản là địa chủ phong kiến và nông dân. Các giai cấp mới như công nhân, tư sản, tiểu tư sản chỉ xuất hiện do tác động của các cuộc khai thác thuộc địa.",
+        "w": {
+          "B": "Thợ thủ công là một tầng lớp trong xã hội phong kiến, không phải một giai cấp cơ bản riêng.",
+          "C": "Tư sản dân tộc chỉ hình thành do tác động của khai thác thuộc địa, chủ yếu sau Chiến tranh thế giới thứ nhất.",
+          "D": "Công nhân ra đời trong cuộc khai thác thuộc địa lần thứ nhất, không có từ trước."
+        }
+      },
+      "orig_n": 34,
+      "src": "c1#32"
+    },
+    {
+      "n": 64,
+      "q": "Sau khi bình định xong Việt Nam, thực dân Pháp thực hiện chính sách cai trị theo kiểu thực dân cũ ở Việt Nam biểu hiện…",
+      "o": [
+        {
+          "key": "A",
+          "text": "mọi quyền hành nắm trong tay người Pháp"
+        },
+        {
+          "key": "B",
+          "text": "dựng chính quyền bù nhìn tay sai vua quan Nam Triều để điều hành"
+        },
+        {
+          "key": "C",
+          "text": "mọi quyền hành nằm trong tay vua quan Nam Triều"
+        },
+        {
+          "key": "D",
+          "text": "lợi dụng bọn địa chủ phong kiến để thực hiện âm mưu xâm lược"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] Sau khi bình định xong, Pháp thiết lập bộ máy cai trị kiểu thực dân cũ, nắm trọn mọi quyền hành: Toàn quyền Đông Dương đứng đầu, chia Việt Nam thành ba kỳ với chế độ khác nhau. Vua quan Nam triều chỉ là bù nhìn, mọi quyền lực thực tế nằm trong tay người Pháp.",
+        "w": {
+          "B": "Bộ máy bù nhìn Nam triều có tồn tại nhưng chỉ là công cụ, không thực sự điều hành; quyền lực thực tế thuộc người Pháp.",
+          "C": "Ngược lại, vua quan Nam triều không có thực quyền.",
+          "D": "Lợi dụng địa chủ là thủ đoạn hỗ trợ, không phải biểu hiện bản chất của kiểu cai trị thực dân cũ."
+        }
+      },
+      "orig_n": 57,
+      "src": "c1#52"
+    },
+    {
+      "n": 65,
+      "q": "Một trong những đặc điểm cơ bản nhất của giai cấp công nhân Việt Nam…",
+      "o": [
+        {
+          "key": "A",
+          "text": "bị ba tầng áp bức bóc lột của đế quốc, phong kiến, tư sản dân tộc"
+        },
+        {
+          "key": "B",
+          "text": "có quan hệ tự nhiên gắn bó với giai cấp nông dân"
+        },
+        {
+          "key": "C",
+          "text": "kế thừa truyền thống yêu nước anh hùng và bất khuất của dân tộc"
+        },
+        {
+          "key": "D",
+          "text": "vừa ra đời đã tiếp thu ảnh hưởng của Cách mạng tháng 10 Nga"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] Giai cấp công nhân Việt Nam ra đời và trưởng thành khi Cách mạng Tháng Mười Nga đã thành công, nên sớm tiếp thu ảnh hưởng của cách mạng vô sản và chủ nghĩa Mác-Lênin. Đặc điểm này là cơ sở để giai cấp công nhân sớm vươn lên giành quyền lãnh đạo cách mạng; đề coi đây là đặc điểm cơ bản nhất.",
+        "w": {
+          "A": "Chịu nhiều tầng áp bức là đặc điểm có thật nhưng phổ biến với nhiều lực lượng thuộc địa, không phải điểm được đề chọn là cơ bản nhất.",
+          "B": "Gắn bó với nông dân là đặc điểm có thật nhưng là điều kiện cho liên minh công nông, không phải đặc điểm đề chọn.",
+          "C": "Kế thừa truyền thống yêu nước là đặc điểm chung của dân tộc, không riêng giai cấp công nhân."
+        },
+        "d": "Câu có thể gây tranh cãi: 'Một trong những đặc điểm cơ bản nhất': A, B, C, D đều là đặc điểm của công nhân VN trong GT; key D chọn chủ quan."
+      },
+      "orig_n": 63,
+      "src": "c1#58"
+    },
+    {
+      "n": 66,
+      "q": "Một trong những thủ đoạn chính trị của thực dân pháp nhằm nô dịch lâu dài nhân dân ta sau chiến tranh thế giới thứ nhất là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "lôi kéo mua chuộc người Việt Nam thuộc tầng lớp trên của xã hội"
+        },
+        {
+          "key": "B",
+          "text": "thâu tóm quyền lực vào tay người Pháp"
+        },
+        {
+          "key": "C",
+          "text": "thực hiện chính sách chia để trị"
+        },
+        {
+          "key": "D",
+          "text": "thực hiện chính sách ngu dân"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] Thực dân Pháp thi hành chính sách chia để trị: chia Việt Nam thành ba kỳ với ba chế độ cai trị khác nhau, chia rẽ các dân tộc, tôn giáo nhằm phá vỡ khối đoàn kết dân tộc. Đây là thủ đoạn chính trị cơ bản để nô dịch lâu dài nhân dân ta.",
+        "w": {
+          "A": "Mua chuộc tầng lớp trên là thủ đoạn phụ, phục vụ cho chính sách chính trị chung.",
+          "B": "Thâu tóm quyền lực là biểu hiện của chế độ chuyên chế, không phải thủ đoạn nô dịch lâu dài đặc trưng nhất.",
+          "D": "Chính sách ngu dân là thủ đoạn về văn hóa – giáo dục, không phải thủ đoạn chính trị."
+        },
+        "d": "Câu có thể gây tranh cãi: A (mua chuộc tầng lớp trên), B (thâu tóm quyền lực), C (chia để trị) đều là thủ đoạn chính trị; key C hợp GT nhưng các phương án khác không sai."
+      },
+      "orig_n": 66,
+      "src": "c1#61"
+    },
+    {
+      "n": 67,
+      "q": "Chính sách chia để trị của thực dân Pháp áp dụng ở Việt Nam, trong đó Nam Kỳ bị Pháp coi như…",
+      "o": [
+        {
+          "key": "A",
+          "text": "vùng đất tự trị"
+        },
+        {
+          "key": "B",
+          "text": "vùng đất thuộc Pháp"
+        },
+        {
+          "key": "C",
+          "text": "vùng đất nửa bảo hộ"
+        },
+        {
+          "key": "D",
+          "text": "vùng đất bảo hộ"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] Theo chế độ cai trị thực dân, Nam Kỳ là xứ thuộc địa (đất thuộc Pháp, cai trị trực tiếp), Bắc Kỳ là xứ nửa bảo hộ, Trung Kỳ là xứ bảo hộ. Đáp án đúng là B.",
+        "w": {
+          "A": "Pháp không cho bất kỳ xứ nào ở Việt Nam quyền tự trị.",
+          "D": "Chế độ bảo hộ áp dụng với Trung Kỳ, nơi còn triều đình nhà Nguyễn.",
+          "C": "Đáp án này không đúng."
+        }
+      },
+      "orig_n": 68,
+      "src": "c1#63"
+    },
+    {
+      "n": 68,
+      "q": "Trong cuộc khai thác thuộc địa lần thứ nhất của Pháp ở Việt Nam, giai cấp nào không đứng về phía nhân dân chống Pháp…",
+      "o": [
+        {
+          "key": "A",
+          "text": "địa chủ phong kiến nói chung"
+        },
+        {
+          "key": "B",
+          "text": "đại địa chủ phong kiến"
+        },
+        {
+          "key": "C",
+          "text": "tư sản dân tộc và tiểu tư sản"
+        },
+        {
+          "key": "D",
+          "text": "tư sản và địa chủ nói chung"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Chính sách thực dân Pháp, giai cấp và đặc điểm giai cấp công nhân VN] Theo giáo trình, chỉ một bộ phận địa chủ (chủ yếu đại địa chủ) cấu kết, làm tay sai cho Pháp; bộ phận địa chủ vừa và nhỏ vẫn có tinh thần dân tộc. Đáp án đúng nhất là B (đại địa chủ phong kiến), không phải A (địa chủ phong kiến nói chung).",
+        "w": {
+          "C": "Tư sản dân tộc và tiểu tư sản có tinh thần yêu nước, đứng về phía nhân dân ở những mức độ khác nhau.",
+          "D": "Gộp cả tư sản nói chung là không chính xác, vì tư sản dân tộc vẫn có tinh thần chống đế quốc.",
+          "A": "Đáp án này không đúng."
+        }
+      },
+      "orig_n": 71,
+      "src": "c1#66"
+    },
+    {
+      "n": 69,
+      "q": "Trong cao trào vận động cứu nước 1939-1945, chiến khu cách mạng được xây dựng ở vùng Chí Linh - Đông Triều có tên là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Trần Hưng Đạo"
+        },
+        {
+          "key": "B",
+          "text": "Hoàng Hoa Thám"
+        },
+        {
+          "key": "C",
+          "text": "Lê Lợi"
+        },
+        {
+          "key": "D",
+          "text": "Quang Trung"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] [★ kiến thức lặp ở 2 đề gốc] Hội nghị quân sự cách mạng Bắc Kỳ (4/1945) quyết định xây dựng 7 chiến khu, trong đó chiến khu ở vùng Đông Triều – Chí Linh (Quảng Ninh, Hải Dương) mang tên Trần Hưng Đạo. Vùng này gắn với chiến công của Trần Hưng Đạo nên được đặt tên như vậy; chiến khu còn gọi là Đệ tứ chiến khu.",
+        "w": {
+          "B": "Chiến khu Hoàng Hoa Thám ở vùng Bắc Giang, gắn với quê hương cuộc khởi nghĩa Yên Thế.",
+          "C": "Lê Lợi là tên một chiến khu khác trong hệ thống 7 chiến khu, không phải chiến khu vùng Đông Triều – Chí Linh.",
+          "D": "Chiến khu Quang Trung là tên của chiến khu Hòa – Ninh – Thanh."
+        }
+      },
+      "orig_n": 214,
+      "src": "c1#153"
+    },
+    {
+      "n": 70,
+      "q": "Cuộc khởi nghĩa Bắc Sơn nổ ra ngày nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "22/9/1940"
+        },
+        {
+          "key": "B",
+          "text": "27/9/1940"
+        },
+        {
+          "key": "C",
+          "text": "23/11/1940"
+        },
+        {
+          "key": "D",
+          "text": "20/11/1940"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Ngày 27/9/1940, lợi dụng quân Pháp thua chạy qua Bắc Sơn khi Nhật đánh Lạng Sơn, Đảng bộ địa phương lãnh đạo nhân dân Bắc Sơn khởi nghĩa. Cuộc khởi nghĩa bị đàn áp nhưng để lại đội du kích Bắc Sơn, sau phát triển thành Cứu quốc quân.",
+        "w": {
+          "A": "22/9/1940 là ngày Nhật đánh vào Lạng Sơn, sự kiện mở đường cho khởi nghĩa Bắc Sơn vài ngày sau.",
+          "C": "23/11/1940 là ngày nổ ra khởi nghĩa Nam Kỳ.",
+          "D": "20/11/1940 không phải ngày khởi nghĩa Bắc Sơn; dễ nhầm với thời điểm Hội nghị Trung ương 7 họp."
+        }
+      },
+      "orig_n": 197,
+      "src": "c1#137"
+    },
+    {
+      "n": 71,
+      "q": "Lá cờ đỏ sao vàng lần đầu tiên xuất hiện trong cuộc khởi nghĩa nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Khởi nghĩa Bắc Sơn"
+        },
+        {
+          "key": "B",
+          "text": "Khởi nghĩa Ba Tơ"
+        },
+        {
+          "key": "C",
+          "text": "Khởi nghĩa Nam Kì"
+        },
+        {
+          "key": "D",
+          "text": "Binh biến Đô Lương"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Lá cờ đỏ sao vàng lần đầu xuất hiện trong khởi nghĩa Nam Kỳ (23/11/1940). Năm 1941, Hội nghị Trung ương 8 chọn cờ đỏ sao vàng làm cờ của Mặt trận Việt Minh, và Quốc dân Đại hội Tân Trào (8/1945) quyết định đây là Quốc kỳ.",
+        "w": {
+          "A": "Khởi nghĩa Bắc Sơn (27/9/1940) để lại đội du kích Bắc Sơn, không gắn với sự ra đời của cờ đỏ sao vàng.",
+          "B": "Khởi nghĩa Ba Tơ (3/1945, Quảng Ngãi) diễn ra sau khi cờ đỏ sao vàng đã xuất hiện từ lâu.",
+          "D": "Binh biến Đô Lương (13/1/1941) là cuộc nổi dậy của binh lính do Đội Cung lãnh đạo, không gắn với lá cờ này."
+        }
+      },
+      "orig_n": 203,
+      "src": "c1#143"
+    },
+    {
+      "n": 72,
+      "q": "Một đội vũ trang nhỏ được thành lập ở Cao Bằng gồm 12 chiến sĩ được thành lập vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đầu năm 1941"
+        },
+        {
+          "key": "B",
+          "text": "Cuối năm 1941"
+        },
+        {
+          "key": "C",
+          "text": "Đầu năm 1944"
+        },
+        {
+          "key": "D",
+          "text": "Cuối năm 1944"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Theo đáp án của đề, đầu năm 1941, sau khi Nguyễn Ái Quốc về nước (28/1/1941) và xây dựng căn cứ Cao Bằng, một đội vũ trang nhỏ gồm 12 chiến sĩ được thành lập ở Cao Bằng. Đây là một trong những lực lượng vũ trang đầu tiên ở căn cứ Cao Bằng, bên cạnh đội du kích Bắc Sơn.",
+        "w": {
+          "B": "Cuối năm 1941 không phải mốc được đề xác định cho đội vũ trang 12 chiến sĩ.",
+          "C": "Đầu năm 1944 gắn với việc phát triển các đội tự vệ, du kích ở Cao – Bắc – Lạng, không phải mốc của đội 12 người.",
+          "D": "Cuối năm 1944 là lúc thành lập Đội Việt Nam Tuyên truyền giải phóng quân (22/12/1944) gồm 34 chiến sĩ."
+        }
+      },
+      "orig_n": 206,
+      "src": "c1#146"
+    },
+    {
+      "n": 73,
+      "q": "Việt Nam Giải phóng quân được thành lập vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "tháng 9-1940"
+        },
+        {
+          "key": "B",
+          "text": "tháng 12-1941"
+        },
+        {
+          "key": "C",
+          "text": "tháng 12-1944"
+        },
+        {
+          "key": "D",
+          "text": "tháng 5-1945"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Tháng 5/1945 (ngày 15/5/1945), Hội nghị quân sự cách mạng Bắc Kỳ chủ trương thống nhất Việt Nam Tuyên truyền giải phóng quân và Cứu quốc quân thành Việt Nam Giải phóng quân. Đây là lực lượng vũ trang chủ lực trong Tổng khởi nghĩa tháng Tám.",
+        "w": {
+          "A": "Tháng 9/1940 gắn với khởi nghĩa Bắc Sơn và sự ra đời đội du kích Bắc Sơn.",
+          "B": "Tháng 12/1941 không gắn với sự ra đời Việt Nam Giải phóng quân.",
+          "C": "Tháng 12/1944 là lúc thành lập Đội Việt Nam Tuyên truyền giải phóng quân, tiền thân của Việt Nam Giải phóng quân."
+        }
+      },
+      "orig_n": 209,
+      "src": "c1#149"
+    },
+    {
+      "n": 74,
+      "q": "Hội văn hoá cứu quốc được thành lập vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Năm 1941"
+        },
+        {
+          "key": "B",
+          "text": "Năm 1943"
+        },
+        {
+          "key": "C",
+          "text": "Năm 1944"
+        },
+        {
+          "key": "D",
+          "text": "Năm 1945"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Sau khi Đề cương văn hóa Việt Nam được thông qua (Hội nghị Thường vụ 2/1943), Hội Văn hóa cứu quốc Việt Nam được thành lập năm 1943 và gia nhập Mặt trận Việt Minh. Hội tập hợp trí thức, văn nghệ sĩ yêu nước vào sự nghiệp cứu quốc.",
+        "w": {
+          "A": "Năm 1941 Việt Minh mới ra đời, các hội cứu quốc của công nhân, nông dân, thanh niên được thành lập trước.",
+          "C": "Năm 1944 là năm Đảng Dân chủ Việt Nam ra đời và Đội Việt Nam Tuyên truyền giải phóng quân thành lập.",
+          "D": "Năm 1945 là thời kỳ cao trào kháng Nhật và Tổng khởi nghĩa, Hội Văn hóa cứu quốc đã hoạt động từ trước."
+        },
+        "d": "Câu có thể gây tranh cãi: GT ghi 'Cuối năm 1944, Hội Văn hóa Cứu quốc ra đời' (đáp án C) trong khi key là 1943 (B); nguồn khác ghi 1943."
+      },
+      "orig_n": 213,
+      "src": "c1#152"
+    },
+    {
+      "n": 75,
+      "q": "Chiến khu Hoà - Ninh - Thanh còn có tên là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Trần Hưng Đạo"
+        },
+        {
+          "key": "B",
+          "text": "Hoàng Hoa Thám"
+        },
+        {
+          "key": "C",
+          "text": "Lê Lợi"
+        },
+        {
+          "key": "D",
+          "text": "Quang Trung"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Chiến khu Hòa – Ninh – Thanh (Hòa Bình, Ninh Bình, Thanh Hóa) được đặt tên là chiến khu Quang Trung, theo quyết định của Hội nghị quân sự cách mạng Bắc Kỳ (4/1945). Tên gọi này gắn với hành trình hành quân ra Bắc của Quang Trung qua vùng Ninh Bình, Thanh Hóa.",
+        "w": {
+          "A": "Trần Hưng Đạo là tên chiến khu Đông Triều – Chí Linh (Đệ tứ chiến khu).",
+          "B": "Hoàng Hoa Thám là tên chiến khu vùng Bắc Giang.",
+          "C": "Lê Lợi không phải tên chính thức của chiến khu Hòa – Ninh – Thanh theo đề."
+        }
+      },
+      "orig_n": 215,
+      "src": "c1#154"
+    },
+    {
+      "n": 76,
+      "q": "Hội nghị quân sự cách mạng Bắc Kỳ chủ trương thành lập chiến khu cách mạng nào ở Nam Kỳ?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Trưng Trắc"
+        },
+        {
+          "key": "B",
+          "text": "Phan Đình Phùng"
+        },
+        {
+          "key": "C",
+          "text": "Nguyễn Tri Phương"
+        },
+        {
+          "key": "D",
+          "text": "Hoàng Hoa Thám"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Hội nghị quân sự cách mạng Bắc Kỳ (4/1945) chủ trương xây dựng 7 chiến khu trong cả nước, trong đó chiến khu ở Nam Kỳ mang tên Nguyễn Tri Phương. Tên gọi gắn với vị danh tướng chỉ huy chống Pháp ở Gia Định, Nam Kỳ.",
+        "w": {
+          "A": "Chiến khu Trưng Trắc thuộc Trung Kỳ, không phải Nam Kỳ.",
+          "B": "Chiến khu Phan Đình Phùng ở Trung Kỳ, gắn với quê hương lãnh tụ khởi nghĩa Hương Khê.",
+          "D": "Chiến khu Hoàng Hoa Thám ở Bắc Kỳ (Bắc Giang)."
+        }
+      },
+      "orig_n": 219,
+      "src": "c1#157"
+    },
+    {
+      "n": 77,
+      "q": "Từ tháng 6 - 1945, căn cứ địa chính của cách mạng Việt Nam là",
+      "o": [
+        {
+          "key": "A",
+          "text": "căn cứ địa Bắc Sơn - Võ Nhai"
+        },
+        {
+          "key": "B",
+          "text": "căn cứ địa Cao Bằng"
+        },
+        {
+          "key": "C",
+          "text": "khu Giải Phóng Việt Bắc"
+        },
+        {
+          "key": "D",
+          "text": "chiến khu Tân Trào"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Ngày 4/6/1945, Khu giải phóng Việt Bắc được thành lập, gồm phần lớn các tỉnh Cao Bằng, Bắc Cạn, Lạng Sơn, Hà Giang, Tuyên Quang, Thái Nguyên. Từ đó Khu giải phóng trở thành căn cứ địa chính của cách mạng cả nước, thủ đô là Tân Trào.",
+        "w": {
+          "A": "Căn cứ Bắc Sơn – Võ Nhai là căn cứ địa đầu tiên (1940–1941), về sau được hợp nhất vào Khu giải phóng.",
+          "B": "Căn cứ Cao Bằng là căn cứ từ 1941, đến 6/1945 đã trở thành một bộ phận của Khu giải phóng Việt Bắc.",
+          "D": "Tân Trào là thủ đô của Khu giải phóng chứ không phải toàn bộ căn cứ địa chính."
+        }
+      },
+      "orig_n": 238,
+      "src": "c1#174"
+    },
+    {
+      "n": 78,
+      "q": "Trong thời kì 1939-1945, căn cứ địa đầu tiên của cách mạng Việt Nam là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cao Bằng"
+        },
+        {
+          "key": "B",
+          "text": "Bắc Sơn-Võ Nhai"
+        },
+        {
+          "key": "C",
+          "text": "Việt Bắc"
+        },
+        {
+          "key": "D",
+          "text": "Cao - Bắc - Lạng"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Sau khởi nghĩa Bắc Sơn (9/1940), Hội nghị Trung ương 7 (11/1940) chủ trương duy trì đội du kích Bắc Sơn, xây dựng vùng Bắc Sơn – Võ Nhai thành căn cứ địa. Đây là căn cứ địa đầu tiên của cách mạng Việt Nam thời kỳ 1939–1945.",
+        "w": {
+          "A": "Căn cứ Cao Bằng được Nguyễn Ái Quốc xây dựng từ đầu năm 1941, sau Bắc Sơn – Võ Nhai.",
+          "C": "Việt Bắc (Khu giải phóng) hình thành ngày 4/6/1945, muộn hơn nhiều.",
+          "D": "Cao – Bắc – Lạng là vùng căn cứ mở rộng từ Cao Bằng về sau, không phải căn cứ đầu tiên."
+        }
+      },
+      "orig_n": 244,
+      "src": "c1#178"
+    },
+    {
+      "n": 79,
+      "q": "Ngày 4-6-1945, theo chỉ thị của Hồ Chí Minh, khu giải phóng Việt Bắc được thành lập với thủ đô của khu giải phóng là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Bắc Cạn"
+        },
+        {
+          "key": "B",
+          "text": "Pắc Bó"
+        },
+        {
+          "key": "C",
+          "text": "Tân Trào"
+        },
+        {
+          "key": "D",
+          "text": "Cao Bằng"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Xây dựng lực lượng, căn cứ địa và các khởi nghĩa vũ trang 1940-1945] Ngày 4/6/1945, theo chỉ thị của Hồ Chí Minh, Khu giải phóng Việt Bắc được thành lập với thủ đô là Tân Trào (Sơn Dương, Tuyên Quang). Tân Trào sau đó là nơi họp Hội nghị toàn quốc của Đảng và Quốc dân Đại hội tháng 8/1945.",
+        "w": {
+          "A": "Bắc Cạn là một tỉnh trong Khu giải phóng, không phải thủ đô của khu.",
+          "B": "Pác Bó là nơi Nguyễn Ái Quốc ở khi về nước (1941) và họp Hội nghị Trung ương 8, không phải thủ đô Khu giải phóng.",
+          "D": "Cao Bằng là căn cứ từ 1941, là một tỉnh trong Khu giải phóng chứ không phải thủ đô."
+        }
+      },
+      "orig_n": 253,
+      "src": "c1#185"
+    },
+    {
+      "n": 80,
+      "q": "Nhiệm vụ hàng đầu của nhân dân ta trong quá trình kháng chiến chống thực dân Pháp:",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chống đế quốc giành độc lập dân tộc"
+        },
+        {
+          "key": "B",
+          "text": "Xoá bỏ những tàn tích phong kiến đem lại ruộng đất cho nông dân"
+        },
+        {
+          "key": "C",
+          "text": "Xây dựng chế độ dân chủ mới"
+        },
+        {
+          "key": "D",
+          "text": "Cả ba phương án trên"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] [★ kiến thức lặp ở 2 đề gốc] Trong kháng chiến chống Pháp, Đảng xác định nhiệm vụ chống đế quốc, giành độc lập dân tộc là nhiệm vụ hàng đầu, các nhiệm vụ dân chủ phải phục tùng nhiệm vụ giải phóng dân tộc. Kẻ thù chính lúc này là thực dân Pháp xâm lược.",
+        "w": {
+          "B": "Xóa bỏ tàn tích phong kiến là nhiệm vụ quan trọng nhưng thực hiện từng bước, phục tùng nhiệm vụ chống đế quốc.",
+          "C": "Xây dựng chế độ dân chủ mới là nhiệm vụ đi kèm, không phải nhiệm vụ hàng đầu.",
+          "D": "Không thể chọn cả ba vì câu hỏi yêu cầu nhiệm vụ hàng đầu, chỉ có chống đế quốc giữ vị trí đó."
+        }
+      },
+      "orig_n": 9,
+      "src": "c2#6"
+    },
+    {
+      "n": 81,
+      "q": "Sau Cách mạng tháng Tám đến 1954 kẻ thù chính của nhân dân Việt Nam là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Pháp"
+        },
+        {
+          "key": "B",
+          "text": "Anh"
+        },
+        {
+          "key": "C",
+          "text": "Mĩ"
+        },
+        {
+          "key": "D",
+          "text": "Nhật Bản"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] [★ kiến thức lặp ở 2 đề gốc] Từ sau Cách mạng tháng Tám đến năm 1954, thực dân Pháp là kẻ thù chính của nhân dân Việt Nam. Chỉ thị Kháng chiến kiến quốc (25-11-1945) đã xác định rõ: kẻ thù chính là thực dân Pháp xâm lược.",
+        "w": {
+          "B": "Quân Anh chỉ vào giải giáp quân Nhật và rút đi đầu năm 1946.",
+          "C": "Mỹ can thiệp ngày càng sâu nhưng chỉ trở thành kẻ thù chính sau năm 1954.",
+          "D": "Phát xít Nhật đã đầu hàng Đồng minh tháng 8-1945."
+        }
+      },
+      "orig_n": 53,
+      "src": "c2#41"
+    },
+    {
+      "n": 82,
+      "q": "Sau Cách mạng tháng Tám năm 1945, ngân sách nhà nước trống rỗng, kho bạc của nhà nước Việt Nam còn khoảng…",
+      "o": [
+        {
+          "key": "A",
+          "text": "hơn 3,1 triệu đồng"
+        },
+        {
+          "key": "B",
+          "text": "hơn 1,2 triệu đồng"
+        },
+        {
+          "key": "C",
+          "text": "hơn 2,1 triệu đồng"
+        },
+        {
+          "key": "D",
+          "text": "hơn 2,2 triệu đồng"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Sau Cách mạng tháng Tám, ngân khố trống rỗng, kho bạc chỉ còn hơn 1,2 triệu đồng, trong đó gần một nửa là tiền rách. Đây là một biểu hiện của khó khăn tài chính trong tình thế “ngàn cân treo sợi tóc”.",
+        "w": {
+          "A": "Con số 3,1 triệu đồng không đúng với số liệu tồn quỹ kho bạc năm 1945.",
+          "C": "Con số 2,1 triệu đồng không đúng, kho bạc chỉ còn hơn 1,2 triệu đồng.",
+          "D": "Con số 2,2 triệu đồng không đúng, kho bạc chỉ còn hơn 1,2 triệu đồng."
+        }
+      },
+      "orig_n": 6,
+      "src": "c2#3"
+    },
+    {
+      "n": 83,
+      "q": "Để khắc phục tình trạng khó khăn về tài chính sau Cách mạng tháng Tám năm 1945, Chính phủ nước Việt Nam Dân chủ Cộng hòa kêu gọi…",
+      "o": [
+        {
+          "key": "A",
+          "text": "cải cách ruộng đất và thực hành tiết kiệm"
+        },
+        {
+          "key": "B",
+          "text": "nhân dân cả nước thực hiện “Ngày đồng tâm”"
+        },
+        {
+          "key": "C",
+          "text": "nhân dân thực hiện phong trào tăng gia sản xuất"
+        },
+        {
+          "key": "D",
+          "text": "tinh thần tự nguyện đóng góp của nhân dân"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Để khắc phục khó khăn tài chính, Chính phủ dựa vào tinh thần tự nguyện đóng góp của nhân dân qua “Quỹ độc lập” và “Tuần lễ vàng”, thu được khoảng 370 kg vàng và hàng chục triệu đồng. Sau đó ta phát hành tiền Việt Nam (từ 1946).",
+        "w": {
+          "A": "Cải cách ruộng đất là chủ trương của những năm 1953–1956, không nhằm giải quyết tài chính năm 1945.",
+          "B": "“Ngày đồng tâm” là phong trào nhịn ăn để cứu đói, không phải giải quyết tài chính.",
+          "C": "Tăng gia sản xuất là biện pháp cơ bản để chống nạn đói."
+        },
+        "d": "Câu có thể gây tranh cãi: Phương án C (tăng gia sản xuất) cũng là biện pháp Chính phủ kêu gọi; D (tự nguyện đóng góp) chỉ đúng nếu hiểu đúng theo Quỹ độc lập/Tuần lễ vàng; trùng ý câu 31 rõ hơn."
+      },
+      "orig_n": 32,
+      "src": "c2#25"
+    },
+    {
+      "n": 84,
+      "q": "Sau Cách mạng tháng Tám năm 1945, Đảng và nhân dân đã thực hiện biện pháp mang tính chất hàng đầu và lâu dài để giải quyết căn bản nạn đói là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "quyên góp, điều hòa thóc gạo giữa các địa phương trong cả nước"
+        },
+        {
+          "key": "B",
+          "text": "nghiêm trị những người đầu cơ, tích trữ gạo"
+        },
+        {
+          "key": "C",
+          "text": "kêu gọi “tăng gia sản xuất! tăng gia sản xuất ngay! tăng gia sản xuất nữa!”"
+        },
+        {
+          "key": "D",
+          "text": "phát động phong trào “nhường cơm sẻ áo”, “ hũ gạo cứu đói”…"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Biện pháp hàng đầu và lâu dài để giải quyết căn bản nạn đói là tăng gia sản xuất, theo lời kêu gọi của Chủ tịch Hồ Chí Minh: “Tăng gia sản xuất! Tăng gia sản xuất ngay! Tăng gia sản xuất nữa!”. Nhờ đó sản xuất nông nghiệp phục hồi nhanh, nạn đói cơ bản bị đẩy lùi.",
+        "w": {
+          "A": "Quyên góp, điều hòa thóc gạo chỉ là biện pháp cấp thời, trước mắt.",
+          "B": "Nghiêm trị đầu cơ, tích trữ là biện pháp hỗ trợ, không tạo ra thêm lương thực.",
+          "D": "“Nhường cơm sẻ áo”, “Hũ gạo cứu đói” là biện pháp cứu trợ tạm thời."
+        }
+      },
+      "orig_n": 41,
+      "src": "c2#32"
+    },
+    {
+      "n": 85,
+      "q": "Chỉ thị kháng chiến, kiến quốc đã xác định khẩu hiệu cách mạng Việt Nam sau cách mạng tháng Tám -1945:",
+      "o": [
+        {
+          "key": "A",
+          "text": "Dân tộc giải phóng"
+        },
+        {
+          "key": "B",
+          "text": "Thành lập chính quyền cách mạng"
+        },
+        {
+          "key": "C",
+          "text": "Dân tộc trên hết, Tổ quốc trên hết"
+        },
+        {
+          "key": "D",
+          "text": "Đoàn kết dân tộc và thế giới"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Chỉ thị “Kháng chiến kiến quốc” (25/11/1945) nêu khẩu hiệu “Dân tộc trên hết, Tổ quốc trên hết”, xác định cách mạng vẫn là cách mạng dân tộc giải phóng, lợi ích dân tộc đặt lên hàng đầu.",
+        "w": {
+          "A": "Đây là tính chất cuộc cách mạng được Chỉ thị khẳng định, không phải khẩu hiệu.",
+          "B": "Thành lập chính quyền là nhiệm vụ đã hoàn thành trong Cách mạng tháng Tám.",
+          "D": "Không phải khẩu hiệu được nêu trong Chỉ thị."
+        }
+      },
+      "orig_n": 172,
+      "src": "c2#133"
+    },
+    {
+      "n": 86,
+      "q": "Hà Nội được xác định là thủ đô của nước Việt Nam dân chủ cộng hoà vào năm nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Năm 1945"
+        },
+        {
+          "key": "B",
+          "text": "Năm 1946"
+        },
+        {
+          "key": "C",
+          "text": "Năm 1954"
+        },
+        {
+          "key": "D",
+          "text": "Năm 1930"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Hiến pháp năm 1946 (thông qua ngày 9/11/1946), bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa, quy định Thủ đô đặt ở Hà Nội.",
+        "w": {
+          "A": "Năm 1945 Hà Nội là nơi đọc Tuyên ngôn độc lập nhưng chưa được xác định bằng văn bản hiến định là thủ đô.",
+          "C": "Năm 1954 là năm giải phóng Thủ đô, khi Hà Nội đã là thủ đô từ trước.",
+          "D": "Năm 1930 chưa có nước Việt Nam Dân chủ Cộng hòa."
+        }
+      },
+      "orig_n": 178,
+      "src": "c2#139"
+    },
+    {
+      "n": 87,
+      "q": "Để gạt mũi nhọn tiến công của kẻ thù, Đảng ta đã tuyên bố tự giải tán vào ngày tháng năm nào và lấy tên gọi là gì?",
+      "o": [
+        {
+          "key": "A",
+          "text": "2.9.1945 - Đảng Cộng sản Đông Dương"
+        },
+        {
+          "key": "B",
+          "text": "25-11-1945 - Hội nghiên cứu Chủ nghĩa Mác - Lênin"
+        },
+        {
+          "key": "C",
+          "text": "3-2-1946 - Đảng Lao động Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "11-11-1945- Hội nghiên cứu Chủ nghĩa Mác ở Đông Dương"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Ngày 11/11/1945, để tránh mũi nhọn tấn công của kẻ thù, Đảng tuyên bố “tự giải tán”, thực chất rút vào hoạt động bí mật, chỉ để một bộ phận công khai dưới tên “Hội nghiên cứu chủ nghĩa Mác ở Đông Dương”.",
+        "w": {
+          "A": "2/9/1945 là ngày Tuyên ngôn độc lập; Đảng Cộng sản Đông Dương là tên Đảng từ 10/1930, không phải tên công khai mới.",
+          "B": "25/11/1945 là ngày ra Chỉ thị “Kháng chiến kiến quốc”; tên hội cũng sai.",
+          "C": "Tên Đảng Lao động Việt Nam có từ Đại hội II (2/1951); ngày 3/2/1946 cũng không phải ngày “tự giải tán”."
+        }
+      },
+      "orig_n": 179,
+      "src": "c2#140"
+    },
+    {
+      "n": 88,
+      "q": "Cuộc tổng tuyển cử đầu tiên bầu Quốc hội nước Việt Nam Dân chủ Cộng hòa diễn ra vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Ngày 6/1/1945"
+        },
+        {
+          "key": "B",
+          "text": "Ngày 6/1/1946"
+        },
+        {
+          "key": "C",
+          "text": "Ngày 6/1/1947"
+        },
+        {
+          "key": "D",
+          "text": "Ngày 6/1/1948"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Ngày 6-1-1946, cuộc Tổng tuyển cử đầu tiên bầu Quốc hội nước Việt Nam Dân chủ Cộng hòa diễn ra trong cả nước, hơn 89% cử tri đi bầu. Quốc hội khóa I bầu ra 333 đại biểu, khẳng định tính hợp pháp của chính quyền cách mạng.",
+        "w": {
+          "A": "Ngày 6-1-1945 nước Việt Nam Dân chủ Cộng hòa chưa ra đời.",
+          "C": "Ngày 6-1-1947 đất nước đã bước vào kháng chiến toàn quốc.",
+          "D": "Ngày 6-1-1948 không gắn với cuộc tổng tuyển cử nào."
+        }
+      },
+      "orig_n": 12,
+      "src": "c2#9"
+    },
+    {
+      "n": 89,
+      "q": "Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được Quốc hội thông qua vào thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "9/1946"
+        },
+        {
+          "key": "B",
+          "text": "10/1946"
+        },
+        {
+          "key": "C",
+          "text": "11/1946"
+        },
+        {
+          "key": "D",
+          "text": "12/1946"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Ngày 9-11-1946, tại kỳ họp thứ hai, Quốc hội khóa I thông qua bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa. Đây là cơ sở pháp lý quan trọng của chính quyền cách mạng.",
+        "w": {
+          "A": "Tháng 9-1946 Chủ tịch Hồ Chí Minh đang ở Pháp, ký Tạm ước 14-9.",
+          "B": "Tháng 10-1946 kỳ họp thứ hai của Quốc hội mới bắt đầu (28-10), chưa thông qua Hiến pháp.",
+          "D": "Tháng 12-1946 cả nước bước vào kháng chiến toàn quốc."
+        }
+      },
+      "orig_n": 22,
+      "src": "c2#15"
+    },
+    {
+      "n": 90,
+      "q": "Nhằm xây dựng và củng cố chính quyền cách mạng, tháng 5/1946 lực lượng vũ trang của Việt Nam được đổi tên thành…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Việt Nam giải phóng quân"
+        },
+        {
+          "key": "B",
+          "text": "Quân đội nhân dân Việt Nam"
+        },
+        {
+          "key": "C",
+          "text": "Vệ quốc đoàn"
+        },
+        {
+          "key": "D",
+          "text": "Quân đội quốc gia Việt Nam"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Xây dựng chính quyền, giặc đói – giặc dốt – tài chính (1945-1946)] Ngày 22-5-1946, Vệ quốc đoàn được đổi tên thành Quân đội quốc gia Việt Nam, nhằm xây dựng lực lượng vũ trang chính quy cho chính quyền cách mạng. Đến năm 1950 mới đổi thành Quân đội nhân dân Việt Nam.",
+        "w": {
+          "A": "Việt Nam Giải phóng quân ra đời tháng 5-1945 do hợp nhất Cứu quốc quân và Việt Nam Tuyên truyền Giải phóng quân.",
+          "B": "Tên Quân đội nhân dân Việt Nam được dùng từ năm 1950.",
+          "C": "Vệ quốc đoàn là tên gọi sau Cách mạng tháng Tám, chính là tên được đổi đi vào tháng 5-1946."
+        }
+      },
+      "orig_n": 25,
+      "src": "c2#18"
+    },
+    {
+      "n": 91,
+      "q": "Tháng 3-1951, Đại Hội thống nhất Việt Minh và Liên Việt thành…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Mặt trận Việt Nam cách mạng thanh niên"
+        },
+        {
+          "key": "B",
+          "text": "Mặt trận Việt Minh"
+        },
+        {
+          "key": "C",
+          "text": "Mặt trận Tổ Quốc"
+        },
+        {
+          "key": "D",
+          "text": "Mặt trận Liên hiệp quốc dân Việt Nam (Liên Việt)"
+        }
+      ],
+      "a": "D",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] [★ kiến thức lặp ở 3 đề gốc] Tháng 3-1951, Đại hội thống nhất Việt Minh và Liên Việt lập ra Mặt trận Liên hiệp quốc dân Việt Nam (Mặt trận Liên Việt). Mặt trận này tập hợp rộng rãi mọi tầng lớp nhân dân vào cuộc kháng chiến.",
+        "w": {
+          "A": "Việt Nam Cách mạng Thanh niên là tổ chức do Nguyễn Ái Quốc lập năm 1925, không phải mặt trận.",
+          "B": "Mặt trận Việt Minh là một trong hai tổ chức được hợp nhất chứ không phải kết quả.",
+          "C": "Mặt trận Tổ quốc Việt Nam được thành lập tháng 9-1955."
+        }
+      },
+      "orig_n": 20,
+      "src": "c2#13"
+    },
+    {
+      "n": 92,
+      "q": "Thời gian và địa điểm diễn ra Đại hội Đảng toàn quốc lần thứ hai là…",
+      "o": [
+        {
+          "key": "A",
+          "text": "Tháng 3-1935, tại Ma Cao, Trung Quốc"
+        },
+        {
+          "key": "B",
+          "text": "Tháng 2-1950, tại Tân Trào, Tuyên Quang"
+        },
+        {
+          "key": "C",
+          "text": "Tháng 2-1951, tại Vinh Quang, Chiêm Hoá, Tuyên Quang"
+        },
+        {
+          "key": "D",
+          "text": "Tháng 3-1951, tại Việt Bắc"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] [★ kiến thức lặp ở 3 đề gốc] Đại hội đại biểu toàn quốc lần thứ II của Đảng họp từ ngày 11 đến 19-2-1951 tại thôn Chinh, xã Kim Bình (không phải 'Vinh Quang'), huyện Chiêm Hóa, tỉnh Tuyên Quang, theo đúng giáo trình (tr.56). Mốc thời gian 2-1951 trong đáp án C là đúng, nhưng tên địa danh cụ thể trong phương án cần sửa lại là Kim Bình.",
+        "w": {
+          "A": "Tháng 3-1935 tại Ma Cao là Đại hội lần thứ I của Đảng.",
+          "B": "Tháng 2-1950 không có Đại hội Đảng; Tân Trào gắn với Hội nghị toàn quốc và Quốc dân Đại hội tháng 8-1945.",
+          "D": "Tháng 3-1951 ở Việt Bắc là Đại hội thống nhất Việt Minh – Liên Việt."
+        }
+      },
+      "orig_n": 34,
+      "src": "c2#27"
+    },
+    {
+      "n": 93,
+      "q": "Đại hội Đảng toàn quốc lần thứ hai của Đảng Lao Động Việt Nam đã thông qua một văn kiện mang tính chất cương lĩnh. Đó là:",
+      "o": [
+        {
+          "key": "A",
+          "text": "Cương lĩnh cách mạng Việt Nam."
+        },
+        {
+          "key": "B",
+          "text": "Chính cương của Đảng Lao động Việt Nam"
+        },
+        {
+          "key": "C",
+          "text": "Luận cương về cách mạng Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "Cương lĩnh của Đảng Lao Động Việt Nam"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] [★ kiến thức lặp ở 2 đề gốc] Đại hội II (2-1951) thông qua Chính cương của Đảng Lao động Việt Nam, văn kiện có tính chất cương lĩnh, nêu rõ tính chất xã hội, đối tượng, nhiệm vụ, động lực và triển vọng của cách mạng Việt Nam.",
+        "w": {
+          "A": "“Cương lĩnh chính trị đầu tiên” được thông qua tại Hội nghị thành lập Đảng (2-1930).",
+          "C": "Luận cương chính trị do Trần Phú soạn thảo, thông qua tháng 10-1930.",
+          "D": "Văn kiện có tên “Chính cương”, không phải “Cương lĩnh của Đảng Lao động Việt Nam”."
+        }
+      },
+      "orig_n": 38,
+      "src": "c2#30"
+    },
+    {
+      "n": 94,
+      "q": "Nền tảng tư tưởng và kim chỉ nam được Đảng ta xác định tại Đại hội II là:",
+      "o": [
+        {
+          "key": "A",
+          "text": "Chủ nghĩa Mác - Lênin"
+        },
+        {
+          "key": "B",
+          "text": "Tư tưởng Hồ Chí Minh"
+        },
+        {
+          "key": "C",
+          "text": "Truyền thống dân tộc"
+        },
+        {
+          "key": "D",
+          "text": "Phật giáo"
+        }
+      ],
+      "a": "A",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] [★ kiến thức lặp ở 2 đề gốc] Đáp án đúng là A (Chủ nghĩa Mác - Lênin). Điều lệ Đảng Lao động Việt Nam được Đại hội II (2/1951) thông qua xác định Đảng lấy chủ nghĩa Mác - Lênin (và tư tưởng Mao Trạch Đông, theo cách diễn đạt thời kỳ đó) làm nền tảng tư tưởng và kim chỉ nam cho hành động. 'Truyền thống dân tộc' là cội nguồn sức mạnh dân tộc nhưng không được nêu là nền tảng tư tưởng của Đảng trong Điều lệ 1951; 'Tư tưởng Hồ Chí Minh' chỉ được chính thức xác định là nền tảng tư tưởng từ Đại hội VII (1991).",
+        "w": {
+          "B": "Tư tưởng Hồ Chí Minh được xác định là nền tảng tư tưởng từ Đại hội VII (1991).",
+          "D": "Phật giáo là một tôn giáo, không thể là nền tảng tư tưởng của Đảng.",
+          "C": "Đáp án này không đúng."
+        }
+      },
+      "orig_n": 100,
+      "src": "c2#75"
+    },
+    {
+      "n": 95,
+      "q": "Trong Cương lĩnh thứ 3 được thông qua tại Đại hội Đảng toàn quốc lần thứ hai (2-1951), Đảng ta đã phát triển và hoàn thiện nhận thức về lực lượng cách mạng không chỉ là công nhân và nông dân mà bao gồm nhiều lực lượng dân tộc khác. Các lực lượng đó được gọi chung là:",
+      "o": [
+        {
+          "key": "A",
+          "text": "Công dân"
+        },
+        {
+          "key": "B",
+          "text": "Nhân dân"
+        },
+        {
+          "key": "C",
+          "text": "Dân chủ"
+        },
+        {
+          "key": "D",
+          "text": "Vô Sản"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] [★ kiến thức lặp ở 2 đề gốc] Chính cương 1951 xác định lực lượng cách mạng gồm công nhân, nông dân, tiểu tư sản thành thị, tư sản dân tộc cùng thân sĩ (địa chủ) yêu nước và tiến bộ, gọi chung là “nhân dân”. Nền tảng của nhân dân là liên minh công – nông – lao động trí óc, do giai cấp công nhân lãnh đạo.",
+        "w": {
+          "A": "“Công dân” là khái niệm pháp lý về quốc tịch, không phải thuật ngữ chỉ lực lượng cách mạng.",
+          "C": "“Dân chủ” chỉ một chế độ, một quyền, không phải tên gọi lực lượng cách mạng.",
+          "D": "“Vô sản” chỉ giai cấp công nhân, hẹp hơn nhiều so với lực lượng cách mạng mà Chính cương nêu."
+        }
+      },
+      "orig_n": 113,
+      "src": "c2#84"
+    },
+    {
+      "n": 96,
+      "q": "Đại hội Đảng nào sau đây được coi là “Đại hội kháng chiến thắng lợi”?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đại hội lần thứ VI của Đảng (1986)"
+        },
+        {
+          "key": "B",
+          "text": "Đại hội Quốc dân ở Tân Trào (1945)"
+        },
+        {
+          "key": "C",
+          "text": "Đại hội lần thứ II của Đảng (1951)"
+        },
+        {
+          "key": "D",
+          "text": "Đại hội Đại biểu lần thứ III của Đảng (1960)"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] [★ kiến thức lặp ở 2 đề gốc] Đại hội II (2/1951) hoàn chỉnh đường lối kháng chiến, kiến quốc, đưa Đảng ra hoạt động công khai, thúc đẩy kháng chiến tiến lên giành những thắng lợi quyết định, nên được gọi là “Đại hội kháng chiến thắng lợi”.",
+        "w": {
+          "A": "Đại hội VI (1986) được gọi là Đại hội đổi mới.",
+          "B": "Đại hội Quốc dân ở Tân Trào (8/1945) thông qua chủ trương Tổng khởi nghĩa, cử Ủy ban Dân tộc giải phóng, và không phải Đại hội Đảng.",
+          "D": "Đại hội III (1960) là Đại hội xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh thống nhất nước nhà."
+        }
+      },
+      "orig_n": 118,
+      "src": "c2#88"
+    },
+    {
+      "n": 97,
+      "q": "Hai đối tượng của cách mạng Việt Nam được nêu ra tại Chính cương Đảng Lao động Việt Nam:",
+      "o": [
+        {
+          "key": "A",
+          "text": "Đối tượng chính là chủ nghĩa đế quốc xâm lược, cụ thể là thực dân Pháp"
+        },
+        {
+          "key": "B",
+          "text": "Đối tượng phụ là phong kiến, cụ thể là phong kiến phản động"
+        },
+        {
+          "key": "C",
+          "text": "Thực dân Pháp và phong kiến phản động"
+        },
+        {
+          "key": "D",
+          "text": "Đế quốc và phong kiến Việt Nam"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] Chính cương Đảng Lao động Việt Nam xác định cách mạng có hai đối tượng: đối tượng chính là chủ nghĩa đế quốc xâm lược, cụ thể là thực dân Pháp và can thiệp Mỹ; đối tượng phụ là phong kiến, cụ thể là phong kiến phản động. Đáp án C nêu gọn cả hai đối tượng.",
+        "w": {
+          "A": "Chỉ nêu đối tượng chính, chưa đủ hai đối tượng.",
+          "B": "Chỉ nêu đối tượng phụ, chưa đủ hai đối tượng.",
+          "D": "Chính cương không xác định toàn bộ “phong kiến Việt Nam” là đối tượng, mà chỉ là phong kiến phản động."
+        }
+      },
+      "orig_n": 85,
+      "src": "c2#63"
+    },
+    {
+      "n": 98,
+      "q": "Đai hội Đảng toàn quốc lần thứ hai đã bầu ai làm Tổng Bí thư Đảng Lao Động Việt Nam?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Hồ Chí Minh"
+        },
+        {
+          "key": "B",
+          "text": "Trần Phú"
+        },
+        {
+          "key": "C",
+          "text": "Trường Chinh"
+        },
+        {
+          "key": "D",
+          "text": "Lê Duẩn"
+        }
+      ],
+      "a": "C",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] Đại hội II (2-1951) bầu Ban Chấp hành Trung ương mới, Hồ Chí Minh được bầu làm Chủ tịch Đảng và Trường Chinh được bầu làm Tổng Bí thư Đảng Lao động Việt Nam.",
+        "w": {
+          "A": "Hồ Chí Minh được bầu làm Chủ tịch Đảng, không phải Tổng Bí thư.",
+          "B": "Trần Phú là Tổng Bí thư đầu tiên (1930) và đã hy sinh năm 1931.",
+          "D": "Lê Duẩn được bầu làm Bí thư thứ nhất tại Đại hội III (1960)."
+        }
+      },
+      "orig_n": 101,
+      "src": "c2#76"
+    },
+    {
+      "n": 99,
+      "q": "Đến năm 1951, Đảng ta đã tiến hành bao nhiêu kỳ Đại hội và trong khoảng thời gian nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "1 kỳ Đại hội vào năm 1930"
+        },
+        {
+          "key": "B",
+          "text": "2 kỳ Đại hội vào tháng 3-1935 và tháng 2-1951"
+        },
+        {
+          "key": "C",
+          "text": "3 kỳ Đại hội vào tháng 2-1930, 3-1935, 2-1951"
+        },
+        {
+          "key": "D",
+          "text": "4 kỳ Đại hội và tháng 2-1930, 10-1930, 3-1935, 2-1951"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] Đến năm 1951, Đảng mới tổ chức hai kỳ Đại hội: Đại hội I tại Ma Cao (tháng 3/1935) và Đại hội II tại Chiêm Hóa, Tuyên Quang (tháng 2/1951). Sự kiện tháng 2/1930 là Hội nghị thành lập Đảng, tháng 10/1930 là Hội nghị Trung ương lần thứ nhất, đều không phải Đại hội.",
+        "w": {
+          "A": "Năm 1930 chỉ có Hội nghị thành lập Đảng, chưa có Đại hội nào.",
+          "C": "Coi Hội nghị thành lập Đảng (2/1930) là Đại hội là nhầm.",
+          "D": "Hội nghị thành lập Đảng (2/1930) và Hội nghị Trung ương lần thứ nhất (10/1930) đều không phải Đại hội."
+        }
+      },
+      "orig_n": 106,
+      "src": "c2#80"
+    },
+    {
+      "n": 100,
+      "q": "Đại hội II của Đảng Cộng sản Đông Dương đã lấy tờ báo nào làm cơ quan ngôn luận của Trung ương Đảng?",
+      "o": [
+        {
+          "key": "A",
+          "text": "Báo Tuổi trẻ"
+        },
+        {
+          "key": "B",
+          "text": "Báo Nhân dân"
+        },
+        {
+          "key": "C",
+          "text": "Báo Thanh niên"
+        },
+        {
+          "key": "D",
+          "text": "Báo An ninh"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] Đại hội II quyết định xuất bản báo Nhân Dân làm cơ quan ngôn luận của Trung ương Đảng; số đầu tiên ra ngày 11/3/1951. Từ đó đến nay báo Nhân Dân vẫn là cơ quan trung ương của Đảng.",
+        "w": {
+          "A": "Báo Tuổi trẻ là cơ quan của Đoàn Thanh niên ở TP. Hồ Chí Minh, ra đời sau năm 1975.",
+          "C": "Báo Thanh niên (1925) là cơ quan của Hội Việt Nam Cách mạng Thanh niên do Nguyễn Ái Quốc sáng lập.",
+          "D": "Báo An ninh là báo của ngành công an, không phải cơ quan ngôn luận của Trung ương Đảng."
+        }
+      },
+      "orig_n": 111,
+      "src": "c2#83"
+    },
+    {
+      "n": 101,
+      "q": "Khối liên minh nhân dân 3 nước Việt Nam - Lào và Campuchia được thành lập khi nào?",
+      "o": [
+        {
+          "key": "A",
+          "text": "2/1951"
+        },
+        {
+          "key": "B",
+          "text": "3/1951"
+        },
+        {
+          "key": "C",
+          "text": "4/1951"
+        },
+        {
+          "key": "D",
+          "text": "5/1951"
+        }
+      ],
+      "a": "B",
+      "x": {
+        "e": "[Nhóm: Đại hội II (1951) và Mặt trận] Ngày 11/3/1951, Mặt trận Liên Việt (Việt Nam), Mặt trận Itxala (Campuchia) và Mặt trận Lào Itxala họp, thành lập Khối liên minh nhân dân Việt – Miên – Lào. Đây là biểu hiện của tinh thần đoàn kết chiến đấu ba nước Đông Dương chống Pháp và can thiệp Mỹ.",
+        "w": {
+          "A": "Tháng 2/1951 là thời điểm Đại hội II của Đảng, chưa có liên minh ba nước.",
+          "C": "Tháng 4/1951 muộn hơn thời điểm thành lập liên minh.",
+          "D": "Tháng 5/1951 muộn hơn thời điểm thành lập liên minh."
+        }
+      },
+      "orig_n": 117,
+      "src": "c2#87"
+    }
+  ]
+}
