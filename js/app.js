@@ -1439,6 +1439,17 @@
         </div>
       </div>
 
+      <div class="card mt-6 p-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div><h3 class="font-semibold flex items-center gap-2">${icon('sync', 'text-primary')}Đồng bộ tiến độ qua thiết bị khác</h3><p class="text-sm text-muted mt-1">Xuất tiến độ ôn luyện, câu đã lưu, lịch sử thi và chương tự nhập ra 1 file, rồi mở web này ở điện thoại/máy khác và nhập lại file đó.</p></div>
+          <div class="flex gap-2 flex-wrap shrink-0">
+            <button class="btn btn-ghost" data-act="admin-export-backup">${icon('download')}Xuất file sao lưu</button>
+            <label class="btn btn-primary cursor-pointer">${icon('upload_file')}Nhập file sao lưu<input type="file" accept=".json,application/json" class="hidden" data-change="admin-import-backup"></label>
+          </div>
+        </div>
+        <p class="text-xs text-muted mt-3">Lưu ý: nhập file sẽ ghi đè tiến độ hiện tại đang có trên thiết bị này.</p>
+      </div>
+
       <div class="card mt-6" id="admin-browser"></div>
 
       <div class="grid md:grid-cols-2 gap-6 mt-6">
@@ -1563,6 +1574,49 @@
     a.download = 'eduquiz_mau_chuong.json';
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  function exportBackup() {
+    const payload = {
+      type: 'eduquiz_backup',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      data: {
+        progress,
+        bookmarks,
+        history,
+        prefs,
+        custom: LS.get(KEYS.custom, []),
+      },
+    };
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }));
+    a.download = `eduquiz_backup_${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  async function importBackup(file) {
+    let payload;
+    try {
+      const raw = JSON.parse(await file.text());
+      payload = raw && raw.type === 'eduquiz_backup' ? raw.data : raw;
+    } catch {
+      return toast('File sao lưu không hợp lệ (không đọc được JSON).', 3500);
+    }
+    if (!payload || typeof payload !== 'object') return toast('File sao lưu không hợp lệ.', 3500);
+    if (payload.progress) progress = payload.progress;
+    if (payload.bookmarks) bookmarks = payload.bookmarks;
+    if (Array.isArray(payload.history)) history = payload.history;
+    if (payload.prefs) prefs = Object.assign({ autoNext: false, pos: {}, lastPractice: null, examCfg: null }, payload.prefs);
+    saveProgress();
+    saveBookmarks();
+    saveHistory();
+    savePrefs();
+    if (Array.isArray(payload.custom)) LS.set(KEYS.custom, payload.custom);
+    loadChapters();
+    toast('Đã nhập sao lưu tiến độ thành công.', 3500);
+    renderAdmin();
   }
 
   function openHelp() {
@@ -1707,6 +1761,7 @@
     },
     'admin-page': (el) => { A.page += +el.dataset.d; drawAdminBrowser(); $('#admin-browser').scrollIntoView({ behavior: 'smooth' }); },
     'admin-template': downloadTemplate,
+    'admin-export-backup': exportBackup,
     'admin-reset': async (el) => {
       const c = chap(el.dataset.cid);
       if (await confirmBox({ title: 'Xóa tiến độ ôn luyện?', body: `Xóa đáp án đã ôn và câu đã lưu của <b>${esc(c.label)}</b>.`, ok: 'Xóa tiến độ', danger: true, iconName: 'restart_alt' })) {
@@ -1773,6 +1828,7 @@
     'setup-min-input': (el) => { setupCtx.cfg.minutes = Math.max(0, parseInt(el.value) || 0); setupCtx.redraw(); },
     'setup-shuffle': (el) => { setupCtx.cfg.shuffleOpts = el.checked; },
     'admin-import': (el) => { importFiles(Array.from(el.files)); el.value = ''; },
+    'admin-import-backup': (el) => { if (el.files[0]) importBackup(el.files[0]); el.value = ''; },
     'admin-select': (el) => { A = { cid: el.value, q: '', page: 0 }; renderAdmin(); $('#admin-browser').scrollIntoView({ behavior: 'smooth' }); },
   };
 
