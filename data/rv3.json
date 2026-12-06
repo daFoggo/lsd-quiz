@@ -7,74 +7,6 @@
   "questions": [
     {
       "n": 1,
-      "q": "Khẩu hiệu nào sau được nêu ra trong Cao trào kháng Nhật cứu nước?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Đánh đuổi phát xít Nhật - Pháp"
-        },
-        {
-          "key": "B",
-          "text": "Đánh đuổi phát xít Nhật"
-        },
-        {
-          "key": "C",
-          "text": "Giải quyết nạn đói"
-        },
-        {
-          "key": "D",
-          "text": "Chống nhổ lúa trồng đay"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "[Nhóm: Nhật đảo chính Pháp 9/3/1945 và Cao trào kháng Nhật cứu nước] Khẩu hiệu trung tâm của Cao trào kháng Nhật cứu nước là \"Đánh đuổi phát xít Nhật\" (B), thay cho khẩu hiệu cũ \"Đánh đuổi Nhật - Pháp\" (A) dùng trước ngày 9-3-1945, theo đúng Chỉ thị 12-3-1945.",
-        "w": {
-          "C": "Theo đề là sai; thực tế khẩu hiệu “Phá kho thóc của Nhật để giải quyết nạn đói” cũng nêu ra trong cao trào, nhưng không phải khẩu hiệu chính trị trung tâm.",
-          "D": "Chống nhổ lúa trồng đay là yêu sách chống chính sách kinh tế của Nhật, không phải khẩu hiệu chính của cao trào.",
-          "A": "Đáp án này không đúng."
-        },
-        "d": "Câu có thể gây tranh cãi: Khẩu hiệu 'Phá kho thóc, giải quyết nạn đói' (C) cũng là khẩu hiệu của cao trào kháng Nhật; ngoài ra gần trùng câu 171."
-      },
-      "orig_n": 183,
-      "src": "c1#124"
-    },
-    {
-      "n": 2,
-      "q": "Cao trào kháng Nhật cứu nước đã diễn ra ở vùng rừng núi và trung du Bắc kỳ với hình thức nào là chủ yếu?",
-      "o": [
-        {
-          "key": "A",
-          "text": "khởi nghĩa từng phần"
-        },
-        {
-          "key": "B",
-          "text": "vũ trang tuyên truyền"
-        },
-        {
-          "key": "C",
-          "text": "chiến tranh du kích cục bộ"
-        },
-        {
-          "key": "D",
-          "text": "đấu tranh báo chí"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: Nhật đảo chính Pháp 9/3/1945 và Cao trào kháng Nhật cứu nước] Sau Chỉ thị 12/3/1945, ở vùng rừng núi và trung du Bắc Kỳ, phong trào phát triển thành chiến tranh du kích cục bộ, đi liền với khởi nghĩa từng phần, giải phóng nhiều xã, châu, huyện và lập chính quyền cách mạng. Đề nhấn mạnh hình thức đấu tranh vũ trang dưới dạng du kích ở từng địa phương.",
-        "w": {
-          "A": "Khởi nghĩa từng phần có diễn ra và gắn liền với chiến tranh du kích, nhưng theo đề đây không phải hình thức được nhấn mạnh là chủ yếu.",
-          "B": "Vũ trang tuyên truyền là hình thức của giai đoạn chuẩn bị (từ 12/1944) và còn dùng ở đô thị, không phải hình thức chủ yếu ở vùng rừng núi năm 1945.",
-          "D": "Đấu tranh báo chí là hình thức công khai của thời kỳ 1936–1939, không phù hợp với vùng rừng núi năm 1945."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Bước đầu khắc phục hạn chế Luận cương': GT nói 5-1941 khắc phục 'triệt để', 11-1939 đặt giải phóng dân tộc lên hàng đầu; 7-1936 cũng thường được nêu là 'bước đầu'. A và B đều bảo vệ được."
-      },
-      "orig_n": 185,
-      "src": "c1#126"
-    },
-    {
-      "n": 3,
       "q": "Hình thức hoạt động chủ yếu ở các đô thị trong cao trào kháng Nhật cứu nước là gì?",
       "o": [
         {
@@ -107,7 +39,7 @@
       "src": "c1#158"
     },
     {
-      "n": 4,
+      "n": 2,
       "q": "Ngày 9-3-1945 ở Đông Dương xảy ra sự kiện gì?",
       "o": [
         {
@@ -140,7 +72,7 @@
       "src": "c1#160"
     },
     {
-      "n": 5,
+      "n": 3,
       "q": "Hội nghị quân sự cách mạng Bắc kỳ do ai triệu tập?",
       "o": [
         {
@@ -173,7 +105,7 @@
       "src": "c1#161"
     },
     {
-      "n": 6,
+      "n": 4,
       "q": "Khẩu hiệu: “Đánh đuổi phát xít Nhật” được nêu ra trong…",
       "o": [
         {
@@ -206,7 +138,7 @@
       "src": "c1#168"
     },
     {
-      "n": 7,
+      "n": 5,
       "q": "Nội dung nào sau đây không có trong chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta”?",
       "o": [
         {
@@ -239,7 +171,7 @@
       "src": "c1#177"
     },
     {
-      "n": 8,
+      "n": 6,
       "q": "Ban Thường vụ Trung ương Đảng phát động cao trào kháng Nhật cứu nước trong hoàn cảnh nào?",
       "o": [
         {
@@ -272,41 +204,7 @@
       "src": "c1#180"
     },
     {
-      "n": 9,
-      "q": "Cơ chế quản lý tập trung quan liêu, bao cấp thực hiện trong giai đoạn trước đổi mới đã gây ra những tác hại sau đây. Tác hại nào rất khó đẩy lùi và vẫn còn kéo dài đến nay?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Không tạo được động lực phát triển"
-        },
-        {
-          "key": "B",
-          "text": "Không thúc đẩy sản xuất"
-        },
-        {
-          "key": "C",
-          "text": "Làm giảm năng suất, chất lượng, hiệu quả"
-        },
-        {
-          "key": "D",
-          "text": "Sinh ra nhiều hiện tượng tiêu cực trong xã hội"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: Cơ chế quản lý tập trung quan liêu, bao cấp trước đổi mới] [★ kiến thức lặp ở 3 đề gốc] Theo đáp án của đề, tác hại khó đẩy lùi và kéo dài đến nay là làm giảm năng suất, chất lượng, hiệu quả. Thói quen làm việc theo kiểu bao cấp, không gắn trách nhiệm với kết quả để lại ảnh hưởng dai dẳng, đến nay năng suất lao động và hiệu quả kinh tế vẫn là điểm yếu được Đảng nhiều lần chỉ ra.",
-        "w": {
-          "A": "Không tạo được động lực phát triển được coi là tác hại lớn nhất, gốc rễ của cơ chế bao cấp, và đã cơ bản được khắc phục khi chuyển sang cơ chế thị trường.",
-          "B": "Tác động kìm hãm sản xuất đã được giải tỏa nhanh khi sản xuất được “cởi trói” sau đổi mới.",
-          "D": "Các hiện tượng tiêu cực là tác hại nghiêm trọng nhưng theo đề không phải phương án được chọn cho câu này."
-        },
-        "d": "Câu có thể gây tranh cãi: x.e mở đầu 'Theo đáp án của đề' và x.w.D nói 'theo đề không phải phương án được chọn' - ghi chú biên tập lộ ra, không phải giải thích. Đồng thời đáp án C đáng ngờ: tiêu cực xã hội (D) mới là tác hại 'khó đẩy lùi, kéo dài đến nay'; C mâu thu…"
-      },
-      "orig_n": 23,
-      "src": "c3#21"
-    },
-    {
-      "n": 10,
+      "n": 7,
       "q": "Cơ chế quản lý tập trung quan liêu, bao cấp thực hiện trong giai đoạn trước đổi mới đã gây ra những tác hại sau đây. Tác hại nào lớn nhất?",
       "o": [
         {
@@ -339,75 +237,7 @@
       "src": "c3#29"
     },
     {
-      "n": 11,
-      "q": "Cơ chế quản lý tập trung quan liêu, bao cấp thực hiện trong giai đoạn trước đổi mới đã gây ra những tác hại sau đây. Tác hại nào đã bị viết nhầm?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Không tạo được động lực phát triển"
-        },
-        {
-          "key": "B",
-          "text": "Không thúc đẩy sản xuất"
-        },
-        {
-          "key": "C",
-          "text": "Làm giảm năng suất, chất lượng, hiệu quả"
-        },
-        {
-          "key": "D",
-          "text": "Gây ra nhiều hiện tượng tiêu cực trong xã hội"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "[Nhóm: Cơ chế quản lý tập trung quan liêu, bao cấp trước đổi mới] [★ kiến thức lặp ở 2 đề gốc] Văn kiện đánh giá cơ chế bao cấp đã “kìm hãm sản xuất”, tức tác động tiêu cực trực tiếp chứ không đơn thuần là “không thúc đẩy”. Vì vậy phương án “Không thúc đẩy sản xuất” là cách viết nhầm, làm nhẹ đi tác hại thực tế.",
-        "w": {
-          "A": "Không tạo được động lực phát triển là tác hại được nêu đúng.",
-          "C": "Làm giảm năng suất, chất lượng, hiệu quả là tác hại được nêu đúng.",
-          "D": "Gây ra (sinh ra) nhiều hiện tượng tiêu cực trong xã hội là tác hại được nêu đúng."
-        },
-        "d": "Câu có thể gây tranh cãi: Đề coi B ('không thúc đẩy sản xuất') là viết nhầm, nhưng các câu 22/30/106 lại dùng chính cụm này như tác hại hợp lệ; D ghi 'Gây ra' khác 'Sinh ra' ở câu 30. Giải thích dựa vào từ 'kìm hãm' không có trong giáo trình c3."
-      },
-      "orig_n": 33,
-      "src": "c3#30"
-    },
-    {
-      "n": 12,
-      "q": "Trong những đặc điểm chủ yếu của cơ chế quản lý kinh tế thời kỳ trước đổi mới, đặc điểm nào sau đây đã triệt tiêu các yếu tố của thị trường?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Nhà nước quản lý nền kinh tế chủ yếu bằng hệ thống chỉ tiêu pháp lệnh chi tiết áp đặt từ trên xuống dưới"
-        },
-        {
-          "key": "B",
-          "text": "Các doanh nghiệp không có quyền tự chủ sản xuất kinh doanh. Giá cả do Nhà nước quy định"
-        },
-        {
-          "key": "C",
-          "text": "Nhà nước quản lý kinh tế thông qua chế độ \"cấp phát”, “giao nộp” và cơ chế “xin - cho”"
-        },
-        {
-          "key": "D",
-          "text": "Bộ máy quản lý cồng kềnh, phong cách cửa quyền, quan liêu"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "[Nhóm: Cơ chế quản lý tập trung quan liêu, bao cấp trước đổi mới] Quản lý kinh tế bằng hệ thống chỉ tiêu pháp lệnh chi tiết áp đặt từ trên xuống làm mọi hoạt động sản xuất, phân phối đều do kế hoạch quyết định thay cho quan hệ cung – cầu. Vì vậy đặc điểm này đã triệt tiêu các yếu tố thị trường, là bản chất của cơ chế kế hoạch hóa tập trung.",
-        "w": {
-          "B": "Đặc điểm này chủ yếu làm doanh nghiệp mất tính độc lập, tự chủ trong thị trường.",
-          "C": "Chế độ cấp phát – giao nộp, xin – cho chủ yếu tạo tâm lý ỷ lại, thụ động.",
-          "D": "Bộ máy cồng kềnh, quan liêu chủ yếu sinh ra yếu kém trong bộ máy quản lý."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Triệt tiêu yếu tố thị trường': B (không tự chủ, giá do Nhà nước quy định) cũng bảo vệ được, vì giá là yếu tố thị trường cốt lõi; A (chỉ tiêu pháp lệnh) chưa chắc duy nhất. Dễ lẫn với câu 13."
-      },
-      "orig_n": 11,
-      "src": "c3#9"
-    },
-    {
-      "n": 13,
+      "n": 8,
       "q": "Trong những đặc điểm chủ yếu của cơ chế quản lý kinh tế thời kỳ trước đổi mới, đặc điểm nào sau đây làm cho các chủ thể kinh tế không có tính độc lập trong thị trường?",
       "o": [
         {
@@ -440,7 +270,7 @@
       "src": "c3#12"
     },
     {
-      "n": 14,
+      "n": 9,
       "q": "Trong những đặc điểm chủ yếu của cơ chế quản lý kinh tế thời kỳ trước đổi mới, đặc điểm nào sau đây tạo ra tâm lý ỷ lại, thụ động, tiêu cực trong hoạt động kinh tế?",
       "o": [
         {
@@ -473,7 +303,7 @@
       "src": "c3#14"
     },
     {
-      "n": 15,
+      "n": 10,
       "q": "Trong những đặc điểm chủ yếu của cơ chế quản lý kinh tế thời kỳ trước đổi mới, đặc điểm nào sau đây sinh ra nhiều yếu kém, khuyết điểm trong bộ máy quản lý?",
       "o": [
         {
@@ -506,41 +336,7 @@
       "src": "c3#15"
     },
     {
-      "n": 16,
-      "q": "Cơ chế quản lý tập trung quan liêu, bao cấp thực hiện trong giai đoạn trước đổi mới đã gây ra những tác hại sau đây. Tác hại nào làm cho đất nước nghèo đi, kinh tế khủng hoảng?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Không tạo được động lực phát triển"
-        },
-        {
-          "key": "B",
-          "text": "Không thúc đẩy sản xuất"
-        },
-        {
-          "key": "C",
-          "text": "Làm giảm năng suất, chất lượng, hiệu quả"
-        },
-        {
-          "key": "D",
-          "text": "Sinh ra nhiều hiện tượng tiêu cực trong xã hội"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: Cơ chế quản lý tập trung quan liêu, bao cấp trước đổi mới] Cơ chế bao cấp làm giảm năng suất lao động, chất lượng sản phẩm và hiệu quả sản xuất – kinh doanh. Đây là tác hại trực tiếp làm của cải xã hội ít đi, đất nước nghèo đi và nền kinh tế lâm vào khủng hoảng.",
-        "w": {
-          "A": "Không tạo động lực phát triển là nguyên nhân sâu xa, nhưng biểu hiện trực tiếp làm nền kinh tế suy kiệt là năng suất, hiệu quả thấp.",
-          "B": "Cụm từ này không chính xác, văn kiện dùng cụm kìm hãm sản xuất; và nó cũng không phải đáp án theo đề.",
-          "D": "Hiện tượng tiêu cực là tác hại về mặt xã hội, không trực tiếp làm kinh tế khủng hoảng."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Làm đất nước nghèo đi, kinh tế khủng hoảng': A (không tạo động lực) hoặc B cũng hợp lý; trùng khuôn với 22 (C) và 30 (A), cách chọn C-A-C thiếu nhất quán."
-      },
-      "orig_n": 123,
-      "src": "c3#105"
-    },
-    {
-      "n": 17,
+      "n": 11,
       "q": "Nội dung nào không phản ánh đúng những mục tiêu Đảng Cộng sản Việt Nam đề ra trong Kế hoạch 5 năm (1996 - 2000)?",
       "o": [
         {
@@ -573,7 +369,7 @@
       "src": "c3#47"
     },
     {
-      "n": 18,
+      "n": 12,
       "q": "Trong các nguồn lực để công nghiệp hóa, hiện đại hóa ở nước ta đến năm 2020, Đại hội VIII của Đảng đã xác định nguồn lực nào là yếu tố cơ bản cho sự phát triển nhanh và bền vững?",
       "o": [
         {
@@ -606,7 +402,7 @@
       "src": "c3#50"
     },
     {
-      "n": 19,
+      "n": 13,
       "q": "Đại hội nào của Đảng khẳng định: Tư tưởng Hồ Chí Minh không chỉ là kết quả của sự vận dụng sáng tạo mà còn phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta?",
       "o": [
         {
@@ -639,7 +435,7 @@
       "src": "c3#52"
     },
     {
-      "n": 20,
+      "n": 14,
       "q": "Đại hội nào của Đảng có chủ trương: “tạo nền tảng để đến năm 2020 Việt Nam cơ bản trở thành một nước công nghiệp hiện đại”?",
       "o": [
         {
@@ -672,41 +468,7 @@
       "src": "c3#53"
     },
     {
-      "n": 21,
-      "q": "Từ khi ra đời đến nay Đảng ta có bao nhiêu cương lĩnh?",
-      "o": [
-        {
-          "key": "A",
-          "text": "2"
-        },
-        {
-          "key": "B",
-          "text": "3"
-        },
-        {
-          "key": "C",
-          "text": "4"
-        },
-        {
-          "key": "D",
-          "text": "5"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: Đại hội VII-IX: Cương lĩnh, CNH-HĐH và phát triển đường lối] Theo cách tính phổ biến, Đảng có 4 cương lĩnh: Cương lĩnh chính trị đầu tiên (2/1930), Luận cương chính trị (10/1930), Chính cương Đảng Lao động Việt Nam (1951) và Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (1991). Cương lĩnh năm 2011 là bản bổ sung, phát triển Cương lĩnh 1991.",
-        "w": {
-          "A": "Con số 2 bỏ sót nhiều văn kiện mang tính cương lĩnh.",
-          "B": "Con số 3 thường bỏ sót Luận cương chính trị (10/1930) hoặc Chính cương năm 1951.",
-          "D": "Con số 5 tính riêng Cương lĩnh 2011, trong khi đây là bản bổ sung, phát triển của Cương lĩnh 1991."
-        },
-        "d": "Câu có thể gây tranh cãi: Số cương lĩnh của Đảng: 4 hay 5 (thêm Cương lĩnh 2011) tùy cách tính; giáo trình c3 không nêu rõ con số. Đáp án C chỉ đúng theo 'cách tính phổ biến'."
-      },
-      "orig_n": 66,
-      "src": "c3#54"
-    },
-    {
-      "n": 22,
+      "n": 15,
       "q": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được thông qua trong Đại hội nào của Đảng?",
       "o": [
         {
@@ -739,7 +501,7 @@
       "src": "c3#56"
     },
     {
-      "n": 23,
+      "n": 16,
       "q": "Tại Đại hội nào của Đảng Cộng sản Việt Nam coi: \"Giáo dục là quốc sách hàng đầu\" ?",
       "o": [
         {
@@ -772,7 +534,7 @@
       "src": "c3#59"
     },
     {
-      "n": 24,
+      "n": 17,
       "q": "Từ năm 1996 - 2000, ba mặt hàng xuất khẩu chủ lực của Việt Nam là…",
       "o": [
         {
@@ -805,7 +567,7 @@
       "src": "c3#69"
     },
     {
-      "n": 25,
+      "n": 18,
       "q": "Chính sách đối ngoại rộng đa phương hóa, đa dạng hóa các quan hệ kinh tế của Đảng ta là trực tiếp xuất phát từ cơ sở nào trong các cơ sở dưới đây?",
       "o": [
         {
@@ -838,7 +600,7 @@
       "src": "c3#23"
     },
     {
-      "n": 26,
+      "n": 19,
       "q": "Chủ trương chủ động và tích cực hội nhập kinh tế quốc tế là trực tiếp xuất phát từ cơ sở nào trong các cơ sở dưới đây?",
       "o": [
         {
@@ -871,109 +633,7 @@
       "src": "c3#25"
     },
     {
-      "n": 27,
-      "q": "Chủ trương hợp tác bình đẳng và cùng có lợi với tất cả các nước, không phân biệt chế độ chính trị - xã hội khác nhau trên cơ sở các nguyên tắc cùng tồn tại hòa bình là xuất phát trực tiếp từ cơ sở nào trong các cơ sở dưới đây?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Các nước, nhất là những nước đang phát triển đã đổi mới tư duy đối ngoại, thực hiện chính sách đa phương hóa, đa dạng hóa quan hệ quốc tế"
-        },
-        {
-          "key": "B",
-          "text": "Toàn cầu hóa kinh tế là một xu thế khách quan, lôi cuốn ngày càng nhiều nước tham gia để tránh khỏi nguy cơ bị biệt lập, tụt hậu, kém phát triển"
-        },
-        {
-          "key": "C",
-          "text": "Vấn đề giải tỏa tình trạng đối đầu, thù địch, phá thế bị bao vây, cấm vận, tạo môi trường quốc tế thuận lợi để tập trung xây dựng kinh tế là nhu cầu cấp bách đối với nước ta"
-        },
-        {
-          "key": "D",
-          "text": "Nhu cầu chống tụt hậu về kinh tế, tranh thủ các nguồn lực bên ngoài đặt ra gay gắt với Việt Nam"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: Hội nhập quốc tế và đường lối đối ngoại] Sau năm 1975, Việt Nam bị bao vây, cấm vận và rơi vào tình trạng đối đầu, căng thẳng với một số nước. Vì thế nhu cầu cấp bách phá thế bao vây, giải tỏa đối đầu để tạo môi trường quốc tế thuận lợi là cơ sở trực tiếp của chủ trương hợp tác bình đẳng, cùng có lợi với mọi nước không phân biệt chế độ chính trị.",
-        "w": {
-          "A": "Xu hướng các nước đa phương hóa, đa dạng hóa quan hệ là cơ sở trực tiếp của chính sách đa phương hóa, đa dạng hóa.",
-          "B": "Xu thế toàn cầu hóa là cơ sở trực tiếp của chủ trương hội nhập kinh tế quốc tế.",
-          "D": "Nhu cầu chống tụt hậu, tranh thủ nguồn lực bên ngoài là cơ sở chung, không phải căn cứ trực tiếp của chủ trương này."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Hợp tác bình đẳng, cùng có lợi với mọi nước không phân biệt chế độ' có thể gắn với cơ sở A hoặc C; chọn C theo mẫu nhóm câu 21/24/26."
-      },
-      "orig_n": 19,
-      "src": "c3#17"
-    },
-    {
-      "n": 28,
-      "q": "Thuận lợi cơ bản Việt Nam sẽ nhận được khi mở cửa, hội nhập với thế giới là gì?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Tranh thủ được nguồn vốn, khoa học kĩ thuật"
-        },
-        {
-          "key": "B",
-          "text": "Khai thác có hiệu quả những tiềm năng vốn có của đất nước"
-        },
-        {
-          "key": "C",
-          "text": "Áp dụng khoa học kĩ thuật vào sản xuất"
-        },
-        {
-          "key": "D",
-          "text": "Nhận được sự giúp đỡ của quốc tế"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "[Nhóm: Hội nhập quốc tế và đường lối đối ngoại] Mở cửa, hội nhập giúp Việt Nam tranh thủ được nguồn lực bên ngoài, trước hết là vốn đầu tư, khoa học – kỹ thuật, công nghệ và kinh nghiệm quản lý. Đây là thuận lợi cơ bản để đẩy nhanh công nghiệp hóa, hiện đại hóa.",
-        "w": {
-          "B": "Khai thác tiềm năng sẵn có chủ yếu dựa vào nội lực, không phải thuận lợi riêng do hội nhập mang lại.",
-          "C": "Áp dụng khoa học kỹ thuật là kết quả có được sau khi đã tranh thủ được công nghệ từ bên ngoài, chỉ là một phần của đáp án A.",
-          "D": "Hội nhập dựa trên hợp tác cùng có lợi, không chủ yếu trông chờ vào sự giúp đỡ."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Thuận lợi cơ bản': A, C, B, D đan xen (vốn, KHKT, giúp đỡ quốc tế); đáp án A là chọn theo đề gốc."
-      },
-      "orig_n": 78,
-      "src": "c3#64"
-    },
-    {
-      "n": 29,
-      "q": "Thách thức lớn nhất mà Việt Nam sẽ gặp phải khi mở cửa, hội nhập với thế giới?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Đánh mất bản sắc dân tộc"
-        },
-        {
-          "key": "B",
-          "text": "Nguy cơ tụt hậu"
-        },
-        {
-          "key": "C",
-          "text": "Vi phạm chủ quyền quốc gia dân tộc"
-        },
-        {
-          "key": "D",
-          "text": "Giải quyết hài hòa mối quan hệ giữa các nước mới"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "[Nhóm: Hội nhập quốc tế và đường lối đối ngoại] Khi hội nhập, Việt Nam xuất phát từ một nền kinh tế có trình độ phát triển thấp, phải cạnh tranh với các nền kinh tế mạnh hơn nhiều. Vì vậy nguy cơ tụt hậu xa hơn về kinh tế được Đảng xác định là thách thức lớn hàng đầu.",
-        "w": {
-          "A": "Nguy cơ phai nhạt bản sắc dân tộc có thật nhưng không phải thách thức lớn nhất.",
-          "C": "Hội nhập dựa trên nguyên tắc tôn trọng độc lập, chủ quyền, nên đây không phải thách thức chủ yếu.",
-          "D": "Xử lý quan hệ với các đối tác mới là công việc đối ngoại, không phải thách thức lớn nhất."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Thách thức lớn nhất': A (mất bản sắc), B (tụt hậu), C (chủ quyền) đều là thách thức thường nêu."
-      },
-      "orig_n": 79,
-      "src": "c3#65"
-    },
-    {
-      "n": 30,
+      "n": 20,
       "q": "Việt Nam bắt đầu thực hiện các cam kết khi gia nhập Khu vực Mậu dịch tự do ASEAN (AFTA) vào năm nào?",
       "o": [
         {
@@ -1006,7 +666,7 @@
       "src": "c3#82"
     },
     {
-      "n": 31,
+      "n": 21,
       "q": "Bắt đầu từ Đại hội nào Đảng ta khẳng định: “Việt Nam là bạn, đối tác tin cậy của các nước trong cộng đồng quốc tế, tham gia tích cực vào tiến trình hợp tác quốc tế và khu vực”?",
       "o": [
         {
@@ -1028,19 +688,18 @@
       ],
       "a": "D",
       "x": {
-        "e": "[Nhóm: Hội nhập quốc tế và đường lối đối ngoại] Đại hội X (2006) nâng phương châm đối ngoại lên: Việt Nam là bạn, đối tác tin cậy của các nước, tham gia tích cực vào tiến trình hợp tác quốc tế và khu vực. Điểm mới là chuyển từ sẵn sàng sang chủ động, tích cực tham gia.",
+        "e": "[Nhóm: Hội nhập quốc tế và đường lối đối ngoại] Đại hội X (2006) nêu mục tiêu 'Việt Nam là bạn, đối tác tin cậy của các nước trong cộng đồng quốc tế, tham gia tích cực vào tiến trình hợp tác quốc tế và khu vực'; giáo trình (Đại hội IX dùng 'sẵn sàng là bạn, là đối tác tin cậy').",
         "w": {
-          "A": "Đại hội VII (1991) dùng câu Việt Nam muốn là bạn với tất cả các nước.",
-          "B": "Đại hội VIII (1996) chưa có cụm từ đối tác tin cậy.",
-          "C": "Đại hội IX (2001) dùng câu Việt Nam sẵn sàng là bạn, là đối tác tin cậy, chưa có vế tham gia tích cực."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Bắt đầu từ ĐH nào': giáo trình ghi ĐH IX 'sẵn sàng là bạn, là đối tác tin cậy', ĐH X 'là bạn, đối tác tin cậy'. Câu bỏ chữ 'sẵn sàng' nên chọn X, nhưng nếu hiểu 'bắt đầu' thì là IX."
+          "A": "ĐH VII là 'muốn là bạn'.",
+          "B": "ĐH VIII chưa có cụm này.",
+          "C": "ĐH IX có chữ 'sẵn sàng', chưa là câu này."
+        }
       },
       "orig_n": 113,
       "src": "c3#96"
     },
     {
-      "n": 32,
+      "n": 22,
       "q": "Bắt đầu từ Đại hội nào Đảng ta khẳng định: “Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hoà bình, độc lập và phát triển”?",
       "o": [
         {
@@ -1073,7 +732,7 @@
       "src": "c3#108"
     },
     {
-      "n": 33,
+      "n": 23,
       "q": "Văn kiện nào của Đảng nhấn mạnh \"vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền\"?",
       "o": [
         {
@@ -1106,7 +765,7 @@
       "src": "c1#46"
     },
     {
-      "n": 34,
+      "n": 24,
       "q": "Trong các điểm sau, chỉ rõ điểm khác nhau giữa Cương lĩnh chính trị đầu tiên của Đảng và Luận cương chính trị tháng 10-1930 là:",
       "o": [
         {
@@ -1139,7 +798,7 @@
       "src": "c1#45"
     },
     {
-      "n": 35,
+      "n": 25,
       "q": "Hội nghị lần thứ nhất Ban chấp hành Trung ương 10/1930 do ai chủ trì?",
       "o": [
         {
@@ -1172,7 +831,7 @@
       "src": "c1#81"
     },
     {
-      "n": 36,
+      "n": 26,
       "q": "Hội nghị Ban chấp hành TƯ tháng 10 năm 1930 đã cử ra bao nhiêu uỷ viên?",
       "o": [
         {
@@ -1205,41 +864,7 @@
       "src": "c1#86"
     },
     {
-      "n": 37,
-      "q": "Nhiệm vụ của cách mạng Việt Nam được xác định trong Luận cương chính trị tháng 10/1930 do Trần Phú soạn thảo là…",
-      "o": [
-        {
-          "key": "A",
-          "text": "đánh đổ thực dân, giải phóng dân tộc"
-        },
-        {
-          "key": "B",
-          "text": "đánh đổ đế quốc Pháp, phong kiến tay sai"
-        },
-        {
-          "key": "C",
-          "text": "đánh đổ đế quốc và tay sai"
-        },
-        {
-          "key": "D",
-          "text": "đánh đổ phong kiến và đế quốc"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "[Nhóm: Luận cương chính trị tháng 10-1930 và Hội nghị Trung ương lần 1] Luận cương chính trị 10/1930 do Trần Phú soạn thảo xác định nhiệm vụ: đánh đổ phong kiến, thực hành cách mạng ruộng đất triệt để và đánh đổ đế quốc chủ nghĩa Pháp. Trật tự này đặt nhiệm vụ chống phong kiến lên trước, khác với Cương lĩnh đầu tiên.",
-        "w": {
-          "A": "Đánh đổ thực dân, giải phóng dân tộc chỉ nêu nhiệm vụ dân tộc, thiếu nhiệm vụ chống phong kiến.",
-          "B": "Đặt đánh đổ đế quốc Pháp lên trước rồi mới đến phong kiến là tinh thần của Cương lĩnh đầu tiên (2/1930).",
-          "C": "Đánh đổ đế quốc và tay sai cũng đặt chống đế quốc lên trước, không phản ánh trật tự nhiệm vụ của Luận cương."
-        },
-        "d": "Câu có thể gây tranh cãi: B 'đánh đổ đế quốc Pháp, phong kiến tay sai' và D chỉ khác thứ tự; GT: 'đánh đổ phong kiến ... đánh đổ đế quốc'. Người học khó phân biệt."
-      },
-      "orig_n": 144,
-      "src": "c1#89"
-    },
-    {
-      "n": 38,
+      "n": 27,
       "q": "Đảng Cộng sản Việt Nam đổi tên thành Đảng Cộng sản Đông Dương vào thời gian nào?",
       "o": [
         {
@@ -1272,7 +897,7 @@
       "src": "c1#90"
     },
     {
-      "n": 39,
+      "n": 28,
       "q": "Hội nghị lần thứ nhất Ban chấp hành Trung ương lâm thời Đảng Cộng sản Việt Nam được tổ chức vào tháng 10 - 1930 tại…",
       "o": [
         {
@@ -1305,7 +930,7 @@
       "src": "c1#91"
     },
     {
-      "n": 40,
+      "n": 29,
       "q": "Nghị quyết Hội nghị Trung ương mấy khoá XI đã nêu ra 5 quan điểm cơ bản chỉ đạo quá trình phát triển văn hoá, con người Việt Nam đáp ứng yêu cầu phát triển bền vững đất nước?",
       "o": [
         {
@@ -1338,75 +963,7 @@
       "src": "c3#18"
     },
     {
-      "n": 41,
-      "q": "Quan điểm nào trong các quan điểm sau đây nói về chức năng, vị trí, vai trò đặc biệt quan trọng của văn hóa đối với sự phát triển xã hội?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Văn hóa là nền tảng tinh thần của xã hội, là mục tiêu, động lực phát triển bền vững đất nước."
-        },
-        {
-          "key": "B",
-          "text": "Văn hóa phải được đặt ngang hàng với kinh tế, chính trị, xã hội"
-        },
-        {
-          "key": "C",
-          "text": "Xây dựng nền văn hoá Việt Nam tiên tiến, đậm đà bản sắc dân tộc, thống nhất trong đa dạng của cộng đồng các dân tộc Việt Nam, với các đặc trưng dân tộc, nhân văn, dân chủ và khoa học"
-        },
-        {
-          "key": "D",
-          "text": "Phát triển văn hóa vì sự hoàn thiện nhân cách con người và xây dựng con người để phát triển văn hóa."
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "[Nhóm: Đường lối văn hóa và xây dựng con người] [★ kiến thức lặp ở 2 đề gốc] Quan điểm “Văn hóa là nền tảng tinh thần của xã hội, là mục tiêu, động lực phát triển bền vững đất nước” khẳng định chức năng, vị trí, vai trò đặc biệt quan trọng của văn hóa. Đây là quan điểm thứ nhất trong Nghị quyết Trung ương 9 khóa XI (2014).",
-        "w": {
-          "B": "Văn hóa đặt ngang hàng với kinh tế, chính trị, xã hội là quan điểm về mối quan hệ, vị trí tương quan giữa các lĩnh vực, không trực tiếp nói chức năng, vai trò của văn hóa.",
-          "C": "Đây là quan điểm về mục tiêu, tính chất của nền văn hóa cần xây dựng.",
-          "D": "Đây là quan điểm về mối quan hệ giữa phát triển văn hóa và xây dựng con người."
-        },
-        "d": "Câu có thể gây tranh cãi: Cả A và B (đặt ngang hàng) đều nói về vị trí, vai trò của văn hóa; A đúng nhất theo nghĩa 'nền tảng tinh thần'."
-      },
-      "orig_n": 24,
-      "src": "c3#22"
-    },
-    {
-      "n": 42,
-      "q": "Quan điểm nào trong các quan điểm sau đây nói về xây dựng con người Việt Nam?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là động lực thúc đẩy sự phát triển kinh tế - xã hội và hội nhập quốc tế"
-        },
-        {
-          "key": "B",
-          "text": "Xây dựng nền văn hoá Việt Nam tiên tiến, đậm đà bản sắc dân tộc, thống nhất trong đa dạng của cộng đồng các dân tộc Việt Nam, với các đặc trưng dân tộc, nhân văn, dân chủ và khoa học"
-        },
-        {
-          "key": "C",
-          "text": "Phát triển văn hóa vì sự hoàn thiện nhân cách con người và xây dựng con người để phát triển văn hóa."
-        },
-        {
-          "key": "D",
-          "text": "Trong xây dựng văn hóa, trọng tâm là chăm lo xây dựng con người có nhân cách, lối sống tốt đẹp, với các đặc tính cơ bản: yêu nước, nhân ái, nghĩa tình, trung thực, đoàn kết, cần cù, sáng tạo"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: Đường lối văn hóa và xây dựng con người] [★ kiến thức lặp ở 2 đề gốc] Quan điểm “Phát triển văn hóa vì sự hoàn thiện nhân cách con người và xây dựng con người để phát triển văn hóa” (Nghị quyết Trung ương 9 khóa XI, 2014) trực tiếp bàn về xây dựng con người Việt Nam. Nội dung trọng tâm của quan điểm này là chăm lo xây dựng con người có nhân cách, lối sống tốt đẹp.",
-        "w": {
-          "A": "Đây là quan điểm về vị trí, vai trò của văn hóa đối với sự phát triển.",
-          "B": "Đây là quan điểm về mục tiêu, đặc trưng của nền văn hóa cần xây dựng.",
-          "D": "Đây là phần cụ thể hóa (trọng tâm) bên trong quan điểm phát triển văn hóa vì con người, không phải tên gọi của quan điểm."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Xây dựng con người': D (trọng tâm là chăm lo xây dựng con người...) nói trực tiếp hơn C. Phương án lưu C là quan điểm 3 của NQ33."
-      },
-      "orig_n": 26,
-      "src": "c3#24"
-    },
-    {
-      "n": 43,
+      "n": 30,
       "q": "“Đề cương văn hoá Việt Nam” do đồng chí Trường Chinh soạn thảo được Ban Thường vụ Trung ương Đảng thông qua vào năm nào?",
       "o": [
         {
@@ -1439,7 +996,7 @@
       "src": "c3#4"
     },
     {
-      "n": 44,
+      "n": 31,
       "q": "Điểm nào dưới đây không phải là nguyên tắc của nền văn hoá mới đã được xác định trong “Đề cương văn hoá Việt Nam” do đồng chí Trường Chinh soạn thảo?",
       "o": [
         {
@@ -1472,7 +1029,7 @@
       "src": "c3#8"
     },
     {
-      "n": 45,
+      "n": 32,
       "q": "Chủ tịch Hồ Chí Minh viết tài liệu “Đời sống mới” vào năm nào?",
       "o": [
         {
@@ -1505,7 +1062,7 @@
       "src": "c3#11"
     },
     {
-      "n": 46,
+      "n": 33,
       "q": "Đường lối xây dựng và phát triển Văn hoá trong giai đoạn cách mạng xã hội chủ nghĩa được hình thành bắt đầu từ Đại hội nào của Đảng?",
       "o": [
         {
@@ -1538,7 +1095,7 @@
       "src": "c3#16"
     },
     {
-      "n": 47,
+      "n": 34,
       "q": "Lần đầu tiên nhân dân Việt Nam kỷ niệm ngày Quốc tế lao động vào năm nào?",
       "o": [
         {
@@ -1571,7 +1128,7 @@
       "src": "c1#47"
     },
     {
-      "n": 48,
+      "n": 35,
       "q": "Cao trào cách mạng Việt Nam năm 1930 bắt đầu bị đế quốc Pháp đàn áp khốc liệt từ khi nào?",
       "o": [
         {
@@ -1604,7 +1161,7 @@
       "src": "c1#77"
     },
     {
-      "n": 49,
+      "n": 36,
       "q": "Khẩu hiệu: “Đả đảo chủ nghĩa đế quốc! Đả đảo phong kiến” của nhân dân Việt Nam phong trào cách mạng 1930 - 1931 thể hiện mục tiêu đấu tranh về…",
       "o": [
         {
@@ -1637,7 +1194,7 @@
       "src": "c1#84"
     },
     {
-      "n": 50,
+      "n": 37,
       "q": "Chính quyền Xô viết ở một số vùng nông thôn Nghệ - Tĩnh được thành lập trong khoảng thời gian nào?",
       "o": [
         {
@@ -1670,7 +1227,7 @@
       "src": "c1#87"
     },
     {
-      "n": 51,
+      "n": 38,
       "q": "Ở Việt Nam, đỉnh cao nhất của phong trào cách mạng 1930 - 1931 được đánh dấu bằng sự kiện nào?",
       "o": [
         {
@@ -1703,7 +1260,7 @@
       "src": "c1#93"
     },
     {
-      "n": 52,
+      "n": 39,
       "q": "Được sự giúp đỡ của Quốc tế Cộng sản, Đảng ta đã kịp thời công bố chương trình hành động của Đảng Cộng sản Đông Dương vào thời gian nào?",
       "o": [
         {
@@ -1736,7 +1293,7 @@
       "src": "c1#99"
     },
     {
-      "n": 53,
+      "n": 40,
       "q": "Tác giả tác phẩm “Kháng chiến nhất định thắng lợi” là của ai?",
       "o": [
         {
@@ -1769,7 +1326,7 @@
       "src": "c2#33"
     },
     {
-      "n": 54,
+      "n": 41,
       "q": "Văn kiện nào dưới đây KHÔNG được coi như Cương lĩnh kháng chiến của Đảng ta:",
       "o": [
         {
@@ -1802,7 +1359,7 @@
       "src": "c2#48"
     },
     {
-      "n": 55,
+      "n": 42,
       "q": "Để thúc đẩy cuộc kháng chiến tiến lên, theo sáng kiến của Chủ tịch Hồ Chí Minh, ngày 27-3-1948, Ban Thường vụ TW Đảng ra chỉ thị…",
       "o": [
         {
@@ -1835,7 +1392,7 @@
       "src": "c2#38"
     },
     {
-      "n": 56,
+      "n": 43,
       "q": "Hội nghị văn hoá toàn quốc lần thứ hai diễn ra khi nào?",
       "o": [
         {
@@ -1868,7 +1425,7 @@
       "src": "c2#43"
     },
     {
-      "n": 57,
+      "n": 44,
       "q": "Việt Nam đã bắt đầu đặt quan hệ ngoại giao với Trung Quốc, Liên Xô và một số nước khác vào thời điểm nào?",
       "o": [
         {
@@ -1901,7 +1458,7 @@
       "src": "c2#16"
     },
     {
-      "n": 58,
+      "n": 45,
       "q": "Nước đầu tiên công nhận và đặt quan hệ ngoại giao với Chính phủ Việt Nam Dân chủ Cộng hòa là…",
       "o": [
         {
@@ -1934,7 +1491,7 @@
       "src": "c2#58"
     },
     {
-      "n": 59,
+      "n": 46,
       "q": "Nhằm đẩy mạnh thực hiện khẩu hiệu \"người cày có ruộng\", tháng 11-1953, Hội Nghị BCH TW lần thứ V đã thông qua…",
       "o": [
         {
@@ -1967,7 +1524,7 @@
       "src": "c2#93"
     },
     {
-      "n": 60,
+      "n": 47,
       "q": "Đến 7/1954, Đảng và Chính phủ Việt Nam Dân chủ cộng hòa đã tiến hành được bao nhiêu đợt giảm tô và cải cách ruộng đất.",
       "o": [
         {
@@ -2000,7 +1557,7 @@
       "src": "c2#86"
     },
     {
-      "n": 61,
+      "n": 48,
       "q": "Ý nghĩa của quá trình thực hiện khẩu hiệu \"người cày có ruộng\" đối với cuộc kháng chiến chống Pháp…",
       "o": [
         {
@@ -2033,7 +1590,7 @@
       "src": "c2#94"
     },
     {
-      "n": 62,
+      "n": 49,
       "q": "Nội dung nào dưới đây là nguyên nhân khách quan làm nên thắng lợi của cuộc Kháng chiến toàn quốc chống thực dân Pháp (1946 – 1954)?",
       "o": [
         {
@@ -2066,7 +1623,7 @@
       "src": "c2#123"
     },
     {
-      "n": 63,
+      "n": 50,
       "q": "Cuộc kháng chiến chống thực dân Pháp kéo dài bao nhiêu năm?",
       "o": [
         {
@@ -2099,7 +1656,7 @@
       "src": "c2#124"
     },
     {
-      "n": 64,
+      "n": 51,
       "q": "Điểm tương đồng về mục tiêu mở các chiến dịch trong kháng chiến chống Pháp (1945 – 1954) của quân dân Việt Nam là",
       "o": [
         {
@@ -2132,7 +1689,7 @@
       "src": "c2#128"
     },
     {
-      "n": 65,
+      "n": 52,
       "q": "Đại hội VI của Đảng đã đưa ra nhận thức mới về mối quan hệ giữa chính sách xã hội với phát triển kinh tế. Điểm nào dưới đây xác định chính sách xã hội cần có mặt ngay trong khuôn khổ các hoạt động kinh tế?",
       "o": [
         {
@@ -2165,7 +1722,7 @@
       "src": "c3#27"
     },
     {
-      "n": 66,
+      "n": 53,
       "q": "Đại hội VI của Đảng đã đưa ra nhận thức mới về mối quan hệ giữa chính sách xã hội với phát triển kinh tế. Điểm nào dưới đây xác định mục đích của các hoạt động kinh tế?",
       "o": [
         {
@@ -2198,7 +1755,7 @@
       "src": "c3#26"
     },
     {
-      "n": 67,
+      "n": 54,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Đa dạng hóa các loại hình cứu trợ xã hội, tạo nhiều việc làm ở trong nước và đẩy mạnh xuất khẩu lao động” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -2231,7 +1788,7 @@
       "src": "c3#79"
     },
     {
-      "n": 68,
+      "n": 55,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Xây dựng chiến lược quốc gia về nâng cao sức khỏe và cải thiện giống nòi” là phù hợp với quan điểm nào?",
       "o": [
         {
@@ -2264,7 +1821,7 @@
       "src": "c3#81"
     },
     {
-      "n": 69,
+      "n": 56,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Phát triển hài hòa, không chạy theo số lượng, tăng trưởng bằng mọi giá” phù hợp với quan điểm nào?",
       "o": [
         {
@@ -2297,7 +1854,7 @@
       "src": "c3#98"
     },
     {
-      "n": 70,
+      "n": 57,
       "q": "Trong các quan điểm chỉ đạo giải quyết các vấn đề xã hội, chủ trương: “Mục tiêu phát triển kinh tế phải tính đến các tác động và hậu quả xã hội có thể xảy ra để chủ động xử lý\" phù hợp với quan điểm nào?",
       "o": [
         {
@@ -2330,7 +1887,7 @@
       "src": "c3#107"
     },
     {
-      "n": 71,
+      "n": 58,
       "q": "Nguyễn Ái Quốc lựa chọn con đường giải phóng dân tộc theo khuynh hướng chính trị vô sản vào thời gian nào?",
       "o": [
         {
@@ -2363,7 +1920,7 @@
       "src": "c1#10"
     },
     {
-      "n": 72,
+      "n": 59,
       "q": "Hội Liên hiệp thuộc địa được thành lập vào năm nào?",
       "o": [
         {
@@ -2396,7 +1953,7 @@
       "src": "c1#13"
     },
     {
-      "n": 73,
+      "n": 60,
       "q": "Sự kiện gắn với hoạt động của Nguyễn Ái Quốc ở Liên Xô đó là…",
       "o": [
         {
@@ -2429,7 +1986,7 @@
       "src": "c1#15"
     },
     {
-      "n": 74,
+      "n": 61,
       "q": "Nguyễn Ái Quốc từ Liên Xô về Quảng Châu (Trung Quốc) vào thời gian nào?",
       "o": [
         {
@@ -2462,7 +2019,7 @@
       "src": "c1#19"
     },
     {
-      "n": 75,
+      "n": 62,
       "q": "Nguyễn Ái Quốc lựa chọn con đường giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản gắn với sự kiện lịch sử..",
       "o": [
         {
@@ -2495,7 +2052,7 @@
       "src": "c1#62"
     },
     {
-      "n": 76,
+      "n": 63,
       "q": "Hội Việt Nam Cách mạng Thanh niên thực hiện chủ trương \"vô sản hoá\" khi nào?",
       "o": [
         {
@@ -2528,7 +2085,7 @@
       "src": "c1#20"
     },
     {
-      "n": 77,
+      "n": 64,
       "q": "Tổ chức cộng sản nào ra đời đầu tiên ở Việt Nam?",
       "o": [
         {
@@ -2561,7 +2118,7 @@
       "src": "c1#25"
     },
     {
-      "n": 78,
+      "n": 65,
       "q": "Tổ chức Đông Dương Cộng sản Đảng được thành lập vào thời gian nào?",
       "o": [
         {
@@ -2594,7 +2151,7 @@
       "src": "c1#33"
     },
     {
-      "n": 79,
+      "n": 66,
       "q": "Tổ chức An Nam Cộng sản Đảng được thành lập vào thời gian nào?",
       "o": [
         {
@@ -2627,41 +2184,7 @@
       "src": "c1#34"
     },
     {
-      "n": 80,
-      "q": "Hội Việt Nam Cách mạng Thanh niên đã làm gì để truyền bá mạnh mẽ chủ nghĩa Mác-Lênin vào Việt Nam…",
-      "o": [
-        {
-          "key": "A",
-          "text": "bí mật đưa tác phẩm Đường cách mệnh của Nguyễn Ái Quốc về nước"
-        },
-        {
-          "key": "B",
-          "text": "đưa báo Thanh niên về nước"
-        },
-        {
-          "key": "C",
-          "text": "thực hiện chủ trương “vô sản hóa”"
-        },
-        {
-          "key": "D",
-          "text": "đưa lý luận giải phóng dân tộc của Nguyễn Ái Quốc về nước"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: Hội VN Cách mạng Thanh niên và sự ra đời ba tổ chức cộng sản (1925-1929)] Cuối năm 1928, Hội Việt Nam Cách mạng Thanh niên thực hiện chủ trương “vô sản hóa”, đưa hội viên vào nhà máy, hầm mỏ, đồn điền cùng sống, cùng làm với công nhân. Qua đó, chủ nghĩa Mác-Lênin được truyền bá trực tiếp vào phong trào công nhân, thúc đẩy phong trào phát triển mạnh và tạo cơ sở cho sự ra đời các tổ chức cộng sản.",
-        "w": {
-          "A": "Đường Kách mệnh (1927) là tài liệu huấn luyện, có được đưa về nước nhưng không phải biện pháp chủ yếu tạo bước truyền bá mạnh mẽ vào công nhân.",
-          "B": "Báo Thanh niên (từ 6-1925) là phương tiện tuyên truyền quan trọng nhưng chủ yếu đến được một bộ phận trí thức, hội viên.",
-          "D": "Đưa lý luận về nước là mục tiêu chung; con đường cụ thể giúp lý luận thấm sâu vào công nhân là phong trào vô sản hóa."
-        },
-        "d": "Câu có thể gây tranh cãi: Cả A, B, C, D đều là hoạt động truyền bá CN Mác-Lênin của Hội; 'vô sản hóa' chỉ là một cách."
-      },
-      "orig_n": 12,
-      "src": "c1#11"
-    },
-    {
-      "n": 81,
+      "n": 67,
       "q": "Các chiến lược chiến tranh Mĩ thực hiện ở miền Nam Việt Nam (1954-1975) đều…",
       "o": [
         {
@@ -2683,19 +2206,18 @@
       ],
       "a": "A",
       "x": {
-        "e": "[Nhóm: So sánh các chiến lược và hai cuộc kháng chiến] Dù hình thức khác nhau, các chiến lược chiến tranh của Mỹ ở miền Nam đều dùng chính sách bình định, lập ấp chiến lược, khu trù mật… nhằm chiếm đất, giành dân, tách dân khỏi cách mạng. Đây là điểm chung xuyên suốt từ 1954 đến 1975.",
+        "e": "[Nhóm: So sánh các chiến lược và hai cuộc kháng chiến] Các chiến lược chiến tranh của Mỹ đều dùng bình định, ấp chiến lược nhằm chiếm đất giành dân.",
         "w": {
-          "B": "Quân viễn chinh Mỹ và đồng minh chỉ trực tiếp tham chiến trong “Chiến tranh cục bộ” và một phần đầu “Việt Nam hóa chiến tranh”.",
-          "C": "Thủ đoạn “tìm diệt và bình định” là đặc trưng của “Chiến tranh cục bộ”.",
-          "D": "Mở rộng chiến tranh ra toàn Đông Dương chỉ có ở “Việt Nam hóa” và “Đông Dương hóa chiến tranh”."
-        },
-        "d": "Câu có thể gây tranh cãi: Cùng chủ đề 'điểm giống nhau của các chiến lược' với 209 và 228 nhưng đáp án khác nhau (A/A/D); dễ gây hiểu nhầm, nên gộp/thống nhất."
+          "B": "Quân viễn chinh chỉ có trong Chiến tranh cục bộ.",
+          "C": "Tìm diệt là đặc trưng Chiến tranh cục bộ.",
+          "D": "Mở rộng ra Đông Dương không có trong Chiến tranh đặc biệt."
+        }
       },
       "orig_n": 257,
       "src": "c2#205"
     },
     {
-      "n": 82,
+      "n": 68,
       "q": "Một trong những điểm giống nhau giữa các chiến lược chiến tranh của đế quốc Mĩ ở miền Nam Việt Nam (1954-1975) là đều…",
       "o": [
         {
@@ -2728,41 +2250,7 @@
       "src": "c2#225"
     },
     {
-      "n": 83,
-      "q": "Điểm giống nhau giữa cuộc kháng chiến chống Mĩ, cứu nước (1954- 1975) và Tổng khởi nghĩa tháng Tám năm 1945 ở Việt Nam là…",
-      "o": [
-        {
-          "key": "A",
-          "text": "có sự kết hợp giữa tiến công và nổi dậy"
-        },
-        {
-          "key": "B",
-          "text": "diễn ra khi có yếu tố thời cơ thuận lợi"
-        },
-        {
-          "key": "C",
-          "text": "nằm trong tiến trình cách mạng dân tộc dân chủ nhân dân"
-        },
-        {
-          "key": "D",
-          "text": "lực lượng chính trị đóng vai trò quyết định thắng lợi"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "[Nhóm: So sánh các chiến lược và hai cuộc kháng chiến] Cả Tổng khởi nghĩa tháng Tám 1945 và kháng chiến chống Mỹ, cứu nước đều nằm trong tiến trình cách mạng dân tộc dân chủ nhân dân do Đảng lãnh đạo, nhằm giải phóng dân tộc. Đây là điểm giống nhau về bản chất, tính chất cách mạng.",
-        "w": {
-          "A": "Kết hợp tiến công và nổi dậy chủ yếu thể hiện ở các đòn quyết định (1968, 1975), không phải đặc trưng chung về bản chất được đề hỏi.",
-          "B": "Yếu tố thời cơ là điểm giống về điều kiện, nhưng không bao quát bằng tính chất của cả tiến trình cách mạng.",
-          "D": "Lực lượng chính trị giữ vai trò quyết định ở Cách mạng tháng Tám; trong kháng chiến chống Mỹ, lực lượng quân sự giữ vai trò quyết định."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Điểm giống nhau' - B (có thời cơ thuận lợi) cũng đúng cho cả hai; C có thể không được coi là 'đúng nhất'."
-      },
-      "orig_n": 285,
-      "src": "c2#230"
-    },
-    {
-      "n": 84,
+      "n": 69,
       "q": "Quá trình kết thúc cuộc kháng chiến chống thực dân Pháp (1945 - 1954) và cuộc kháng chiến chống Mĩ, cứu nước (1954 - 1975) của nhân dân Việt Nam có điểm gì khác nhau?",
       "o": [
         {
@@ -2795,7 +2283,7 @@
       "src": "c2#243"
     },
     {
-      "n": 85,
+      "n": 70,
       "q": "Đảng Cộng sản và Chính phủ Việt Nam quyết định phát động hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mĩ (1945 - 1975) đều xuất phát từ…",
       "o": [
         {
@@ -2828,7 +2316,7 @@
       "src": "c2#244"
     },
     {
-      "n": 86,
+      "n": 71,
       "q": "Mĩ can thiệp sâu và dính líu trực tiếp vào cuộc chiến tranh của Pháp ở Đông Dương (1945 – 1954) vì…",
       "o": [
         {
@@ -2861,7 +2349,7 @@
       "src": "c2#102"
     },
     {
-      "n": 87,
+      "n": 72,
       "q": "Chọn câu trả lời đúng nhất: Ngày 23/12/1950, Mĩ kí với Pháp Hiệp định phòng thủ chung Đông Dương nhằm viện trợ cho Pháp về….",
       "o": [
         {
@@ -2894,7 +2382,7 @@
       "src": "c2#79"
     },
     {
-      "n": 88,
+      "n": 73,
       "q": "Từ những nam 1950 trở đi, đế quốc Mỹ đã can thiệp ngày càng sâu vào cuộc chiến tranh ở Đông Dương. Theo đó đến năm 1954, viện trợ của Mỹ cho Pháp đã tăng bao nhiêu % trong ngân sách chiến tranh ở Đông Dương?",
       "o": [
         {
@@ -2927,7 +2415,7 @@
       "src": "c2#96"
     },
     {
-      "n": 89,
+      "n": 74,
       "q": "Nội dung nào KHÔNG phản ánh đúng âm mưu của Mĩ ở Đông Dương trong những năm 1951 - 1953?",
       "o": [
         {
@@ -2960,7 +2448,7 @@
       "src": "c2#98"
     },
     {
-      "n": 90,
+      "n": 75,
       "q": "Khái niệm “hệ thống chính trị” lần đầu tiên được Đảng ta sử dụng khi nào?",
       "o": [
         {
@@ -2993,7 +2481,7 @@
       "src": "c3#5"
     },
     {
-      "n": 91,
+      "n": 76,
       "q": "Biện pháp tiếp tục đổi mới tổ chức và hoạt động của Quốc hội là nhằm xây dựng thành tố nào trong hệ thống chính trị Việt Nam?",
       "o": [
         {
@@ -3026,7 +2514,7 @@
       "src": "c3#76"
     },
     {
-      "n": 92,
+      "n": 77,
       "q": "Trong các thành tố của hệ thống chính trị ở Việt Nam hiện nay, vai trò giám sát và phản biện xã hội là thuộc thành tố nào trong hệ thống chính trị Việt Nam?",
       "o": [
         {
@@ -3059,7 +2547,7 @@
       "src": "c3#80"
     },
     {
-      "n": 93,
+      "n": 78,
       "q": "Trong các thành tố của hệ thống chính trị ở Việt Nam hiện nay, thành tố nào sau đây vừa lãnh đạo hệ thống chính trị, vừa là bộ phận của hệ thống đó?",
       "o": [
         {
@@ -3092,7 +2580,7 @@
       "src": "c3#104"
     },
     {
-      "n": 94,
+      "n": 79,
       "q": "Cương lĩnh đầu tiên của Đảng đã xác định mục tiêu chiến lược của cách mạng Việt Nam là gì?",
       "o": [
         {
@@ -3125,7 +2613,7 @@
       "src": "c1#41"
     },
     {
-      "n": 95,
+      "n": 80,
       "q": "Sau Hội nghị thành lập Đảng, Ban chấp hành Trung ương lâm thời của Đảng được thành lập do ai đứng đầu?",
       "o": [
         {
@@ -3158,7 +2646,7 @@
       "src": "c1#42"
     },
     {
-      "n": 96,
+      "n": 81,
       "q": "Vào thời điểm nào Nguyễn Ái Quốc gửi Quốc tế Cộng sản bản Báo cáo về việc thành lập Đảng Cộng sản Việt Nam?",
       "o": [
         {

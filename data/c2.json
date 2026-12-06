@@ -39,39 +39,6 @@
     },
     {
       "n": 2,
-      "q": "Hội nghị Ban thường vụ Trung Đảng họp mở rộng quyết định phát động cuộc kháng chiến toàn quốc họp vào thời gian nào?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Ngày 18-12-1946"
-        },
-        {
-          "key": "B",
-          "text": "Ngày 19-12-1946"
-        },
-        {
-          "key": "C",
-          "text": "Ngày 20-12-1946"
-        },
-        {
-          "key": "D",
-          "text": "Ngày 22-12-1946"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "Trong hai ngày 18 và 19-12-1946, Hội nghị Ban Thường vụ Trung ương Đảng họp mở rộng tại làng Vạn Phúc (Hà Đông) do Chủ tịch Hồ Chí Minh chủ trì, quyết định phát động kháng chiến toàn quốc. Ngày 19-12 là ngày Hội nghị ra quyết định chính thức và cũng là ngày cuộc kháng chiến nổ ra.",
-        "w": {
-          "A": "Ngày 18-12-1946 Hội nghị mới bắt đầu họp, quyết định cuối cùng được đưa ra vào ngày 19-12.",
-          "C": "Ngày 20-12-1946 là ngày Lời kêu gọi toàn quốc kháng chiến được phát trên đài, Hội nghị đã kết thúc.",
-          "D": "Ngày 22-12-1946 cuộc kháng chiến đã nổ ra được ba ngày, Hội nghị đã kết thúc từ trước."
-        },
-        "d": "Câu có thể gây tranh cãi: Hội nghị họp 2 ngày 18 và 19-12; đáp án lưu 19 nhưng 18 cũng bảo vệ được (ngày bắt đầu/quyết định). Đề không nói rõ mốc nào."
-      },
-      "orig_n": 3
-    },
-    {
-      "n": 3,
       "q": "Quân đội Đồng minh nào dưới đây dưới danh nghĩa giải giáp quân Nhật kéo vào nước Việt Nam từ vĩ tuyến 16 trở vào Nam?",
       "o": [
         {
@@ -103,7 +70,7 @@
       "orig_n": 4
     },
     {
-      "n": 4,
+      "n": 3,
       "q": "Sau Cách mạng tháng Tám năm 1945, ngân sách nhà nước trống rỗng, kho bạc của nhà nước Việt Nam còn khoảng…",
       "o": [
         {
@@ -135,7 +102,7 @@
       "orig_n": 6
     },
     {
-      "n": 5,
+      "n": 4,
       "q": "Những văn kiện nào dưới đây được coi như Cương lĩnh kháng chiến của Đảng ta:",
       "o": [
         {
@@ -167,40 +134,7 @@
       "orig_n": 7
     },
     {
-      "n": 6,
-      "q": "Sau cách mạng tháng Tám năm 1945, khó khăn lớn nhất đưa nước Việt Nam vào tình thế “ngàn cân treo sợi tóc” là gì?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Khó khăn về thù trong, giặc ngoài"
-        },
-        {
-          "key": "B",
-          "text": "Hơn 90% dân số không biết chữ"
-        },
-        {
-          "key": "C",
-          "text": "Ngân sách nhà nước trống rỗng, tài chính nước Việt Nam rối loạn"
-        },
-        {
-          "key": "D",
-          "text": "Nạn đói, nạn dốt đe dọa nghiêm trọng đến nhân dân Việt Nam"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "Sau Cách mạng tháng Tám, nước ta cùng lúc phải đối phó với giặc ngoài (quân Tưởng ở miền Bắc, quân Anh và Pháp ở miền Nam) và thù trong (các thế lực phản động tay sai). Đây là nguy cơ trực tiếp đe dọa sự tồn vong của chính quyền cách mạng nên được xem là khó khăn lớn nhất.",
-        "w": {
-          "B": "Nạn dốt (hơn 90% dân số mù chữ) là khó khăn lớn nhưng không trực tiếp đe dọa sự tồn tại của chính quyền như thù trong, giặc ngoài.",
-          "C": "Khó khăn tài chính là nghiêm trọng nhưng không phải nguy cơ hàng đầu.",
-          "D": "Nạn đói, nạn dốt là “giặc đói”, “giặc dốt”, còn nguy hiểm nhất là “giặc ngoại xâm” cùng nội phản."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Khó khăn lớn nhất' mơ hồ: A (thù trong giặc ngoài) và D (nạn đói, nạn dốt) đều là khó khăn nêu trong giáo trình; đáp án A chỉ đúng theo cách hiểu 'ngàn cân treo sợi tóc'."
-      },
-      "orig_n": 8
-    },
-    {
-      "n": 7,
+      "n": 5,
       "q": "Nhiệm vụ hàng đầu của nhân dân ta trong quá trình kháng chiến chống thực dân Pháp:",
       "o": [
         {
@@ -232,7 +166,7 @@
       "orig_n": 9
     },
     {
-      "n": 8,
+      "n": 6,
       "q": "Sau Cách mạng tháng Tám năm 1945, tàn dư văn hóa lạc hậu của chế độ thực dân, phong kiến để lại hết sức nặng nề…",
       "o": [
         {
@@ -264,7 +198,7 @@
       "orig_n": 10
     },
     {
-      "n": 9,
+      "n": 7,
       "q": "Đầu năm 1948, TW Đảng đã đề ra cách thức thực hiện cách mạng ruộng đất theo đường lối riêng biệt của cách mạng Việt Nam, đó là:",
       "o": [
         {
@@ -296,7 +230,7 @@
       "orig_n": 11
     },
     {
-      "n": 10,
+      "n": 8,
       "q": "Cuộc tổng tuyển cử đầu tiên bầu Quốc hội nước Việt Nam Dân chủ Cộng hòa diễn ra vào thời gian nào?",
       "o": [
         {
@@ -328,7 +262,7 @@
       "orig_n": 12
     },
     {
-      "n": 11,
+      "n": 9,
       "q": "Theo hội nghị Pốtđam, quân Trung Hoa Dân Quốc vào Việt Nam để…",
       "o": [
         {
@@ -360,7 +294,7 @@
       "orig_n": 14
     },
     {
-      "n": 12,
+      "n": 10,
       "q": "Trong thời kỳ kháng chiến chống Pháp, khẩu hiệu \"Tích cực cầm cự và chuẩn bị tổng phản công\" được nêu ra khi nào?",
       "o": [
         {
@@ -392,7 +326,7 @@
       "orig_n": 16
     },
     {
-      "n": 13,
+      "n": 11,
       "q": "Trong tạm ước 14/9/1946, Việt Nam tiếp tục nhân nhượng cho Pháp một số quyền lợi về",
       "o": [
         {
@@ -424,7 +358,7 @@
       "orig_n": 19
     },
     {
-      "n": 14,
+      "n": 12,
       "q": "Tháng 3-1951, Đại Hội thống nhất Việt Minh và Liên Việt thành…",
       "o": [
         {
@@ -456,7 +390,7 @@
       "orig_n": 20
     },
     {
-      "n": 15,
+      "n": 13,
       "q": "Việt Nam kí với Pháp Hiệp định Sơ bộ ngày 6/3/1946 nhằm mục đích gì?",
       "o": [
         {
@@ -488,7 +422,7 @@
       "orig_n": 21
     },
     {
-      "n": 16,
+      "n": 14,
       "q": "Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được Quốc hội thông qua vào thời gian nào?",
       "o": [
         {
@@ -520,7 +454,7 @@
       "orig_n": 22
     },
     {
-      "n": 17,
+      "n": 15,
       "q": "Việt Nam đã bắt đầu đặt quan hệ ngoại giao với Trung Quốc, Liên Xô và một số nước khác vào thời điểm nào?",
       "o": [
         {
@@ -552,7 +486,7 @@
       "orig_n": 23
     },
     {
-      "n": 18,
+      "n": 16,
       "q": "Nội dung nào không phản ánh đúng thuận lợi của Việt Nam sau Cách mạng tháng Tám 1945?",
       "o": [
         {
@@ -584,7 +518,7 @@
       "orig_n": 24
     },
     {
-      "n": 19,
+      "n": 17,
       "q": "Nhằm xây dựng và củng cố chính quyền cách mạng, tháng 5/1946 lực lượng vũ trang của Việt Nam được đổi tên thành…",
       "o": [
         {
@@ -616,7 +550,7 @@
       "orig_n": 25
     },
     {
-      "n": 20,
+      "n": 18,
       "q": "Để phá thế bao vây cô lập, phát triển lực lượng và giành thế chủ động, tháng 6-1950, lần đầu tiên TW Đảng đã chủ trương mở chiến dịch tiến công quy mô lớn. Đó là:",
       "o": [
         {
@@ -648,7 +582,7 @@
       "orig_n": 26
     },
     {
-      "n": 21,
+      "n": 19,
       "q": "Quân Trung Hoa Dân Quốc vào nước Việt Nam nhằm âm mưu gì?",
       "o": [
         {
@@ -680,7 +614,7 @@
       "orig_n": 27
     },
     {
-      "n": 22,
+      "n": 20,
       "q": "Trong thời gian từ tháng 8/1945 – tháng 3/1946, chủ trương của Đảng Cộng sản Đông Dương khi đấu tranh với quân Trung Hoa Dân Quốc và bọn phản cách mạng ở miền Bắc là gì?",
       "o": [
         {
@@ -712,7 +646,7 @@
       "orig_n": 28
     },
     {
-      "n": 23,
+      "n": 21,
       "q": "Ngày 8/9/1945 Chủ tịch Hồ Chí Minh kí sắc lệnh thành lập Nha Bình dân học vụ, đây là cơ quan chuyên trách về việc gì?",
       "o": [
         {
@@ -744,7 +678,7 @@
       "orig_n": 29
     },
     {
-      "n": 24,
+      "n": 22,
       "q": "Trong Hiệp định Sơ bộ ngày 6/3/1946, Chính phủ Pháp công nhận nước Việt Nam Dân chủ Cộng hòa là…",
       "o": [
         {
@@ -776,7 +710,7 @@
       "orig_n": 30
     },
     {
-      "n": 25,
+      "n": 23,
       "q": "Ý nghĩa của chiến thắng Biên Giới Thu - Đông đối với cách mạng Việt Nam….",
       "o": [
         {
@@ -808,7 +742,7 @@
       "orig_n": 31
     },
     {
-      "n": 26,
+      "n": 24,
       "q": "Để khắc phục tình trạng khó khăn về tài chính sau Cách mạng tháng Tám năm 1945, Chính phủ nước Việt Nam Dân chủ Cộng hòa kêu gọi…",
       "o": [
         {
@@ -830,18 +764,17 @@
       ],
       "a": "D",
       "x": {
-        "e": "Để khắc phục khó khăn tài chính, Chính phủ dựa vào tinh thần tự nguyện đóng góp của nhân dân qua “Quỹ độc lập” và “Tuần lễ vàng”, thu được khoảng 370 kg vàng và hàng chục triệu đồng. Sau đó ta phát hành tiền Việt Nam (từ 1946).",
+        "e": "Chính phủ khắc phục khó khăn tài chính bằng cách vận động nhân dân tự nguyện đóng góp qua Quỹ Độc lập và Tuần lễ Vàng (9/1945).",
         "w": {
-          "A": "Cải cách ruộng đất là chủ trương của những năm 1953–1956, không nhằm giải quyết tài chính năm 1945.",
-          "B": "“Ngày đồng tâm” là phong trào nhịn ăn để cứu đói, không phải giải quyết tài chính.",
-          "C": "Tăng gia sản xuất là biện pháp cơ bản để chống nạn đói."
-        },
-        "d": "Câu có thể gây tranh cãi: Phương án C (tăng gia sản xuất) cũng là biện pháp Chính phủ kêu gọi; D (tự nguyện đóng góp) chỉ đúng nếu hiểu đúng theo Quỹ độc lập/Tuần lễ vàng; trùng ý câu 31 rõ hơn."
+          "A": "Cải cách ruộng đất không phải biện pháp tài chính 1945.",
+          "B": "Ngày đồng tâm nhằm cứu đói.",
+          "C": "Tăng gia sản xuất nhằm chống đói."
+        }
       },
       "orig_n": 32
     },
     {
-      "n": 27,
+      "n": 25,
       "q": "Việc giải quyết thành công nạn đói, nạn dốt và khó khăn về tài chính sau Cách mạng tháng Tám năm 1945 ở Việt Nam có ý nghĩa gì?",
       "o": [
         {
@@ -873,7 +806,7 @@
       "orig_n": 33
     },
     {
-      "n": 28,
+      "n": 26,
       "q": "Thời gian và địa điểm diễn ra Đại hội Đảng toàn quốc lần thứ hai là…",
       "o": [
         {
@@ -905,7 +838,7 @@
       "orig_n": 34
     },
     {
-      "n": 29,
+      "n": 27,
       "q": "Hãy điền đáp án đúng vào câu sau đây: “Bằng việc kí Hiệp định Sơ bộ 6/3/1946 và Tạm ước 14/9/1946, Việt Nam đã đập Việt Nam âm mưu của……”.",
       "o": [
         {
@@ -937,7 +870,7 @@
       "orig_n": 35
     },
     {
-      "n": 30,
+      "n": 28,
       "q": "Sau cách mạng tháng Tám năm 1945, Chính phủ đã phát động phong trào gì để giải quyết khó khăn về tài chính?",
       "o": [
         {
@@ -969,7 +902,7 @@
       "orig_n": 37
     },
     {
-      "n": 31,
+      "n": 29,
       "q": "Đại hội Đảng toàn quốc lần thứ hai của Đảng Lao Động Việt Nam đã thông qua một văn kiện mang tính chất cương lĩnh. Đó là:",
       "o": [
         {
@@ -1001,7 +934,7 @@
       "orig_n": 38
     },
     {
-      "n": 32,
+      "n": 30,
       "q": "Chọn phương án đúng nhất: Biện pháp của Đảng để đối phó với quân Trung Hoa Dân Quốc và bọn phản cách mạng ở miền Bắc là nhân nhượng cho chúng một số yêu sách về…",
       "o": [
         {
@@ -1033,7 +966,7 @@
       "orig_n": 39
     },
     {
-      "n": 33,
+      "n": 31,
       "q": "Sau Cách mạng tháng Tám năm 1945, Đảng và nhân dân đã thực hiện biện pháp mang tính chất hàng đầu và lâu dài để giải quyết căn bản nạn đói là…",
       "o": [
         {
@@ -1065,7 +998,7 @@
       "orig_n": 41
     },
     {
-      "n": 34,
+      "n": 32,
       "q": "Tác giả tác phẩm “Kháng chiến nhất định thắng lợi” là của ai?",
       "o": [
         {
@@ -1097,7 +1030,7 @@
       "orig_n": 42
     },
     {
-      "n": 35,
+      "n": 33,
       "q": "Khi bắt đầu tiến hành xâm lược Việt Nam, thực dân Pháp đã thực hiện chiến lược:",
       "o": [
         {
@@ -1129,7 +1062,7 @@
       "orig_n": 45
     },
     {
-      "n": 36,
+      "n": 34,
       "q": "Ngày 15-10-1947, để đối phó với cuộc tấn công của thực dân Pháp lên căn cứ địa Việt Bắc, Ban thường vụ Trung ương Đảng đã đề ra…",
       "o": [
         {
@@ -1161,7 +1094,7 @@
       "orig_n": 46
     },
     {
-      "n": 37,
+      "n": 35,
       "q": "Bài học kinh nghiệm từ việc kí kết Hiệp định Sơ bộ (6-3-1946) được Đảng ta vận dụng như thế nào trong chính sách đối ngoại hiện nay?",
       "o": [
         {
@@ -1193,7 +1126,7 @@
       "orig_n": 48
     },
     {
-      "n": 38,
+      "n": 36,
       "q": "Ở Việt Nam, tín hiệu kháng chiến toàn quốc chống thực dân Pháp nổ ra đầu tiên ở đâu?",
       "o": [
         {
@@ -1225,7 +1158,7 @@
       "orig_n": 49
     },
     {
-      "n": 39,
+      "n": 37,
       "q": "Để thúc đẩy cuộc kháng chiến tiến lên, theo sáng kiến của Chủ tịch Hồ Chí Minh, ngày 27-3-1948, Ban Thường vụ TW Đảng ra chỉ thị…",
       "o": [
         {
@@ -1257,7 +1190,7 @@
       "orig_n": 50
     },
     {
-      "n": 40,
+      "n": 38,
       "q": "Cuộc chiến đấu chống Pháp ở đô thị của quân và dân Hà Nội diễn ra trong bao nhiêu ngày đêm?",
       "o": [
         {
@@ -1289,7 +1222,7 @@
       "orig_n": 51
     },
     {
-      "n": 41,
+      "n": 39,
       "q": "Chiến dịch nào còn có tên là chiến dịch Hoàng Hoa Thám?",
       "o": [
         {
@@ -1321,7 +1254,7 @@
       "orig_n": 52
     },
     {
-      "n": 42,
+      "n": 40,
       "q": "Sau Cách mạng tháng Tám đến 1954 kẻ thù chính của nhân dân Việt Nam là…",
       "o": [
         {
@@ -1353,7 +1286,7 @@
       "orig_n": 53
     },
     {
-      "n": 43,
+      "n": 41,
       "q": "Căn cứ địa cách mạng của Việt Nam trong cuộc kháng chiến chống Pháp xâm lược lần thứ hai là…",
       "o": [
         {
@@ -1385,7 +1318,7 @@
       "orig_n": 54
     },
     {
-      "n": 44,
+      "n": 42,
       "q": "Hội nghị văn hoá toàn quốc lần thứ hai diễn ra khi nào?",
       "o": [
         {
@@ -1417,40 +1350,7 @@
       "orig_n": 55
     },
     {
-      "n": 45,
-      "q": "Ý nào sau đây là nguyên tắc quan trọng nhất của Đảng Cộng sản Đông Dương trong chính sách đối ngoại giai đoạn 1945-1946?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Tránh một lúc phải đối đầu với nhiều kẻ thù"
-        },
-        {
-          "key": "B",
-          "text": "Mềm dẻo về sách lược, cứng rắn về nguyên tắc"
-        },
-        {
-          "key": "C",
-          "text": "Không chủ động khơi mào đối đầu quân sự với đối phương"
-        },
-        {
-          "key": "D",
-          "text": "Tranh thủ thời gian hòa bình để xây dựng, củng cố lực lượng"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "Trong đối ngoại 1945–1946, Đảng lấy “cứng rắn về nguyên tắc, mềm dẻo về sách lược” làm nguyên tắc chỉ đạo: giữ vững độc lập, chủ quyền nhưng linh hoạt hòa hoãn, nhân nhượng có giới hạn. Các nguyên tắc khác đều xuất phát từ nguyên tắc cốt lõi này.",
-        "w": {
-          "A": "Tránh đối đầu cùng lúc với nhiều kẻ thù là mục đích sách lược, không phải nguyên tắc quan trọng nhất.",
-          "C": "Không khơi mào xung đột chỉ là một biểu hiện của sự mềm dẻo.",
-          "D": "Tranh thủ thời gian hòa bình là mục tiêu của hòa hoãn, không phải nguyên tắc chỉ đạo."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Nguyên tắc quan trọng nhất' mơ hồ: A (tránh nhiều kẻ thù), C, D đều là chủ trương trong giai đoạn này; chỉ B là câu quen thuộc nên mới được chọn."
-      },
-      "orig_n": 56
-    },
-    {
-      "n": 46,
+      "n": 43,
       "q": "Đại hội Văn hoá toàn quốc lần thứ hai xác định phương châm xây dựng nền văn hoá mới:",
       "o": [
         {
@@ -1482,7 +1382,7 @@
       "orig_n": 57
     },
     {
-      "n": 47,
+      "n": 44,
       "q": "Tại sao Đảng lại lựa chọn giải pháp thương lượng với Pháp?",
       "o": [
         {
@@ -1514,7 +1414,7 @@
       "orig_n": 59
     },
     {
-      "n": 48,
+      "n": 45,
       "q": "Việc kí Hiệp định Sơ bộ ngày 6/3/1946 chứng tỏ…",
       "o": [
         {
@@ -1546,7 +1446,7 @@
       "orig_n": 60
     },
     {
-      "n": 49,
+      "n": 46,
       "q": "Văn kiện nào dưới đây KHÔNG được coi như Cương lĩnh kháng chiến của Đảng ta:",
       "o": [
         {
@@ -1578,7 +1478,7 @@
       "orig_n": 61
     },
     {
-      "n": 50,
+      "n": 47,
       "q": "Trận đánh tiêu biểu nhất của Việt Nam trên đường số 4 trong chiến dịch Việt Bắc thu – đông năm 1947 là…",
       "o": [
         {
@@ -1610,7 +1510,7 @@
       "orig_n": 62
     },
     {
-      "n": 51,
+      "n": 48,
       "q": "Để chuẩn bị tấn công lên Việt Bắc lần thứ hai, Pháp – Mĩ thực hiện kế hoạch nào?",
       "o": [
         {
@@ -1642,7 +1542,7 @@
       "orig_n": 63
     },
     {
-      "n": 52,
+      "n": 49,
       "q": "Cụm cứ điểm nào được Việt Nam chọn làm nơi mở đầu cho chiến dịch Biên giới thu - đông năm 1950?",
       "o": [
         {
@@ -1674,7 +1574,7 @@
       "orig_n": 64
     },
     {
-      "n": 53,
+      "n": 50,
       "q": "Chọn phương án đúng nhất: Phương châm chiến lược của cuộc kháng chiến chống Pháp là:",
       "o": [
         {
@@ -1706,7 +1606,7 @@
       "orig_n": 66
     },
     {
-      "n": 54,
+      "n": 51,
       "q": "Sự kiện mở đầu cho sự hoà hoãn giữa Việt Nam và Pháp…",
       "o": [
         {
@@ -1738,7 +1638,7 @@
       "orig_n": 71
     },
     {
-      "n": 55,
+      "n": 52,
       "q": "Sau khi ký bản Hiệp định Sơ bộ, ngày 9-3-1946, Ban thường vụ Trung ương Đảng đã ra…",
       "o": [
         {
@@ -1770,7 +1670,7 @@
       "orig_n": 72
     },
     {
-      "n": 56,
+      "n": 53,
       "q": "Sau bản Hiệp định sơ bộ, ngày 14-9 Chủ tịch Hồ Chí Minh đã thay mặt Chính phủ ký bản Tạm ước với Chính phủ Pháp với nội dung:",
       "o": [
         {
@@ -1802,7 +1702,7 @@
       "orig_n": 73
     },
     {
-      "n": 57,
+      "n": 54,
       "q": "Cuối năm 1946, thực dân Pháp đã bội ước, liên tục tăng cường khiêu khích và lấn chiếm thêm một số địa điểm như:",
       "o": [
         {
@@ -1824,18 +1724,17 @@
       ],
       "a": "D",
       "x": {
-        "e": "Cuối năm 1946, Pháp bội ước, tăng cường khiêu khích: đánh chiếm Hải Phòng, thị xã Lạng Sơn (11-1946), đổ bộ lên Đà Nẵng và gây nhiều vụ khiêu khích, thảm sát ở Hà Nội (12-1946), rồi gửi tối hậu thư đòi ta giải tán tự vệ. Đáp án D bao quát đủ các địa điểm này.",
+        "e": "Cuối 1946 Pháp đánh chiếm Hải Phòng, thị xã Lạng Sơn, đóng chiếm Đà Nẵng và khiêu khích, chiếm trụ sở cơ quan ta ở Hà Nội.",
         "w": {
-          "A": "Đúng nhưng chưa đủ, còn thiếu Đà Nẵng và Hà Nội.",
-          "B": "Sài Gòn bị Pháp đánh chiếm từ 23-9-1945, không phải sự kiện cuối năm 1946.",
-          "C": "Hải Dương, Lào Cai, Yên Bái không phải là các điểm tiêu biểu bị Pháp lấn chiếm cuối năm 1946."
-        },
-        "d": "Câu có thể gây tranh cãi: Giải thích bác phương án C nói Hải Dương 'không phải điểm tiêu biểu', mâu thuẫn giáo trình (Hải Dương là điểm bị đóng chiếm); đáp án D vẫn hợp lý nhưng C có phần đúng."
+          "A": "Chưa đủ, thiếu Đà Nẵng, Hà Nội.",
+          "B": "Sài Gòn bị Pháp chiếm từ 9-1945.",
+          "C": "Lào Cai, Yên Bái không phải điểm lấn chiếm cuối 1946."
+        }
       },
       "orig_n": 74
     },
     {
-      "n": 58,
+      "n": 55,
       "q": "Hiệp ước Hoa - Pháp được ký kết ở đâu?",
       "o": [
         {
@@ -1867,7 +1766,7 @@
       "orig_n": 75
     },
     {
-      "n": 59,
+      "n": 56,
       "q": "Nước đầu tiên công nhận và đặt quan hệ ngoại giao với Chính phủ Việt Nam Dân chủ Cộng hòa là…",
       "o": [
         {
@@ -1899,7 +1798,7 @@
       "orig_n": 79
     },
     {
-      "n": 60,
+      "n": 57,
       "q": "Tài liệu nào dưới đây lần đầu tiên khẳng định sự nhân nhượng của nhân dân Việt Nam đối với thực dân Pháp xâm lược đã đến giới hạn cuối cùng?",
       "o": [
         {
@@ -1931,7 +1830,7 @@
       "orig_n": 81
     },
     {
-      "n": 61,
+      "n": 58,
       "q": "Đường lối kháng chiến chống thực dân Pháp của Đảng KHÔNG được thể hiện văn kiện lịch sử nào dưới đây?",
       "o": [
         {
@@ -1963,7 +1862,7 @@
       "orig_n": 82
     },
     {
-      "n": 62,
+      "n": 59,
       "q": "“Chúng ta thà hi sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ… ” là đoạn trích trong văn kiện nào?",
       "o": [
         {
@@ -1995,7 +1894,7 @@
       "orig_n": 83
     },
     {
-      "n": 63,
+      "n": 60,
       "q": "Chính cương Đảng Lao động Việt Nam tháng 2-1951 đã nêu ra các tính chất của xã hội Việt Nam:",
       "o": [
         {
@@ -2027,7 +1926,7 @@
       "orig_n": 84
     },
     {
-      "n": 64,
+      "n": 61,
       "q": "Hai đối tượng của cách mạng Việt Nam được nêu ra tại Chính cương Đảng Lao động Việt Nam:",
       "o": [
         {
@@ -2059,7 +1958,7 @@
       "orig_n": 85
     },
     {
-      "n": 65,
+      "n": 62,
       "q": "Con đường đi lên chủ nghĩa xã hội được nêu ra tại Chính cương Đảng Lao động Việt Nam trải qua mấy giai đoạn?",
       "o": [
         {
@@ -2091,7 +1990,7 @@
       "orig_n": 86
     },
     {
-      "n": 66,
+      "n": 63,
       "q": "Lực lượng tạo nên động lực cho cách mạng Việt Nam được nêu ra trong Chính cương Đảng Lao động Việt Nam:",
       "o": [
         {
@@ -2123,7 +2022,7 @@
       "orig_n": 87
     },
     {
-      "n": 67,
+      "n": 64,
       "q": "Sau thất bại ở Việt Bắc thu – đông năm 1947, Pháp buộc phải chuyển từ “đánh nhanh, thắng nhanh” sang…",
       "o": [
         {
@@ -2155,7 +2054,7 @@
       "orig_n": 88
     },
     {
-      "n": 68,
+      "n": 65,
       "q": "Thắng lợi của quân dân Việt Nam trong cuộc chiến đấu chống thực dân Pháp ở các đô thị phía Bắc vĩ tuyến 16 (từ tháng 12/1946 đến tháng 2/1947) đã…",
       "o": [
         {
@@ -2187,40 +2086,7 @@
       "orig_n": 90
     },
     {
-      "n": 69,
-      "q": "Thực chất của chính sách dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh của thực dân Pháp sau 1947 là gì?",
-      "o": [
-        {
-          "key": "A",
-          "text": "tiến hành chiến tranh tổng lực"
-        },
-        {
-          "key": "B",
-          "text": "Chuyển sang chiến lược đánh lâu dài"
-        },
-        {
-          "key": "C",
-          "text": "tiến hành chiến tranh xâm lược kiểu mới"
-        },
-        {
-          "key": "D",
-          "text": "tiến hành chiến tranh đánh nhanh thắng nhanh"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "Sau thất bại ở Việt Bắc 1947, Pháp buộc chuyển từ đánh nhanh thắng nhanh sang đánh lâu dài, và chính sách “dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh” là biểu hiện của chiến lược đánh lâu dài đó. Pháp tận dụng sức người, sức của tại chỗ để kéo dài chiến tranh.",
-        "w": {
-          "A": "“Chiến tranh tổng lực” là thuật ngữ gắn với các kế hoạch sau năm 1950 của Pháp, không phải thực chất của chính sách trên.",
-          "C": "“Chiến tranh xâm lược kiểu mới” là cách gọi chiến tranh của Mỹ ở miền Nam sau 1954.",
-          "D": "Đánh nhanh thắng nhanh đã phá sản năm 1947, chính sách này ra đời để thay thế nó."
-        },
-        "d": "Câu có thể gây tranh cãi: Đề hỏi 'thực chất' của chính sách dùng người Việt đánh người Việt nhưng đáp án 'chuyển sang chiến lược đánh lâu dài' không phải bản chất chính sách; phương án C ('chiến tranh xâm lược kiểu mới') cũng bảo vệ được. Trùng câu 68."
-      },
-      "orig_n": 91
-    },
-    {
-      "n": 70,
+      "n": 66,
       "q": "“Bất kì đàn ông, đàn bà, người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc”. Đoạn trích trên trong “Lời kêu gọi toàn quốc kháng chiến” đã thể hiện rõ tư tưởng…",
       "o": [
         {
@@ -2252,7 +2118,7 @@
       "orig_n": 92
     },
     {
-      "n": 71,
+      "n": 67,
       "q": "Nền tảng của khối đại đoàn kết dân tộc được đảng Lao Động Việt Nam xác định tại Đại hội II…",
       "o": [
         {
@@ -2284,7 +2150,7 @@
       "orig_n": 94
     },
     {
-      "n": 72,
+      "n": 68,
       "q": "Thắng lợi nào của Việt Nam đã đánh bại hoàn toàn kế hoạch “đánh nhanh thắng nhanh” của Pháp buộc chúng phải chuyển sang đánh lâu dài với Việt Nam?",
       "o": [
         {
@@ -2316,7 +2182,7 @@
       "orig_n": 95
     },
     {
-      "n": 73,
+      "n": 69,
       "q": "Trong kháng chiến chống Pháp, Đảng chủ trương “vừa đánh vừa bồi dưỡng sức dân, vừa đánh vừa chuyển hóa lực lượng giữa Việt Nam và địch, tận dụng chuyển biến của tình hình thế giới có lợi cho cuộc kháng chiến, giành thắng lợi từng bước,…”. Điều này chứng tỏ nội dung nào trong đường lối kháng chiến chống Pháp của Đảng Cộng sản Đông Dương?",
       "o": [
         {
@@ -2348,7 +2214,7 @@
       "orig_n": 96
     },
     {
-      "n": 74,
+      "n": 70,
       "q": "Âm mưu của Pháp trong cuộc tấn công quy mô lên Việt Bắc năm 1947 là gì?",
       "o": [
         {
@@ -2380,7 +2246,7 @@
       "orig_n": 97
     },
     {
-      "n": 75,
+      "n": 71,
       "q": "Điều lệ mới của Đảng Lao Động đã xác định Đảng đại diện cho quyền lợi của…",
       "o": [
         {
@@ -2412,7 +2278,7 @@
       "orig_n": 98
     },
     {
-      "n": 76,
+      "n": 72,
       "q": "Nền tảng tư tưởng và kim chỉ nam được Đảng ta xác định tại Đại hội II là:",
       "o": [
         {
@@ -2444,7 +2310,7 @@
       "orig_n": 100
     },
     {
-      "n": 77,
+      "n": 73,
       "q": "Đai hội Đảng toàn quốc lần thứ hai đã bầu ai làm Tổng Bí thư Đảng Lao Động Việt Nam?",
       "o": [
         {
@@ -2476,7 +2342,7 @@
       "orig_n": 101
     },
     {
-      "n": 78,
+      "n": 74,
       "q": "Hiệp định phòng thủ chung Đông Dương ngày 23/12/1950 được kí kết bởi những nước nào?",
       "o": [
         {
@@ -2508,40 +2374,7 @@
       "orig_n": 102
     },
     {
-      "n": 79,
-      "q": "Trong tiến trình hình thành và phát triển từ năm 1930-1951, Đảng Cộng sản Việt Nam đã đề ra bao nhiêu Cương lĩnh chính trị và vào thời điểm nào?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Cương lĩnh năm 1930"
-        },
-        {
-          "key": "B",
-          "text": "2 cương lĩnh vào năm 1930 và 1945"
-        },
-        {
-          "key": "C",
-          "text": "3 cương lĩnh vào năm 1930, 1945, 1951"
-        },
-        {
-          "key": "D",
-          "text": "3 cương lĩnh vào năm 1930, 1951 (năm 1930 ra đời 2 cương lĩnh)"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Từ 1930 đến 1951, Đảng có ba cương lĩnh: năm 1930 có hai văn kiện là Cương lĩnh chính trị đầu tiên (Chánh cương vắn tắt, Sách lược vắn tắt, tháng 2/1930) và Luận cương chính trị (tháng 10/1930); năm 1951 có Chính cương Đảng Lao động Việt Nam thông qua tại Đại hội II. Vì vậy phương án ghi rõ “năm 1930 ra đời 2 cương lĩnh” là chính xác.",
-        "w": {
-          "A": "Chỉ nêu Cương lĩnh tháng 2/1930, bỏ sót Luận cương tháng 10/1930 và Chính cương năm 1951.",
-          "B": "Năm 1945 Đảng không ban hành cương lĩnh; văn kiện năm 1945 là các chỉ thị, nghị quyết lãnh đạo Tổng khởi nghĩa và kháng chiến kiến quốc.",
-          "C": "Đếm đủ ba nhưng đặt sai một mốc vào năm 1945, trong khi hai cương lĩnh đều ra đời năm 1930."
-        },
-        "d": "Câu có thể gây tranh cãi: Cách đếm '3 cương lĩnh' (tính cả Luận cương 1930) gây tranh cãi; phương án D chứa chú thích ngoặc làm lộ đáp án và khác C chỉ ở mốc 1945."
-      },
-      "orig_n": 103
-    },
-    {
-      "n": 80,
+      "n": 75,
       "q": "Chọn câu trả lời đúng nhất: Ngày 23/12/1950, Mĩ kí với Pháp Hiệp định phòng thủ chung Đông Dương nhằm viện trợ cho Pháp về….",
       "o": [
         {
@@ -2573,7 +2406,7 @@
       "orig_n": 105
     },
     {
-      "n": 81,
+      "n": 76,
       "q": "Đến năm 1951, Đảng ta đã tiến hành bao nhiêu kỳ Đại hội và trong khoảng thời gian nào?",
       "o": [
         {
@@ -2605,7 +2438,7 @@
       "orig_n": 106
     },
     {
-      "n": 82,
+      "n": 77,
       "q": "Chọn phương án đúng nhất: Nhiệm vụ cách mạng được nêu ra tại Chính cương Đảng Lao động Việt Nam:",
       "o": [
         {
@@ -2637,7 +2470,7 @@
       "orig_n": 108
     },
     {
-      "n": 83,
+      "n": 78,
       "q": "Đại hội đại biểu lần thứ II của Đảng (tháng 2/1951) quyết định đưa Đảng ra hoạt động công khai ở Việt Nam với tên gọi…",
       "o": [
         {
@@ -2669,7 +2502,7 @@
       "orig_n": 109
     },
     {
-      "n": 84,
+      "n": 79,
       "q": "Đại hội II của Đảng Cộng sản Đông Dương đã lấy tờ báo nào làm cơ quan ngôn luận của Trung ương Đảng?",
       "o": [
         {
@@ -2701,7 +2534,7 @@
       "orig_n": 111
     },
     {
-      "n": 85,
+      "n": 80,
       "q": "Trong Cương lĩnh thứ 3 được thông qua tại Đại hội Đảng toàn quốc lần thứ hai (2-1951), Đảng ta đã phát triển và hoàn thiện nhận thức về lực lượng cách mạng không chỉ là công nhân và nông dân mà bao gồm nhiều lực lượng dân tộc khác. Các lực lượng đó được gọi chung là:",
       "o": [
         {
@@ -2733,7 +2566,7 @@
       "orig_n": 113
     },
     {
-      "n": 86,
+      "n": 81,
       "q": "Đại hội nào của Đảng đã quyết định tách 3 Đảng bộ Đảng Cộng sản ở 3 nước Việt Nam, Lào và Campuchia?",
       "o": [
         {
@@ -2765,7 +2598,7 @@
       "orig_n": 115
     },
     {
-      "n": 87,
+      "n": 82,
       "q": "Đến 7/1954, Đảng và Chính phủ Việt Nam Dân chủ cộng hòa đã tiến hành được bao nhiêu đợt giảm tô và cải cách ruộng đất.",
       "o": [
         {
@@ -2797,7 +2630,7 @@
       "orig_n": 116
     },
     {
-      "n": 88,
+      "n": 83,
       "q": "Khối liên minh nhân dân 3 nước Việt Nam - Lào và Campuchia được thành lập khi nào?",
       "o": [
         {
@@ -2829,7 +2662,7 @@
       "orig_n": 117
     },
     {
-      "n": 89,
+      "n": 84,
       "q": "Đại hội Đảng nào sau đây được coi là “Đại hội kháng chiến thắng lợi”?",
       "o": [
         {
@@ -2861,7 +2694,7 @@
       "orig_n": 118
     },
     {
-      "n": 90,
+      "n": 85,
       "q": "“Đánh đuổi bọn đế quốc xâm lược, giành độc lập và thống nhất hoàn toàn cho dân tộc, xóa bỏ những tàn tích phong kiến…” đó là nhiệm vụ được nêu ra trong văn kiện nào?",
       "o": [
         {
@@ -2893,7 +2726,7 @@
       "orig_n": 119
     },
     {
-      "n": 91,
+      "n": 86,
       "q": "Đại đoàn quân chủ lực đầu tiên của quân đội nhân dân Việt Nam (đại đoàn 308) được thành lập khi nào?",
       "o": [
         {
@@ -2925,7 +2758,7 @@
       "orig_n": 120
     },
     {
-      "n": 92,
+      "n": 87,
       "q": "Ý nào KHÔNG phản ánh đúng nội dung của Đại hội đại biểu lần thứ II Đảng Cộng sản Đông Dương (tháng 2/1951)?",
       "o": [
         {
@@ -2957,7 +2790,7 @@
       "orig_n": 122
     },
     {
-      "n": 93,
+      "n": 88,
       "q": "Chọn phương án đúng nhất: 3 vùng tự do là hậu phương chủ yếu trong kháng chiến chống Pháp của cách mạng Việt Nam….",
       "o": [
         {
@@ -2989,7 +2822,7 @@
       "orig_n": 123
     },
     {
-      "n": 94,
+      "n": 89,
       "q": "Nhằm đẩy mạnh thực hiện khẩu hiệu \"người cày có ruộng\", tháng 11-1953, Hội Nghị BCH TW lần thứ V đã thông qua…",
       "o": [
         {
@@ -3021,7 +2854,7 @@
       "orig_n": 125
     },
     {
-      "n": 95,
+      "n": 90,
       "q": "Ý nghĩa của quá trình thực hiện khẩu hiệu \"người cày có ruộng\" đối với cuộc kháng chiến chống Pháp…",
       "o": [
         {
@@ -3053,7 +2886,7 @@
       "orig_n": 126
     },
     {
-      "n": 96,
+      "n": 91,
       "q": "Một số hạn chế trong chính sách ruộng đất của Đảng ta từ 1953-1954",
       "o": [
         {
@@ -3085,7 +2918,7 @@
       "orig_n": 127
     },
     {
-      "n": 97,
+      "n": 92,
       "q": "Từ những nam 1950 trở đi, đế quốc Mỹ đã can thiệp ngày càng sâu vào cuộc chiến tranh ở Đông Dương. Theo đó đến năm 1954, viện trợ của Mỹ cho Pháp đã tăng bao nhiêu % trong ngân sách chiến tranh ở Đông Dương?",
       "o": [
         {
@@ -3117,7 +2950,7 @@
       "orig_n": 128
     },
     {
-      "n": 98,
+      "n": 93,
       "q": "Với thế chủ động trên chiến trường, từ cuối 1950 đến đầu 1953 quân ta đã tổ chức nhiều chiến dịch tiêu diệt, tiêu hao sinh lực địch. Đó là:",
       "o": [
         {
@@ -3149,7 +2982,7 @@
       "orig_n": 129
     },
     {
-      "n": 99,
+      "n": 94,
       "q": "Nội dung nào KHÔNG phản ánh đúng âm mưu của Mĩ ở Đông Dương trong những năm 1951 - 1953?",
       "o": [
         {
@@ -3181,7 +3014,7 @@
       "orig_n": 130
     },
     {
-      "n": 100,
+      "n": 95,
       "q": "Điểm mạnh của kế hoạch Nava của Pháp Mỹ trên chiến trường Đông Dương…",
       "o": [
         {
@@ -3213,7 +3046,7 @@
       "orig_n": 131
     },
     {
-      "n": 101,
+      "n": 96,
       "q": "Hội nghi Giơnevơ được triệu tập theo quyết định của Hội nghị ngoại trưởng 4 nước nào?",
       "o": [
         {
@@ -3245,7 +3078,7 @@
       "orig_n": 132
     },
     {
-      "n": 102,
+      "n": 97,
       "q": "Trên cơ sở nắm bắt những chuyển biến của tình hình, BCH TW Đảng đã đề ra chủ trương quân sự trong Đông Xuân 1953 - 1954:",
       "o": [
         {
@@ -3277,7 +3110,7 @@
       "orig_n": 134
     },
     {
-      "n": 103,
+      "n": 98,
       "q": "Mĩ can thiệp sâu và dính líu trực tiếp vào cuộc chiến tranh của Pháp ở Đông Dương (1945 – 1954) vì…",
       "o": [
         {
@@ -3309,7 +3142,7 @@
       "orig_n": 135
     },
     {
-      "n": 104,
+      "n": 99,
       "q": "Ngày 20-11-1953, giữa lúc quân ta tiến quân lên Tây Bắc, Nava vội vàng phân tán lực lượng cho quân nhảy dù, tập trung một khối chủ lực mạnh ở…",
       "o": [
         {
@@ -3341,40 +3174,7 @@
       "orig_n": 136
     },
     {
-      "n": 105,
-      "q": "Mục đích Mĩ kí “Hiệp định phòng thủ chung Đông Dương” với Pháp năm 1950 và “Hiệp ước hợp tác kinh tế Việt – Mĩ” với Bảo Đại năm 1951 là gì?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Từng bước can thiệp sâu vào cuộc chiến tranh Đông Dương"
-        },
-        {
-          "key": "B",
-          "text": "Viện trợ kinh tế, tài chính cho Pháp và Bảo Đại"
-        },
-        {
-          "key": "C",
-          "text": "Tạo sự ràng buộc về kinh tế, quân sự với Pháp"
-        },
-        {
-          "key": "D",
-          "text": "Trực tiếp ràng buộc chính phủ Bảo Đại"
-        }
-      ],
-      "a": "A",
-      "x": {
-        "e": "Hiệp định phòng thủ chung Đông Dương (12/1950) và Hiệp ước hợp tác kinh tế Việt – Mỹ với Bảo Đại (9/1951) là công cụ để Mỹ từng bước can thiệp sâu vào chiến tranh Đông Dương, chuẩn bị thay chân Pháp. Viện trợ hay ràng buộc chỉ là phương tiện phục vụ mục đích đó.",
-        "w": {
-          "B": "Viện trợ là nội dung, là phương tiện, không phải mục đích cuối cùng.",
-          "C": "Ràng buộc Pháp là một hệ quả, chưa nói lên mục đích chiến lược của Mỹ.",
-          "D": "Ràng buộc chính quyền Bảo Đại chỉ là một phần, nhằm phục vụ mục đích can thiệp sâu."
-        },
-        "d": "Câu có thể gây tranh cãi: Mục đích ký Hiệp định phòng thủ chung và Hiệp ước kinh tế với Bảo Đại: A, C, D đều đúng một phần; A chỉ hợp lý nhất theo cách hiểu chung. Trùng chủ đề câu 79/81."
-      },
-      "orig_n": 137
-    },
-    {
-      "n": 106,
+      "n": 100,
       "q": "“Kháng chiến hóa văn hóa, văn hóa hóa kháng chiến” là lời dạy của Chủ tịch Hồ Chí Minh đối với đội ngũ nào?",
       "o": [
         {
@@ -3406,7 +3206,7 @@
       "orig_n": 138
     },
     {
-      "n": 107,
+      "n": 101,
       "q": "Trưởng đoàn đại diện cho phái đoàn Chính phủ Việt Nam Dân chủ Cộng hòa tại Hội nghị Giơnevơ là ai?",
       "o": [
         {
@@ -3438,7 +3238,7 @@
       "orig_n": 139
     },
     {
-      "n": 108,
+      "n": 102,
       "q": "Chiến thắng quân sự nào của Việt Nam quyết định đến thắng lợi tại hội nghị Giơnevơ 1954?",
       "o": [
         {
@@ -3470,7 +3270,7 @@
       "orig_n": 140
     },
     {
-      "n": 109,
+      "n": 103,
       "q": "Các tướng lĩnh Pháp – Mĩ đã coi tập đoàn cứ điểm Điện Biên Phủ là…",
       "o": [
         {
@@ -3502,7 +3302,7 @@
       "orig_n": 141
     },
     {
-      "n": 110,
+      "n": 104,
       "q": "Nava đã đưa tổng số binh lực lên Điện Biên Phủ lúc cao nhất là 16.200 quân; bố trí thành 3 phân khu, 49 cứ điểm. Mục đích là nhằm biến Điện Biên Phủ thành…",
       "o": [
         {
@@ -3534,7 +3334,7 @@
       "orig_n": 142
     },
     {
-      "n": 111,
+      "n": 105,
       "q": "Ngay sau khi quyết định chọn chiến dịch Điện Biên Phủ là trận quyết chiến, chiến lược, ban đầu TW Đảng đã xác định phương châm:",
       "o": [
         {
@@ -3566,7 +3366,7 @@
       "orig_n": 143
     },
     {
-      "n": 112,
+      "n": 106,
       "q": "Ai đã được cử làm Tư lệnh kiêm Bí thư Đảng uỷ chiến dịch Điện Biên Phủ…",
       "o": [
         {
@@ -3598,7 +3398,7 @@
       "orig_n": 144
     },
     {
-      "n": 113,
+      "n": 107,
       "q": "Trên cơ sở theo dõi tình hình địch ở Điện Biên Phủ, Đại tướng Võ Nguyên Giáp đã quyết định thay đổi để thực hiện phương châm:",
       "o": [
         {
@@ -3630,7 +3430,7 @@
       "orig_n": 145
     },
     {
-      "n": 114,
+      "n": 108,
       "q": "Lá cờ \"Quyết chiến, quyết thắng\" trong chiến dịch Điện Biên Phủ được trao cho đơn vị nào?",
       "o": [
         {
@@ -3662,7 +3462,7 @@
       "orig_n": 146
     },
     {
-      "n": 115,
+      "n": 109,
       "q": "Kết thúc chiến dịch Điện Biên Phủ, quân và dân ta giành nhiều thắng lợi to lớn. Kết quả đã:",
       "o": [
         {
@@ -3694,73 +3494,7 @@
       "orig_n": 147
     },
     {
-      "n": 116,
-      "q": "Đối với cách mạng Việt Nam, chiến thắng Điện Biên Phủ đã có ý nghĩa hết sức to lớn. Đó là:",
-      "o": [
-        {
-          "key": "A",
-          "text": "Thắng lợi lớn nhất của cuộc đọ sức toàn diện và quyết liệt của quân dân Việt Nam với thực dân Pháp"
-        },
-        {
-          "key": "B",
-          "text": "Chiến công đi vào lịch sử dân tộc như một Bạch Đằng, một Chi Lăng hay một Đống Đa trong thế kỷ XX"
-        },
-        {
-          "key": "C",
-          "text": "Thắng lợi này đã giải phóng hoàn toàn miền Bắc, chấm dứt gần 1 thế kỷ ách thống trị của thực dân Pháp, đưa cách mạng Việt Nam chuyển sang xây dựng XHCN và giành độc lập, thống nhất hoàn toàn"
-        },
-        {
-          "key": "D",
-          "text": "Cả A, B, C"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Chiến thắng Điện Biên Phủ là thắng lợi lớn nhất của cuộc kháng chiến chống Pháp, được ví như Bạch Đằng, Chi Lăng, Đống Đa của thế kỷ XX; cùng với Hiệp định Giơnevơ, nó giải phóng miền Bắc, chấm dứt gần một thế kỷ thống trị của thực dân Pháp, đưa miền Bắc đi lên chủ nghĩa xã hội. Vì vậy cả ba ý đều đúng.",
-        "w": {
-          "A": "Đúng nhưng chỉ là một ý nghĩa.",
-          "B": "Đúng nhưng chỉ là một ý nghĩa.",
-          "C": "Đúng nhưng chỉ là một ý nghĩa."
-        },
-        "d": "Câu có thể gây tranh cãi: Phương án C quy việc 'giải phóng hoàn toàn miền Bắc' cho riêng chiến thắng Điện Biên Phủ; giải thích phải thêm 'cùng với Hiệp định Giơnevơ'. Đáp án D hơi quá."
-      },
-      "orig_n": 148
-    },
-    {
-      "n": 117,
-      "q": "Đối với cách mạng thế giới, thắng lợi của quân và dân ta trong kháng chiến chống Pháp và can thiệp Mỹ, đặc biệt là chiến thắng Điện Biên Phủ đã:",
-      "o": [
-        {
-          "key": "A",
-          "text": "Góp phần làm sụp đổ hoàn toàn hệ thống thực dân kiểu cũ trên thế giới"
-        },
-        {
-          "key": "B",
-          "text": "Cổ vũ mạnh mẽ nhân dân các dân tộc bị áp bức trên thế giới vùng lên đấu tranh giành độc lập"
-        },
-        {
-          "key": "C",
-          "text": "Lần đầu tiên trong lịch sử một nước thuộc địa nhỏ yếu đã đánh thắng một nước thực dân hùng mạnh, đó là thắng lợi của các lực lượng hoà bình, dân chủ và XHCN trên toàn thế giới"
-        },
-        {
-          "key": "D",
-          "text": "Cả A, B, C"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Đối với thế giới, thắng lợi chống Pháp mà đỉnh cao là Điện Biên Phủ đã góp phần làm sụp đổ hệ thống thuộc địa kiểu cũ, cổ vũ các dân tộc bị áp bức đứng lên, và là lần đầu một nước thuộc địa nhỏ yếu đánh thắng một cường quốc thực dân. Vì vậy cả ba ý đều đúng.",
-        "w": {
-          "A": "Đúng nhưng chỉ là một ý nghĩa.",
-          "B": "Đúng nhưng chỉ là một ý nghĩa.",
-          "C": "Đúng nhưng chỉ là một ý nghĩa."
-        },
-        "d": "Câu có thể gây tranh cãi: Phương án A nói 'sụp đổ hoàn toàn hệ thống thực dân kiểu cũ' là quá mức (giải thích bỏ chữ 'hoàn toàn'); đáp án D chỉ đúng nếu coi A đúng."
-      },
-      "orig_n": 149
-    },
-    {
-      "n": 118,
+      "n": 110,
       "q": "Nêu một số nguyên nhân thắng lợi của cuộc kháng chiến chống thực dân Pháp của Việt Nam:",
       "o": [
         {
@@ -3792,7 +3526,7 @@
       "orig_n": 150
     },
     {
-      "n": 119,
+      "n": 111,
       "q": "Ngay sau khi chiến dịch Điện Biên Phủ kết thúc, Hội nghị quốc tế về chấm dứt chiến tranh Đông Dương đã diễn ra tại:",
       "o": [
         {
@@ -3824,7 +3558,7 @@
       "orig_n": 151
     },
     {
-      "n": 120,
+      "n": 112,
       "q": "Ngày 8-5-1954, Hội nghị Giơnevơ bàn về chấm dứt cuộc chiến tranh ở Đông Dương khai mạc và kết thúc ngày:",
       "o": [
         {
@@ -3846,18 +3580,17 @@
       ],
       "a": "C",
       "x": {
-        "e": "Hội nghị Giơnevơ bàn về Đông Dương khai mạc ngày 8/5/1954 và kết thúc ngày 21/7/1954 với việc ký kết các văn bản hiệp định đình chỉ chiến sự ở Việt Nam, Lào, Campuchia.",
+        "e": "Hội nghị Giơnevơ về Đông Dương khai mạc 8-5-1954 và kết thúc ngày 21-7-1954 với Tuyên bố cuối cùng và các hiệp định đình chiến.",
         "w": {
-          "A": "19/7/1954 là lúc Hội nghị còn đang thương lượng.",
-          "B": "Ngày 20/7/1954 các bên đi đến thỏa thuận, nhưng mốc kết thúc thường được ghi nhận là 21/7/1954.",
-          "D": "22/7/1954 muộn hơn ngày kết thúc Hội nghị."
-        },
-        "d": "Câu có thể gây tranh cãi: Hiệp định đình chiến VN ghi ký ngày 20-7 (rạng sáng 21-7); Hội nghị kết thúc 21-7. Phương án B có thể gây tranh cãi."
+          "A": "Sai ngày.",
+          "B": "20-7 là ngày ký hiệp định ở Việt Nam theo giờ, hội nghị kết thúc 21-7.",
+          "D": "Sai ngày."
+        }
       },
       "orig_n": 152
     },
     {
-      "n": 121,
+      "n": 113,
       "q": "Hiệp định Giơnevơ về chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương đã quy định:",
       "o": [
         {
@@ -3889,7 +3622,7 @@
       "orig_n": 153
     },
     {
-      "n": 122,
+      "n": 114,
       "q": "Trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954), thắng lợi nào của quân dân Việt Nam đã làm phá sản hoàn toàn kế hoạch Nava?",
       "o": [
         {
@@ -3921,7 +3654,7 @@
       "orig_n": 154
     },
     {
-      "n": 123,
+      "n": 115,
       "q": "Giải pháp ký kết hiệp định Giơnevơ, lập lại hoà bình ở Đông Dương (21-7-1954) đã thể hiện rằng:",
       "o": [
         {
@@ -3953,7 +3686,7 @@
       "orig_n": 155
     },
     {
-      "n": 124,
+      "n": 116,
       "q": "Nội dung nào dưới đây là nguyên nhân khách quan làm nên thắng lợi của cuộc Kháng chiến toàn quốc chống thực dân Pháp (1946 – 1954)?",
       "o": [
         {
@@ -3985,7 +3718,7 @@
       "orig_n": 156
     },
     {
-      "n": 125,
+      "n": 117,
       "q": "Cuộc kháng chiến chống thực dân Pháp kéo dài bao nhiêu năm?",
       "o": [
         {
@@ -4017,7 +3750,7 @@
       "orig_n": 157
     },
     {
-      "n": 126,
+      "n": 118,
       "q": "Nội dung nào không phải là ý nghĩa của chiến dịch lịch sử Điện Biên Phủ 1954?",
       "o": [
         {
@@ -4049,7 +3782,7 @@
       "orig_n": 158
     },
     {
-      "n": 127,
+      "n": 119,
       "q": "Nguyên nhân quyết định sự thắng lợi cuộc kháng chiến chống thực dân Pháp 1945-1954 của nhân dân Việt Nam là gì?",
       "o": [
         {
@@ -4081,7 +3814,7 @@
       "orig_n": 159
     },
     {
-      "n": 128,
+      "n": 120,
       "q": "Quân ta vào tiếp quản Thủ đô Hà Nội ngày nào?",
       "o": [
         {
@@ -4113,7 +3846,7 @@
       "orig_n": 160
     },
     {
-      "n": 129,
+      "n": 121,
       "q": "Điểm tương đồng về mục tiêu mở các chiến dịch trong kháng chiến chống Pháp (1945 – 1954) của quân dân Việt Nam là",
       "o": [
         {
@@ -4145,7 +3878,7 @@
       "orig_n": 162
     },
     {
-      "n": 130,
+      "n": 122,
       "q": "Chủ trương cơ bản của Việt Nam trong cuộc tiến công chiến lược Đông – Xuân 1953-1954 là",
       "o": [
         {
@@ -4177,7 +3910,7 @@
       "orig_n": 164
     },
     {
-      "n": 131,
+      "n": 123,
       "q": "Chọn phương án đúng nhất: Cuộc tiến công chiến lược của Việt Nam trong Đông - Xuân 1953 – 1954 đã buộc Pháp phải phân tán lực lượng từ Đồng Bằng Bắc Bộ cho những khu vực nào ?",
       "o": [
         {
@@ -4209,7 +3942,7 @@
       "orig_n": 166
     },
     {
-      "n": 132,
+      "n": 124,
       "q": "Chọn phương án đúng nhất: Sau ngày tuyên bố độc lập Chính phủ lâm thời đã xác định các nhiệm vụ cấp bách cần giải quyết:",
       "o": [
         {
@@ -4241,7 +3974,7 @@
       "orig_n": 169
     },
     {
-      "n": 133,
+      "n": 125,
       "q": "Chỉ thị “kháng chiến kiến quốc” ra đời ngày, tháng, năm nào?",
       "o": [
         {
@@ -4273,7 +4006,7 @@
       "orig_n": 170
     },
     {
-      "n": 134,
+      "n": 126,
       "q": "Chỉ thị kháng chiến, kiến quốc đã xác định khẩu hiệu cách mạng Việt Nam sau cách mạng tháng Tám -1945:",
       "o": [
         {
@@ -4305,7 +4038,7 @@
       "orig_n": 172
     },
     {
-      "n": 135,
+      "n": 127,
       "q": "Chủ trương và sách lược của Trung ương Đảng trong việc đối phó với các lực lượng đế quốc sau cách mạng tháng Tám - 1945:",
       "o": [
         {
@@ -4337,7 +4070,7 @@
       "orig_n": 173
     },
     {
-      "n": 136,
+      "n": 128,
       "q": "Những thành tựu cơ bản của cách mạng Việt Nam trong việc xây dựng và củng cố chính quyền cách mạng sau 1945",
       "o": [
         {
@@ -4369,7 +4102,7 @@
       "orig_n": 174
     },
     {
-      "n": 137,
+      "n": 129,
       "q": "Phong trào mà Đảng đã vận động nhân dân chống nạn mù chữ diễn ra sau cách mạng tháng Tám -1945",
       "o": [
         {
@@ -4401,7 +4134,7 @@
       "orig_n": 175
     },
     {
-      "n": 138,
+      "n": 130,
       "q": "Nhân dân Nam bộ đứng lên kháng chiến chống thực dân Pháp xâm lược bảo vệ chính quyền cách mạng vào ngày nào?",
       "o": [
         {
@@ -4433,7 +4166,7 @@
       "orig_n": 176
     },
     {
-      "n": 139,
+      "n": 131,
       "q": "Đảng ta đã phát động phong trào gì để ủng hộ nhân lực cho Nam Bộ kháng chiến chống Pháp từ ngày 23-9-1945?",
       "o": [
         {
@@ -4465,7 +4198,7 @@
       "orig_n": 177
     },
     {
-      "n": 140,
+      "n": 132,
       "q": "Hà Nội được xác định là thủ đô của nước Việt Nam dân chủ cộng hoà vào năm nào?",
       "o": [
         {
@@ -4497,7 +4230,7 @@
       "orig_n": 178
     },
     {
-      "n": 141,
+      "n": 133,
       "q": "Để gạt mũi nhọn tiến công của kẻ thù, Đảng ta đã tuyên bố tự giải tán vào ngày tháng năm nào và lấy tên gọi là gì?",
       "o": [
         {
@@ -4529,7 +4262,7 @@
       "orig_n": 179
     },
     {
-      "n": 142,
+      "n": 134,
       "q": "Những sách lược nhân nhượng của Đảng ta với quân Tưởng và tay sai ở miền Bắc sau Cách mạng tháng Tám năm 1945 là gì?",
       "o": [
         {
@@ -4561,7 +4294,7 @@
       "orig_n": 180
     },
     {
-      "n": 143,
+      "n": 135,
       "q": "Để quân Tưởng và tay sai khỏi kiếm cớ sách nhiễu, Đảng chủ trương:",
       "o": [
         {
@@ -4593,7 +4326,7 @@
       "orig_n": 181
     },
     {
-      "n": 144,
+      "n": 136,
       "q": "Đảng ta đã lựa chọn giải pháp gì trong mối quan hệ với thực dân Pháp sau ngày Pháp và Tưởng ký hiệp ước Trùng Khánh (28-2-1946)",
       "o": [
         {
@@ -4625,7 +4358,7 @@
       "orig_n": 182
     },
     {
-      "n": 145,
+      "n": 137,
       "q": "Sự kiện nào đánh dấu miền Bắc Việt Nam được hoàn toàn giải phóng?",
       "o": [
         {
@@ -4657,7 +4390,7 @@
       "orig_n": 185
     },
     {
-      "n": 146,
+      "n": 138,
       "q": "Trong cuộc chiến đấu chống chiến lược “Chiến tranh đặc biệt” (1961 – 1965) của quân dân miền Nam Việt Nam đã dấy lên phong trào…",
       "o": [
         {
@@ -4689,8 +4422,8 @@
       "orig_n": 187
     },
     {
-      "n": 147,
-      "q": "Phong trào “Đồng Khởi” (1959 – 1960) nổ ra đầu tiên ở đâu?",
+      "n": 139,
+      "q": "Theo giáo trình, cao trào “Đồng Khởi” (1959 – 1960) với cuộc nổi dậy ngày 17/1/1960 mở màn phong trào trên toàn miền Nam bắt đầu từ đâu?",
       "o": [
         {
           "key": "A",
@@ -4711,18 +4444,17 @@
       ],
       "a": "D",
       "x": {
-        "e": "Theo đáp án của đề, Đồng khởi được gắn với Bến Tre: ngày 17/1/1960, nhân dân ba xã Định Thủy, Phước Hiệp, Bình Khánh (huyện Mỏ Cày) nổi dậy, mở đầu cao trào Đồng khởi lan khắp tỉnh rồi khắp miền Nam. Lưu ý: trước đó, năm 1959 đã có các cuộc nổi dậy lẻ tẻ ở Vĩnh Thạnh, Bác Ái, Trà Bồng, nhưng mang tính địa phương.",
+        "e": "Ngày 17/1/1960 nhân dân ba xã Định Thủy, Phước Hiệp, Bình Khánh (huyện Mỏ Cày, Bến Tre) nổi dậy, mở màn phong trào Đồng Khởi lan ra toàn miền Nam; giáo trình ghi phong trào bắt đầu từ Mỏ Cày. Các nơi khác chỉ có nổi dậy lẻ tẻ năm 1959.",
         "w": {
-          "A": "Vĩnh Thạnh (Bình Định) có cuộc nổi dậy năm 1959, nhưng lẻ tẻ, chưa thành phong trào Đồng khởi.",
-          "B": "Bác Ái (Ninh Thuận) nổi dậy năm 1959, nhưng chỉ là cuộc nổi dậy lẻ tẻ ở địa phương.",
-          "C": "Trà Bồng (Quảng Ngãi) khởi nghĩa tháng 8/1959, nhưng chỉ là cuộc nổi dậy lẻ tẻ ở địa phương."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Nổ ra đầu tiên' không đúng sử thực: Bác Ái (Ninh Thuận, 2/1959), Trà Bồng (8/1959) nổ trước Bến Tre; giáo trình chỉ nói phong trào bắt đầu từ Mỏ Cày. x.e còn ghi chú biên tập 'Theo đáp án của đề'. Nên đổi đề thành 'điển hình/lan rộng từ'."
+          "A": "Vĩnh Thạnh nổi dậy năm 1959, mang tính cục bộ.",
+          "B": "Bác Ái nổi dậy năm 1959, mang tính cục bộ.",
+          "C": "Trà Bồng khởi nghĩa tháng 8/1959, mang tính cục bộ."
+        }
       },
       "orig_n": 189
     },
     {
-      "n": 148,
+      "n": 140,
       "q": "Âm mưu cơ bản của chiến lược “Chiến tranh đặc biệt” là…",
       "o": [
         {
@@ -4754,7 +4486,7 @@
       "orig_n": 191
     },
     {
-      "n": 149,
+      "n": 141,
       "q": "Mặt trận dân tộc giải phóng miền Nam Việt Nam ra đời khi nào?",
       "o": [
         {
@@ -4786,7 +4518,7 @@
       "orig_n": 192
     },
     {
-      "n": 150,
+      "n": 142,
       "q": "Âm mưu chiến lược của Mỹ thực hiện ở miền Nam Việt Nam sau khi ký Hiệp định Giơnevơ là…",
       "o": [
         {
@@ -4818,7 +4550,7 @@
       "orig_n": 193
     },
     {
-      "n": 151,
+      "n": 143,
       "q": "Chiến thắng nào dưới đây khẳng định quân dân miền Nam Việt Nam có khả năng đánh thắng chiến lược “Chiến tranh đặc biệt” (1961 - 1965) của Mĩ?",
       "o": [
         {
@@ -4850,7 +4582,7 @@
       "orig_n": 194
     },
     {
-      "n": 152,
+      "n": 144,
       "q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9/1960) xác định cách mạng xã hội chủ nghĩa ở miền Bắc có vai trò như thế nào đối với sự phát triển của cách mạng cả nước?",
       "o": [
         {
@@ -4882,7 +4614,7 @@
       "orig_n": 195
     },
     {
-      "n": 153,
+      "n": 145,
       "q": "Từ năm 1954 đến 1960, Mỹ thực hiện chiến lược chiến tranh gì ở miền Nam Việt Nam?",
       "o": [
         {
@@ -4914,7 +4646,7 @@
       "orig_n": 196
     },
     {
-      "n": 154,
+      "n": 146,
       "q": "Để thực hiện mục tiêu của chiến lược “Chiến tranh đặc biệt”, Mỹ đã đề ra kế hoạch gì nhằm bình định miển Nam trong vòng 18 tháng?",
       "o": [
         {
@@ -4946,7 +4678,7 @@
       "orig_n": 197
     },
     {
-      "n": 155,
+      "n": 147,
       "q": "Phong trào “Đồng khởi” (1959 – 1960) đánh đấu bước ngoặt của cách mạng miền Nam vì…",
       "o": [
         {
@@ -4978,7 +4710,7 @@
       "orig_n": 198
     },
     {
-      "n": 156,
+      "n": 148,
       "q": "Ai là người đầu tiên giữ chức Chủ tịch Mặt trận dân tộc giải phóng miền Nam Việt Nam?",
       "o": [
         {
@@ -5010,7 +4742,7 @@
       "orig_n": 200
     },
     {
-      "n": 157,
+      "n": 149,
       "q": "Thủ đoạn đóng vai trò “xương sống” trong chiến lược “Chiến tranh đặc biệt” của Mỹ là…",
       "o": [
         {
@@ -5042,7 +4774,7 @@
       "orig_n": 201
     },
     {
-      "n": 158,
+      "n": 150,
       "q": "Từ năm 1961 đến 1965, Mỹ thực hiện chiến lược chiến tranh gì ở miền Nam Việt Nam?",
       "o": [
         {
@@ -5074,40 +4806,7 @@
       "orig_n": 202
     },
     {
-      "n": 159,
-      "q": "Pháp thực hiện rút quân khỏi miền Nam Việt Nam trong bối cảnh nào?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Pháp đã hoàn tất chuyền giao trách nhiệm thi hành Hiệp định Giơ-ne-vơ cho Mỹ"
-        },
-        {
-          "key": "B",
-          "text": "Pháp đã thi hành đầy đủ các điều khoản của Hiệp định Giơ-ne-vơ"
-        },
-        {
-          "key": "C",
-          "text": "Miền Nam đã tiến hành hiệp thương tổng tuyển cử thống nhất đất nước"
-        },
-        {
-          "key": "D",
-          "text": "Chưa thực hiện cuộc hiệp thương tổng tuyển cử thống nhất 2 miền Nam, Bắc"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Tháng 4/1956, Pháp rút hết quân khỏi miền Nam khi cuộc hiệp thương tổng tuyển cử thống nhất hai miền (dự kiến tháng 7/1956) chưa được thực hiện. Mỹ và chính quyền Diệm cố tình phá hoại, khiến việc thống nhất bằng tổng tuyển cử không thành.",
-        "w": {
-          "A": "Hiệp định không có điều khoản chuyển giao trách nhiệm cho Mỹ; Mỹ không ký Hiệp định Giơnevơ.",
-          "B": "Pháp chưa thi hành đầy đủ Hiệp định, đặc biệt điều khoản tổng tuyển cử.",
-          "C": "Hiệp thương tổng tuyển cử đã không diễn ra do Mỹ – Diệm phá hoại."
-        },
-        "d": "Câu có thể gây tranh cãi: A (Pháp đã chuyển giao trách nhiệm cho Mỹ) và D đều mô tả bối cảnh; 'chưa hiệp thương' là điều kiện chứ không phải bối cảnh rút quân duy nhất."
-      },
-      "orig_n": 203
-    },
-    {
-      "n": 160,
+      "n": 151,
       "q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) đã bầu ai làm Bí thư thứ nhất?",
       "o": [
         {
@@ -5139,7 +4838,7 @@
       "orig_n": 204
     },
     {
-      "n": 161,
+      "n": 152,
       "q": "Hiệp định Pari về chấm dứt chiến tranh lập lại hoà bình ở Việt Nam được ký khi nào?",
       "o": [
         {
@@ -5171,7 +4870,7 @@
       "orig_n": 205
     },
     {
-      "n": 162,
+      "n": 153,
       "q": "Trọng tâm của kế hoạch 5 năm lần thứ nhất (1961 – 1965) ở miền Bắc là gì?",
       "o": [
         {
@@ -5184,7 +4883,7 @@
         },
         {
           "key": "C",
-          "text": "Xây dựng chủ nghĩa xã hội"
+          "text": "Bước đầu xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội"
         },
         {
           "key": "D",
@@ -5193,18 +4892,17 @@
       ],
       "a": "C",
       "x": {
-        "e": "Kế hoạch 5 năm lần thứ nhất (1961–1965) do Đại hội III (9/1960) đề ra có trọng tâm là bước đầu xây dựng cơ sở vật chất – kỹ thuật của chủ nghĩa xã hội ở miền Bắc. Vì vậy, phương án nói về xây dựng chủ nghĩa xã hội là phù hợp nhất.",
+        "e": "Đại hội III (9/1960) đề ra kế hoạch 5 năm lần thứ nhất (1961-1965) nhằm bước đầu xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội ở miền Bắc; A, B, D đều không đúng.",
         "w": {
           "A": "Kế hoạch chủ trương ưu tiên phát triển công nghiệp nặng một cách hợp lý, không phải ưu tiên công nghiệp nhẹ.",
           "B": "Cải cách ruộng đất đã cơ bản hoàn thành từ năm 1956, trước kế hoạch 5 năm.",
           "D": "Khôi phục kinh tế sau chiến tranh là nhiệm vụ của giai đoạn 1954–1957."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Trọng tâm: Xây dựng CNXH' quá chung, chuẩn là 'bước đầu xây dựng cơ sở vật chất-kỹ thuật, ưu tiên công nghiệp nặng'; đáp án vẫn là lựa chọn duy nhất khả dĩ."
+        }
       },
       "orig_n": 207
     },
     {
-      "n": 163,
+      "n": 154,
       "q": "Quốc hội khoá mấy đã quyết định đổi tên nước ta thành nước Cộng hoà xã hội chủ nghĩa Việt Nam?",
       "o": [
         {
@@ -5236,7 +4934,7 @@
       "orig_n": 208
     },
     {
-      "n": 164,
+      "n": 155,
       "q": "Ý nghĩa nào sau đây KHÔNG phải của chiến thắng Ấp Bắc (1/1963)?",
       "o": [
         {
@@ -5268,7 +4966,7 @@
       "orig_n": 209
     },
     {
-      "n": 165,
+      "n": 156,
       "q": "Mỹ đã đưa quân viễn chinh Mỹ trực tiếp tham chiến ở Việt Nam khi nào?",
       "o": [
         {
@@ -5300,7 +4998,7 @@
       "orig_n": 210
     },
     {
-      "n": 166,
+      "n": 157,
       "q": "Thắng lợi nào của quân dân miền Nam đóng vai trò quyết định trong việc đánh bại chiến lược “Chiến tranh đơn phương” của Mỹ (1954 – 1960)?",
       "o": [
         {
@@ -5332,7 +5030,7 @@
       "orig_n": 211
     },
     {
-      "n": 167,
+      "n": 158,
       "q": "Chiến thắng nào của nhân dân miền Nam Việt Nam trong đông – xuân 1964 – 1965 góp phần làm phá sản chiến lược “Chiến tranh đặc biệt” của Mĩ?",
       "o": [
         {
@@ -5364,7 +5062,7 @@
       "orig_n": 212
     },
     {
-      "n": 168,
+      "n": 159,
       "q": "Mỹ đã đưa Ngô Đình Diệm lên làm thủ tướng vào thời gian nào?",
       "o": [
         {
@@ -5396,7 +5094,7 @@
       "orig_n": 213
     },
     {
-      "n": 169,
+      "n": 160,
       "q": "Nội dung quan trọng nhất của Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) là…",
       "o": [
         {
@@ -5428,7 +5126,7 @@
       "orig_n": 214
     },
     {
-      "n": 170,
+      "n": 161,
       "q": "Nhận định nào KHÔNG đúng về Chiến lược “Chiến tranh đặc biệt”?",
       "o": [
         {
@@ -5460,7 +5158,7 @@
       "orig_n": 216
     },
     {
-      "n": 171,
+      "n": 162,
       "q": "Chủ tịch Hồ Chí Minh ra lời kêu gọi đồng bào và chiến sỹ cả nước: Trung Nam Bắc đều là bờ cõi của ta, nước ta sẽ nhất định thống nhất, đồng bào cả nước nhất định được giải phóng\" vào thời gian nào?",
       "o": [
         {
@@ -5492,40 +5190,7 @@
       "orig_n": 217
     },
     {
-      "n": 172,
-      "q": "Những thắng lợi quân sự của quân dân miền Nam Việt Nam trong đông xuân 1964 – 1965 có ý nghĩa gì?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Chứng tỏ quân dân miền Nam có thể đánh bại chiến lược “Chiến tranh đặc biệt”"
-        },
-        {
-          "key": "B",
-          "text": "Đánh dấu sự phá sản vể cơ bản của chiến lược “Chiến tranh đặc biệt” của Mỹ"
-        },
-        {
-          "key": "C",
-          "text": "Làm lung lay chính quyền tay sai Ngô Đình Diệm"
-        },
-        {
-          "key": "D",
-          "text": "Làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt” của Mỹ"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Những thắng lợi đông – xuân 1964–1965 ở Bình Giã, An Lão, Ba Gia, Đồng Xoài đã tiêu diệt nhiều đơn vị chủ lực và quân dự bị chiến lược của địch, khiến chiến lược “Chiến tranh đặc biệt” bị phá sản, buộc Mỹ phải chuyển sang “Chiến tranh cục bộ”. Theo cách tổng kết trong đề, đó là sự phá sản hoàn toàn của chiến lược này.",
-        "w": {
-          "A": "Chứng tỏ quân dân miền Nam có thể đánh bại “Chiến tranh đặc biệt” là ý nghĩa của Ấp Bắc (1/1963).",
-          "B": "Phá sản về cơ bản thường gắn riêng với trận Bình Giã; cả hệ thống thắng lợi đông – xuân dẫn đến sự phá sản hoàn toàn.",
-          "C": "Làm lung lay chính quyền Ngô Đình Diệm là ý nghĩa của “Đồng khởi”; Diệm đã bị lật đổ từ 11/1963."
-        },
-        "d": "Câu có thể gây tranh cãi: A, B, D đều bảo vệ được ('phá sản cơ bản' vs 'hoàn toàn'); giáo trình dùng 'hoàn toàn bị phá sản' nên D ổn nhưng dễ gây tranh cãi."
-      },
-      "orig_n": 218
-    },
-    {
-      "n": 173,
+      "n": 163,
       "q": "Trong thời kì 1954 - 1975, thắng lợi nào là mốc đánh dấu bước chuyển của cách mạng miền Nam Việt Nam từ thế giữ gìn lực lượng sang thế tiến công?",
       "o": [
         {
@@ -5557,7 +5222,7 @@
       "orig_n": 219
     },
     {
-      "n": 174,
+      "n": 164,
       "q": "Hội nghị Trung ương lần thứ 15 của Đảng (đầu năm 1959) xác định con đường cơ bản của cách mạng miền Nam là…",
       "o": [
         {
@@ -5589,7 +5254,7 @@
       "orig_n": 220
     },
     {
-      "n": 175,
+      "n": 165,
       "q": "Hội nghị nào của Ban Chấp hành Trung ương Đảng (khoá II) đã thông qua Nghị quyết về Đường lối cách mạng miền Nam?",
       "o": [
         {
@@ -5621,7 +5286,7 @@
       "orig_n": 221
     },
     {
-      "n": 176,
+      "n": 166,
       "q": "Bản đề cương cách mạng miền Nam do ai chủ trì dự thảo?",
       "o": [
         {
@@ -5653,7 +5318,7 @@
       "orig_n": 222
     },
     {
-      "n": 177,
+      "n": 167,
       "q": "Dự thảo \"Đề cương cách mạng miền Nam\" được viết vào thời gian nào?",
       "o": [
         {
@@ -5685,7 +5350,7 @@
       "orig_n": 223
     },
     {
-      "n": 178,
+      "n": 168,
       "q": "Nội dung nào KHÔNG phản ánh đúng ý nghĩa của phong trào “Đồng khởi” của quân dân miền Nam Việt Nam?",
       "o": [
         {
@@ -5717,7 +5382,7 @@
       "orig_n": 224
     },
     {
-      "n": 179,
+      "n": 169,
       "q": "Mỹ - Diệm đã ra luật 10/59 vào thời gian nào?",
       "o": [
         {
@@ -5749,7 +5414,7 @@
       "orig_n": 225
     },
     {
-      "n": 180,
+      "n": 170,
       "q": "Chiến lược “Chiến tranh cục bộ” của Mỹ ra đời sau thất bại của chiến lược…",
       "o": [
         {
@@ -5781,7 +5446,7 @@
       "orig_n": 226
     },
     {
-      "n": 181,
+      "n": 171,
       "q": "Trung ương cục miền Nam được thành lập vào thời gian nào?",
       "o": [
         {
@@ -5813,7 +5478,7 @@
       "orig_n": 227
     },
     {
-      "n": 182,
+      "n": 172,
       "q": "Từ năm 1965 đến năm 1968, Mĩ thực hiện chiến lược chiến tranh nào ở miền Nam Việt Nam?",
       "o": [
         {
@@ -5845,7 +5510,7 @@
       "orig_n": 228
     },
     {
-      "n": 183,
+      "n": 173,
       "q": "Ai được cử làm Bí thư Trung ương cục miền Nam đầu tiên?",
       "o": [
         {
@@ -5877,7 +5542,7 @@
       "orig_n": 229
     },
     {
-      "n": 184,
+      "n": 174,
       "q": "Trận đọ sức quyết liệt đầu tiên giữa quân và dân ta với quân viễn chinh Mỹ vào thời gian nào?",
       "o": [
         {
@@ -5907,7 +5572,7 @@
       "orig_n": 230
     },
     {
-      "n": 185,
+      "n": 175,
       "q": "Chiến thắng nào của quân dân miền Nam chống chiến lược “Chiến tranh cục bộ” của Mỹ có ý nghĩa mở ra cao trào “Tìm Mĩ mà đánh, lùng ngụy mà diệt” trên khắp miền Nam?",
       "o": [
         {
@@ -5939,7 +5604,7 @@
       "orig_n": 231
     },
     {
-      "n": 186,
+      "n": 176,
       "q": "Chiến thắng Vạn Tường (Quảng Ngãi) vào thời gian nào?",
       "o": [
         {
@@ -5971,7 +5636,7 @@
       "orig_n": 232
     },
     {
-      "n": 187,
+      "n": 177,
       "q": "Thời kỳ Mỹ thực hiện chiến lược \"Chiến tranh đặc biệt\" của Kennơđi (1961 -1964), chính quyền Sài Gòn bị Mỹ thay đổi mấy lần?",
       "o": [
         {
@@ -6003,7 +5668,7 @@
       "orig_n": 233
     },
     {
-      "n": 188,
+      "n": 178,
       "q": "Mỹ tiến hành chiến tranh phá hoại miền Bắc lần thứ nhất trong khoảng thời gian nào?",
       "o": [
         {
@@ -6035,7 +5700,7 @@
       "orig_n": 234
     },
     {
-      "n": 189,
+      "n": 179,
       "q": "Trong cuộc chiến tranh Việt Nam, chính phủ Mỹ đã phải thay bao nhiêu Tổng tư lệnh quân viễn chinh Mỹ ở Việt Nam?",
       "o": [
         {
@@ -6067,7 +5732,7 @@
       "orig_n": 235
     },
     {
-      "n": 190,
+      "n": 180,
       "q": "Việc Mĩ tuyên bố “phi Mĩ hóa” chiến tranh xâm lược Việt Nam đánh dấu sự thất bại của chiến lược chiến tranh nào?",
       "o": [
         {
@@ -6099,40 +5764,7 @@
       "orig_n": 238
     },
     {
-      "n": 191,
-      "q": "Trong chiến tranh ở Việt Nam, Mỹ đã sử dụng mấy chiến lược chiến tranh?",
-      "o": [
-        {
-          "key": "A",
-          "text": "2 chiến lược"
-        },
-        {
-          "key": "B",
-          "text": "3 chiến lược"
-        },
-        {
-          "key": "C",
-          "text": "4 chiến lược"
-        },
-        {
-          "key": "D",
-          "text": "5 chiến lược"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "Ở miền Nam Việt Nam, Mỹ lần lượt tiến hành 4 chiến lược chiến tranh: “Chiến tranh đơn phương” (1954–1960), “Chiến tranh đặc biệt” (1961–1965), “Chiến tranh cục bộ” (1965–1968) và “Việt Nam hóa chiến tranh” (1969–1973, mở rộng thành “Đông Dương hóa chiến tranh”). Tất cả đều là các hình thức của chủ nghĩa thực dân mới.",
-        "w": {
-          "A": "2 chiến lược là bỏ sót nhiều chiến lược Mỹ đã dùng.",
-          "B": "3 chiến lược thường bỏ sót “Chiến tranh đơn phương” giai đoạn 1954–1960.",
-          "D": "5 chiến lược là tính tách “Đông Dương hóa chiến tranh”, trong khi đây chỉ là sự mở rộng của “Việt Nam hóa chiến tranh”."
-        },
-        "d": "Câu có thể gây tranh cãi: Số chiến lược chiến tranh: 4 hay 5 tuỳ cách tính (có tách 'Đông Dương hoá chiến tranh'); các câu 182,184,232 lại liệt kê 'Đông Dương hoá' như một chiến lược riêng, mâu thuẫn nội bộ."
-      },
-      "orig_n": 239
-    },
-    {
-      "n": 192,
+      "n": 181,
       "q": "Câu nói: \"Tất cả chúng ta hãy đoàn kết nhất trí triệu người như một, quyết tâm đánh thắng giặc Mỹ xâm lược...\" là của ai?",
       "o": [
         {
@@ -6164,7 +5796,7 @@
       "orig_n": 240
     },
     {
-      "n": 193,
+      "n": 182,
       "q": "Chiến lược “Việt Nam hóa chiến tranh” được thực hiện trong thời kỳ của Tổng thống Mỹ nào?",
       "o": [
         {
@@ -6196,7 +5828,7 @@
       "orig_n": 241
     },
     {
-      "n": 194,
+      "n": 183,
       "q": "Câu nói: \"Miền Nam là máu của máu Việt Nam, là thịt của thịt Việt Nam. Sông có thể cạn, núi có thể mòn song chân lý đó không bao giờ thay đổi\" là của ai?",
       "o": [
         {
@@ -6228,7 +5860,7 @@
       "orig_n": 242
     },
     {
-      "n": 195,
+      "n": 184,
       "q": "Câu nói: \"Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa. Hà Nội, Hải phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn độc lập, tự do. đến ngày thắng lợi nhân dân ta sẽ xây dựng lại đất nước ta đàng hoàng hơn, to đẹp hơn!\" của Chủ tịch Hồ Chí Minh đã được viết thời gian nào, trong tác phẩm nào?",
       "o": [
         {
@@ -6260,7 +5892,7 @@
       "orig_n": 244
     },
     {
-      "n": 196,
+      "n": 185,
       "q": "Hướng tiến công của Mỹ và quân đội Sài Gòn trong cuộc hành quân chiến lược “Lam Sơn – 719” là…",
       "o": [
         {
@@ -6292,7 +5924,7 @@
       "orig_n": 246
     },
     {
-      "n": 197,
+      "n": 186,
       "q": "Điều khoản nào của Hiệp định Pari năm 1973 có ý nghĩa quyết định đối với sự phát triển của cuộc kháng chiến chống Mĩ, cứu nước?",
       "o": [
         {
@@ -6324,7 +5956,7 @@
       "orig_n": 247
     },
     {
-      "n": 198,
+      "n": 187,
       "q": "Hội nghị nào của Đảng đã quyết định mở cuộc Tổng tấn công và nổi dậy Mậu Thân 1968?",
       "o": [
         {
@@ -6356,7 +5988,7 @@
       "orig_n": 248
     },
     {
-      "n": 199,
+      "n": 188,
       "q": "Hướng tiến công chủ yếu của quân ta trong cuộc Tiến công chiến lược năm 1972 là…",
       "o": [
         {
@@ -6388,7 +6020,7 @@
       "orig_n": 249
     },
     {
-      "n": 200,
+      "n": 189,
       "q": "Ý nghĩa lịch sử to lớn nhất của cuộc Tiến công chiến lược năm 1972 là…",
       "o": [
         {
@@ -6420,7 +6052,7 @@
       "orig_n": 250
     },
     {
-      "n": 201,
+      "n": 190,
       "q": "Mĩ tiến hành cuộc chiến tranh bằng không quân và hải quân phá hoại miền Bắc Việt Nam lần thứ hai với mục đích chủ yếu là…",
       "o": [
         {
@@ -6452,7 +6084,7 @@
       "orig_n": 252
     },
     {
-      "n": 202,
+      "n": 191,
       "q": "Quyền dân tộc cơ bản của nhân dân ta được khẳng định trong Hiệp định Pari năm 1973 là gì?",
       "o": [
         {
@@ -6484,7 +6116,7 @@
       "orig_n": 253
     },
     {
-      "n": 203,
+      "n": 192,
       "q": "Mỹ tiến hành cuộc đảo chính ở Campuchia vào thời gian nào?",
       "o": [
         {
@@ -6516,7 +6148,7 @@
       "orig_n": 254
     },
     {
-      "n": 204,
+      "n": 193,
       "q": "Nhiệm vụ cơ bản của miền Bắc nước ta trong thời kỳ 1965 – 1968 là…",
       "o": [
         {
@@ -6548,7 +6180,7 @@
       "orig_n": 255
     },
     {
-      "n": 205,
+      "n": 194,
       "q": "Cuộc hành quân \"Lam Sơn 719\" của Mỹ - Nguỵ bị đánh bại vào thời gian nào?",
       "o": [
         {
@@ -6580,7 +6212,7 @@
       "orig_n": 256
     },
     {
-      "n": 206,
+      "n": 195,
       "q": "Các chiến lược chiến tranh Mĩ thực hiện ở miền Nam Việt Nam (1954-1975) đều…",
       "o": [
         {
@@ -6602,18 +6234,17 @@
       ],
       "a": "A",
       "x": {
-        "e": "Dù hình thức khác nhau, các chiến lược chiến tranh của Mỹ ở miền Nam đều dùng chính sách bình định, lập ấp chiến lược, khu trù mật… nhằm chiếm đất, giành dân, tách dân khỏi cách mạng. Đây là điểm chung xuyên suốt từ 1954 đến 1975.",
+        "e": "Các chiến lược chiến tranh của Mỹ đều dùng bình định, ấp chiến lược nhằm chiếm đất giành dân.",
         "w": {
-          "B": "Quân viễn chinh Mỹ và đồng minh chỉ trực tiếp tham chiến trong “Chiến tranh cục bộ” và một phần đầu “Việt Nam hóa chiến tranh”.",
-          "C": "Thủ đoạn “tìm diệt và bình định” là đặc trưng của “Chiến tranh cục bộ”.",
-          "D": "Mở rộng chiến tranh ra toàn Đông Dương chỉ có ở “Việt Nam hóa” và “Đông Dương hóa chiến tranh”."
-        },
-        "d": "Câu có thể gây tranh cãi: Cùng chủ đề 'điểm giống nhau của các chiến lược' với 209 và 228 nhưng đáp án khác nhau (A/A/D); dễ gây hiểu nhầm, nên gộp/thống nhất."
+          "B": "Quân viễn chinh chỉ có trong Chiến tranh cục bộ.",
+          "C": "Tìm diệt là đặc trưng Chiến tranh cục bộ.",
+          "D": "Mở rộng ra Đông Dương không có trong Chiến tranh đặc biệt."
+        }
       },
       "orig_n": 257
     },
     {
-      "n": 207,
+      "n": 196,
       "q": "Điểm giống nhau cơ bản của ba chiến lược “Chiến tranh đặc biệt”, “Chiến tranh cục bộ” và “Việt Nam hóa chiến tranh” là…",
       "o": [
         {
@@ -6645,7 +6276,7 @@
       "orig_n": 259
     },
     {
-      "n": 208,
+      "n": 197,
       "q": "Thắng lợi nào của quân dân Việt Nam ở miền Nam đã buộc Mĩ phải tuyên bố “phi Mĩ hóa” chiến tranh xâm lược?",
       "o": [
         {
@@ -6677,7 +6308,7 @@
       "orig_n": 260
     },
     {
-      "n": 209,
+      "n": 198,
       "q": "Nguyên nhân quan trọng nhất dẫn đến thắng lợi của cuộc kháng chiến chống Mỹ (1954 – 1975) là…",
       "o": [
         {
@@ -6709,7 +6340,7 @@
       "orig_n": 261
     },
     {
-      "n": 210,
+      "n": 199,
       "q": "Hội nghị nào của Đảng quyết định mở cuộc Tổng tấn công và nổi dậy giải phòng Sài Gòn trước tháng 5-1975?",
       "o": [
         {
@@ -6741,7 +6372,7 @@
       "orig_n": 262
     },
     {
-      "n": 211,
+      "n": 200,
       "q": "Chiến thắng nào của quân dân miền Nam đã chuyển cuộc kháng chiến chống Mĩ, cứu nước sang giai đoạn mới: từ tiến công chiến lược sang tổng tiến công chiến lược trên toàn miền Nam?",
       "o": [
         {
@@ -6773,7 +6404,7 @@
       "orig_n": 263
     },
     {
-      "n": 212,
+      "n": 201,
       "q": "Hội nghị nào của Ban Chấp hành Trung ương Đảng đề ra chủ trương hoàn thành thống nhất nước nhà về mặt nhà nước, đưa cả nước tiến lên chủ nghĩa xã hội?",
       "o": [
         {
@@ -6805,7 +6436,7 @@
       "orig_n": 264
     },
     {
-      "n": 213,
+      "n": 202,
       "q": "Ý nghĩa quốc tế của cuộc kháng chiến chống Mỹ cứu nước (1954 – 1975) ở Việt Nam giành thắng lợi là…",
       "o": [
         {
@@ -6837,7 +6468,7 @@
       "orig_n": 265
     },
     {
-      "n": 214,
+      "n": 203,
       "q": "Bộ Chính trị đã ra chỉ thị về việc lãnh đạo tổng tuyển cử trong cả nước vào ngày nào?",
       "o": [
         {
@@ -6869,7 +6500,7 @@
       "orig_n": 266
     },
     {
-      "n": 215,
+      "n": 204,
       "q": "Chiến thắng nào sau đây KHÔNG phải là thắng lợi quân sự của quân dân miền Nam chống chiến lược “Chiến tranh cục bộ” của Mỹ?",
       "o": [
         {
@@ -6901,7 +6532,7 @@
       "orig_n": 268
     },
     {
-      "n": 216,
+      "n": 205,
       "q": "So với Chiến dịch Điện Biên Phủ (1954), Chiến dịch Hồ Chí Minh (1975) có điểm khác biệt là…",
       "o": [
         {
@@ -6933,7 +6564,7 @@
       "orig_n": 270
     },
     {
-      "n": 217,
+      "n": 206,
       "q": "Hội nghị hiệp thương chính trị giữa đoàn đại biểu miền Bắc và đoàn đại biểu miền Nam đã họp ở đâu?",
       "o": [
         {
@@ -6965,7 +6596,7 @@
       "orig_n": 271
     },
     {
-      "n": 218,
+      "n": 207,
       "q": "Thắng lợi nào của Việt Nam đã “đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỷ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có tính thời đại sâu sắc”?",
       "o": [
         {
@@ -6997,7 +6628,7 @@
       "orig_n": 272
     },
     {
-      "n": 219,
+      "n": 208,
       "q": "Thắng lợi then chốt mở màn cho chiến dịch Tây Nguyên từ ngày 4/3 đến 24/3/1975 là thắng lợi ở…",
       "o": [
         {
@@ -7029,7 +6660,7 @@
       "orig_n": 273
     },
     {
-      "n": 220,
+      "n": 209,
       "q": "Thắng lợi nào của quân dân miền Nam buộc Mỹ phải thừa nhận thất bại của “Chiến tranh cục bộ”?",
       "o": [
         {
@@ -7061,7 +6692,7 @@
       "orig_n": 274
     },
     {
-      "n": 221,
+      "n": 210,
       "q": "Chiến thắng tiêu biểu của ta trong các hoạt động quân sự ở vùng Đông Nam Bộ cuối năm 1974 – đầu 1975 là…",
       "o": [
         {
@@ -7093,7 +6724,7 @@
       "orig_n": 275
     },
     {
-      "n": 222,
+      "n": 211,
       "q": "Đặc điểm lớn nhất, độc đáo nhất của cách mạng Việt Nam thời kì 1954 – 1975 là một Đảng lãnh đạo nhân dân…",
       "o": [
         {
@@ -7125,7 +6756,7 @@
       "orig_n": 276
     },
     {
-      "n": 223,
+      "n": 212,
       "q": "Đường lối kháng chiến chống Mỹ cứu nước được thông qua tại Đại hội nào của Đảng?",
       "o": [
         {
@@ -7157,7 +6788,7 @@
       "orig_n": 277
     },
     {
-      "n": 224,
+      "n": 213,
       "q": "Đường lối chung xây dựng chủ nghĩa xã hội ở miền Bắc (1954-1975) được đề cập ở Đại hội lần thứ mấy của Đảng?",
       "o": [
         {
@@ -7189,7 +6820,7 @@
       "orig_n": 278
     },
     {
-      "n": 225,
+      "n": 214,
       "q": "Tỉnh nào ở miền Nam cuối cùng được giải phóng trong cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 là…",
       "o": [
         {
@@ -7221,7 +6852,7 @@
       "orig_n": 279
     },
     {
-      "n": 226,
+      "n": 215,
       "q": "Một trong những điểm giống nhau giữa các chiến lược chiến tranh của đế quốc Mĩ ở miền Nam Việt Nam (1954-1975) là đều…",
       "o": [
         {
@@ -7253,40 +6884,7 @@
       "orig_n": 280
     },
     {
-      "n": 227,
-      "q": "Mỹ tiến hành chiến tranh phá hoại miền Bắc lần thứ nhất KHÔNG nhằm mục đích nào sau đây?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Phá hoại tiềm lực kinh tế, quốc phòng, xây dựng CNXH ở miền Bắc"
-        },
-        {
-          "key": "B",
-          "text": "Ngăn chăn sự chi viện từ bên ngoài vào miền Bắc và từ miền Bắc vào miền Nam"
-        },
-        {
-          "key": "C",
-          "text": "Uy hiếp tinh thần, làm lung lay ý chí chống Mĩ của nhân dân hai miền"
-        },
-        {
-          "key": "D",
-          "text": "Cứu nguy cho chiến lược “Chiến tranh cục bộ” và tạo thế mạnh trên bàn đàm phán"
-        }
-      ],
-      "a": "D",
-      "x": {
-        "e": "Chiến tranh phá hoại lần thứ nhất (1965–1968) nhằm phá tiềm lực kinh tế, quốc phòng của miền Bắc, ngăn chặn chi viện và uy hiếp tinh thần nhân dân hai miền. Mục đích cứu nguy cho chiến lược chiến tranh và tạo thế mạnh trên bàn đàm phán gắn với chiến tranh phá hoại lần thứ hai (1972), khi đàm phán Pari đang diễn ra.",
-        "w": {
-          "A": "Đây đúng là mục đích của chiến tranh phá hoại lần thứ nhất: phá tiềm lực kinh tế, quốc phòng ở miền Bắc.",
-          "B": "Đây đúng là mục đích của chiến tranh phá hoại lần thứ nhất: ngăn chặn sự chi viện cho miền Bắc và từ miền Bắc vào miền Nam.",
-          "C": "Đây đúng là mục đích của chiến tranh phá hoại lần thứ nhất: uy hiếp tinh thần, làm lung lay ý chí chống Mỹ."
-        },
-        "d": "Câu có thể gây tranh cãi: D ('cứu nguy cho Chiến tranh cục bộ, tạo thế đàm phán') trộn với mục đích lần 2; một số tài liệu coi lần 1 cũng nhằm cứu nguy Chiến tranh cục bộ."
-      },
-      "orig_n": 281
-    },
-    {
-      "n": 228,
+      "n": 216,
       "q": "Ở Việt Nam, thực tiễn 30 năm chiến tranh cách mạng (1945-1975) chứng tỏ đấu tranh ngoại giao…",
       "o": [
         {
@@ -7318,7 +6916,7 @@
       "orig_n": 282
     },
     {
-      "n": 229,
+      "n": 217,
       "q": "Nội dung nào sau đây KHÔNG có trong Hiệp định Pari năm 1973?",
       "o": [
         {
@@ -7350,7 +6948,7 @@
       "orig_n": 283
     },
     {
-      "n": 230,
+      "n": 218,
       "q": "Để thực hiện chiến lược “Việt Nam hóa chiến tranh” và “Đông Dương hóa chiến tranh”, Mỹ KHÔNG dùng thủ đoạn nào sau đây?",
       "o": [
         {
@@ -7382,40 +6980,7 @@
       "orig_n": 284
     },
     {
-      "n": 231,
-      "q": "Điểm giống nhau giữa cuộc kháng chiến chống Mĩ, cứu nước (1954- 1975) và Tổng khởi nghĩa tháng Tám năm 1945 ở Việt Nam là…",
-      "o": [
-        {
-          "key": "A",
-          "text": "có sự kết hợp giữa tiến công và nổi dậy"
-        },
-        {
-          "key": "B",
-          "text": "diễn ra khi có yếu tố thời cơ thuận lợi"
-        },
-        {
-          "key": "C",
-          "text": "nằm trong tiến trình cách mạng dân tộc dân chủ nhân dân"
-        },
-        {
-          "key": "D",
-          "text": "lực lượng chính trị đóng vai trò quyết định thắng lợi"
-        }
-      ],
-      "a": "C",
-      "x": {
-        "e": "Cả Tổng khởi nghĩa tháng Tám 1945 và kháng chiến chống Mỹ, cứu nước đều nằm trong tiến trình cách mạng dân tộc dân chủ nhân dân do Đảng lãnh đạo, nhằm giải phóng dân tộc. Đây là điểm giống nhau về bản chất, tính chất cách mạng.",
-        "w": {
-          "A": "Kết hợp tiến công và nổi dậy chủ yếu thể hiện ở các đòn quyết định (1968, 1975), không phải đặc trưng chung về bản chất được đề hỏi.",
-          "B": "Yếu tố thời cơ là điểm giống về điều kiện, nhưng không bao quát bằng tính chất của cả tiến trình cách mạng.",
-          "D": "Lực lượng chính trị giữ vai trò quyết định ở Cách mạng tháng Tám; trong kháng chiến chống Mỹ, lực lượng quân sự giữ vai trò quyết định."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Điểm giống nhau' - B (có thời cơ thuận lợi) cũng đúng cho cả hai; C có thể không được coi là 'đúng nhất'."
-      },
-      "orig_n": 285
-    },
-    {
-      "n": 232,
+      "n": 219,
       "q": "Sự kiện báo hiệu sự toàn thắng của Chiến dịch Hồ Chí Minh (1975)?",
       "o": [
         {
@@ -7447,7 +7012,7 @@
       "orig_n": 286
     },
     {
-      "n": 233,
+      "n": 220,
       "q": "Chiến thắng nào sau đây có ý nghĩa buộc Mỹ phải tuyên bố “Mỹ hóa” trở lại chiến tranh xâm lược Việt Nam, thừa nhận thất bại của chiến lược “Việt Nam hóa chiến tranh”?",
       "o": [
         {
@@ -7479,7 +7044,7 @@
       "orig_n": 287
     },
     {
-      "n": 234,
+      "n": 221,
       "q": "Nét tương đồng về nghệ thuật quân sự của chiến dịch Điện Biên Phủ (1954) và chiến dịch Hồ Chí Minh (1975) là gì?",
       "o": [
         {
@@ -7511,7 +7076,7 @@
       "orig_n": 289
     },
     {
-      "n": 235,
+      "n": 222,
       "q": "Nhận thấy thời cơ chiến lược đến nhanh và hết sức thuận lợi, ngay khi chiến dịch Tây Nguyên còn đang tiếp diễn, Bộ chính trị có quyết định kịp thời kế hoạch giải phóng Sài Gòn và toàn miền Nam, trước tiên là tiến hành chiến dịch giải phóng…",
       "o": [
         {
@@ -7543,7 +7108,7 @@
       "orig_n": 290
     },
     {
-      "n": 236,
+      "n": 223,
       "q": "Điều kiện thuận lợi để cuối năm 1974 - đầu năm 1975 Bộ Chính trị Trung ương Đảng Lao động Việt Nam đề ra chủ trương, kế hoạch giải phóng hoàn toàn miền Nam là…",
       "o": [
         {
@@ -7575,7 +7140,7 @@
       "orig_n": 291
     },
     {
-      "n": 237,
+      "n": 224,
       "q": "Cuộc Tổng tiến công và nổi dậy Mậu Thân năm 1968 đã mở ra bước ngoặt cho cuộc ngoại giao của nhân dân Việt Nam, vì đã…",
       "o": [
         {
@@ -7607,7 +7172,7 @@
       "orig_n": 292
     },
     {
-      "n": 238,
+      "n": 225,
       "q": "Thắng lợi nào dưới đây có tác dụng củng cố quyết tâm của Bộ Chính trị Trung ương Đảng Lao động Việt Nam trong việc đề ra kế hoạch giải phóng hoàn toàn miền Nam trong hai năm 1975 và 1976?",
       "o": [
         {
@@ -7639,40 +7204,7 @@
       "orig_n": 293
     },
     {
-      "n": 239,
-      "q": "Sự kiện nào sau đây có ý nghĩa kết thúc cuộc kháng chiến chống Mỹ của nhân dân Việt Nam?",
-      "o": [
-        {
-          "key": "A",
-          "text": "Hiệp định Pari được ký kết năm 1973"
-        },
-        {
-          "key": "B",
-          "text": "Cuộc Tổng tiến công và nổi dậy Xuân 1975"
-        },
-        {
-          "key": "C",
-          "text": "Chiến dịch Hồ Chí Minh toàn thắng ngày 30/4/1975"
-        },
-        {
-          "key": "D",
-          "text": "Miền Nam được hoàn toàn giải phóng ngày 2/5/1975"
-        }
-      ],
-      "a": "B",
-      "x": {
-        "e": "Theo đúng câu chữ giáo trình, chủ thể được xác định là 'kết thúc thắng lợi cuộc kháng chiến chống Mỹ cứu nước' chính là Cuộc Tổng tiến công và nổi dậy Xuân 1975 (phương án B), không phải riêng Chiến dịch Hồ Chí Minh (chỉ là một trong ba đòn tiến công chiến lược then chốt của cuộc Tổng tiến công này).",
-        "w": {
-          "A": "Hiệp định Pari (1973) chỉ buộc Mỹ rút quân, chiến tranh vẫn tiếp diễn với chính quyền Sài Gòn.",
-          "D": "Ngày 2/5/1975 là mốc giải phóng tỉnh cuối cùng (Châu Đốc), còn mốc kết thúc kháng chiến được xác định là 30/4/1975.",
-          "C": "Đáp án này không đúng."
-        },
-        "d": "Câu có thể gây tranh cãi: 'Kết thúc cuộc kháng chiến chống Mỹ': B (Tổng tiến công Xuân 1975) và C (Chiến dịch HCM toàn thắng 30/4) đều bảo vệ được; x.e chứa ghi chú biên tập 'Theo đúng câu chữ giáo trình'."
-      },
-      "orig_n": 294
-    },
-    {
-      "n": 240,
+      "n": 226,
       "q": "Trong cuộc kháng chiến chống Mỹ cứu nước (1954 – 1975), nhân dân Việt Nam đã căn bản hoàn thành nhiệm vụ “đánh cho Mỹ cút” bằng thắng lợi nào?",
       "o": [
         {
@@ -7704,7 +7236,7 @@
       "orig_n": 295
     },
     {
-      "n": 241,
+      "n": 227,
       "q": "Chọn phương án đúng nhất: Bộ chính trị Trung ương Đảng quyết định chọn Tây Nguyên làm hướng tấn công chủ yếu trong năm 1975 vì đây là nơi…",
       "o": [
         {
@@ -7736,7 +7268,7 @@
       "orig_n": 296
     },
     {
-      "n": 242,
+      "n": 228,
       "q": "Nội dung nào sau đây KHÔNG phải là ý nghĩa của Hiệp định Pari năm 1973?",
       "o": [
         {
@@ -7768,7 +7300,7 @@
       "orig_n": 298
     },
     {
-      "n": 243,
+      "n": 229,
       "q": "Cuộc kháng chiến chống Mĩ, cứu nước của nhân dân Việt Nam (1954 - 1975) kết thúc thắng lợi đã…",
       "o": [
         {
@@ -7800,7 +7332,7 @@
       "orig_n": 299
     },
     {
-      "n": 244,
+      "n": 230,
       "q": "Quá trình kết thúc cuộc kháng chiến chống thực dân Pháp (1945 - 1954) và cuộc kháng chiến chống Mĩ, cứu nước (1954 - 1975) của nhân dân Việt Nam có điểm gì khác nhau?",
       "o": [
         {
@@ -7832,7 +7364,7 @@
       "orig_n": 301
     },
     {
-      "n": 245,
+      "n": 231,
       "q": "Đảng Cộng sản và Chính phủ Việt Nam quyết định phát động hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mĩ (1945 - 1975) đều xuất phát từ…",
       "o": [
         {
@@ -7864,7 +7396,7 @@
       "orig_n": 302
     },
     {
-      "n": 246,
+      "n": 232,
       "q": "Một trong những điểm chung của Cách mạng tháng Tám năm 1945 và hai cuộc kháng chiến chống đế quốc xâm lược (1945 - 1975) ở Việt Nam là có sự kết hợp…",
       "o": [
         {
@@ -7896,7 +7428,7 @@
       "orig_n": 303
     },
     {
-      "n": 247,
+      "n": 233,
       "q": "Điền thêm từ còn thiếu trong câu sau : \"Chủ nghĩa xã hội không những là mục đích của toàn bộ sự nghiệp chúng ta mà còn vì chủ nghĩa xã hội, sự vững mạnh của chế độ xã hội chủ nghĩa là bảo đảm cho ... của Tổ quốc\".",
       "o": [
         {
